@@ -16,7 +16,13 @@ for line in open(inp):
         rows.append(done[key]); continue
     rec = dict(key=key, doi=doi, expected=frag, crossref_title="", year="", container="", authors="", status="", similarity="", checked_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), source="api.crossref.org")
     try:
-        js = json.loads(urllib.request.urlopen(urllib.request.Request("https://api.crossref.org/works/" + urllib.parse.quote(doi), headers={"User-Agent": "ref-verifier/1.0"}), timeout=30).read())["message"]
+        if doi.lower().startswith("10.48550"):
+            a = json.loads(urllib.request.urlopen("https://api.datacite.org/dois/" + urllib.parse.quote(doi), timeout=30).read())["data"]["attributes"]
+            js = {"title": [a["titles"][0]["title"]], "issued": {"date-parts": [[a.get("publicationYear")]]}, "container-title": [a.get("publisher") if isinstance(a.get("publisher"), str) else "arXiv"],
+                  "author": [{"family": c.get("familyName", c.get("name", "")), "given": c.get("givenName", "")} for c in a.get("creators", [])]}
+            rec["source"] = "api.datacite.org"
+        else:
+            js = json.loads(urllib.request.urlopen(urllib.request.Request("https://api.crossref.org/works/" + urllib.parse.quote(doi), headers={"User-Agent": "ref-verifier/1.0"}), timeout=30).read())["message"]
         t = (js.get("title") or [""])[0]
         rec["crossref_title"] = t
         rec["year"] = (js.get("issued", {}).get("date-parts") or [[None]])[0][0]

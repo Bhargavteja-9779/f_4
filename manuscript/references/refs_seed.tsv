@@ -9,14 +9,12 @@ daetwyler2013	10.1534/genetics.112.147983	Genomic Prediction in Animals and Plan
 habier2007	10.1534/genetics.107.081190	The Impact of Genetic Relationship Information on Genome-Assisted Breeding Values
 riedelsheimer2013	10.1534/genetics.113.150227	Genomic Predictability of Interconnected Biparental Maize Populations
 scutari2016	10.1371/journal.pgen.1006288	Using Genetic Distance to Infer the Accuracy of Genomic Prediction
-lorenz2015	10.2135/cropsci2015.03.0185	Adding Genetically Distant Individuals to Training Populations Reduces Genomic Prediction Accuracy in Barley
+lorenz2015	10.2135/cropsci2014.12.0827	Adding Genetically Distant Individuals to Training Populations Reduces Genomic Prediction Accuracy in Barley
 werner2020	10.3389/fpls.2020.592977	How Population Structure Impacts Genomic Selection Accuracy in Cross-Validation
 xavier2016	10.1534/g3.116.032268	Assessing Predictive Properties of Genome-Wide Selection in Soybeans
-diers2018	10.1534/g3.118.200599	Genetic Architecture of Soybean Yield and Agronomic Traits
-song2017	10.1534/g3.117.300300	Genetic Characterization of the Soybean Nested Association Mapping Population
 zhao2011	10.1038/ncomms1467	Genome-wide association mapping reveals a rich genetic architecture of complex traits in Oryza sativa
 azodi2019	10.1534/g3.119.400498	Benchmarking Parametric and Machine Learning Models for Genomic Prediction of Complex Traits
-montesinos2021	10.1186/s12864-021-07404-9	A review of deep learning applications for genomic selection
+montesinos2021	10.1186/s12864-020-07319-x	A review of deep learning applications for genomic selection
 easygese2025	10.1186/s12864-025-12129-0	EasyGeSe
 jarquin2014	10.1007/s00122-013-2243-1	A reaction norm model for genomic selection using high-dimensional genomic and environmental data
 rincent2012	10.1534/genetics.112.141473	Maximizing the Reliability of Genomic Selection by Optimizing the Calibration Set of Reference Individuals
@@ -35,14 +33,29 @@ gibbs2025	10.1093/jrsssb/qkaf008	Conformal prediction with conditional guarantee
 bai2025	10.1021/acs.jcim.5c01633	Conformal Selection for Efficient and Accurate Compound Screening in Drug Discovery
 hou2024	10.1038/s41588-024-01792-w	Calibrated prediction intervals for polygenic scores across diverse contexts
 ding2023	10.1038/s41586-023-06079-4	Polygenic scoring accuracy varies across the genetic ancestry continuum
-papadopoulos2008	10.1613/jair.2268	Normalized Nonconformity Measures for Regression Conformal Prediction
 benjamini1995	10.1111/j.2517-6161.1995.tb02031.x	Controlling the False Discovery Rate
 bnn2026	10.1007/s00122-025-05127-z	Bayesian neural networks for genomic prediction
 mulpheg2p2026	10.1111/nph.71461	PheG2P
 genomes2fields2023	10.1186/s13104-023-06421-z	Genomes to Fields 2022 Maize genotype by Environment Prediction Competition
 heffner2009	10.2135/cropsci2008.08.0512	Genomic Selection for Crop Improvement
-bernardo2007	10.2135/cropsci2006.05.0335	Prospects for Genomewide Selection for Quantitative Traits in Maize
+bernardo2007	10.2135/cropsci2006.11.0690	Prospects for Genomewide Selection for Quantitative Traits in Maize
 gibbs2021aci	10.48550/arXiv.2106.00170	Adaptive Conformal Inference Under Distribution Shift
 cauchois2024	10.1080/01621459.2023.2298037	Robust Validation: Confident Predictions Even When Distributions Shift
-lee2023hier	10.48550/arXiv.2305.19406	Distribution-free inference with hierarchical data
 wang2020pgs	10.1038/s41467-020-17719-y	Theoretical and empirical quantification of the accuracy of polygenic scores in ancestry divergent populations
+
+fps_selectionaware2026	10.3389/fpls.2026.1951182	Selection-aware metrics provide complementary decision-level information
+fps_pearson2024	10.3389/fpls.2024.1480463	Using the Pearson
+fps_classsoy2026	10.3389/fpls.2026.1770360	Classification-based genomic prediction for early identification
+fps_stackcoffee2024	10.3389/fpls.2024.1373318	Enhancing genomic prediction with Stacking Ensemble Learning
+fps_eucalyptus2024	10.3389/fpls.2024.1462285	Genomic selection in forest trees comes to life
+fps_hybridkernel2025	10.3389/fpls.2025.1605202	Enhancing wheat genomic prediction by a hybrid kernel approach
+fps_envuncert2026	10.3389/fpls.2025.1754446	Rethinking genomic selection under environmental uncertainty
+fps_shinygs2024	10.3389/fpls.2024.1480902	ShinyGS
+fps_pnngs2024	10.3389/fpls.2024.1410596	PNNGS
+fps_redclover2024	10.3389/fpls.2024.1407609	Including marker x environment interactions improves genomic prediction in red clover
+g2f_genetics2024	10.1093/genetics/iyae195	Global Genotype by Environment Prediction Competition
+yarrow_hazel2024	10.1007/s00122-024-04687-w	Using machine learning to combine genetic and environmental data for maize grain yield predictions
+diers2018	10.1534/g3.118.200332	Genetic Architecture of Soybean Yield and Agronomic Traits
+song2017	10.3835/plantgenome2016.10.0109	Genetic Characterization of the Soybean Nested Association Mapping Population
+confhier2024	10.48550/arXiv.2411.13479	Conformal Prediction for Hierarchical Data
+selhier2025	10.48550/arXiv.2501.02514	Selection from Hierarchical Data with Conformal e-values

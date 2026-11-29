@@ -6,8 +6,8 @@
 ## Running
 - nothing
 ## Next three actions
-1. Fix refs_seed.tsv: lorenz2015 -> 10.2135/cropsci2014.12.0827, montesinos2021 -> 10.1186/s12864-020-07319-x, bernardo2007 -> 10.2135/cropsci2006.11.0690; find DOIs for Diers 2018 / Song 2017 SoyNAM papers; add DataCite check for arXiv DOIs (10.48550).
-2. E.4: literature/matrix.csv with >=40 rows (read abstracts via Europe PMC/OpenAlex).
+1. (done) refs fixed, 59/59 verified.
+2. (done) E.4 matrix + E.5 novelty map.
 3. E.5 novelty map; E.6 benchmark reference set (15-25 FPS Plant Breeding GP papers, full text via Europe PMC).
 ## Known problems
 - Tag push refused (HTTP 403 from git proxy): milestone tags mirrored in STATE/milestones.md.
