@@ -1,0 +1,9 @@
+{
+ "method": "blast_nn",
+ "seed": 9,
+ "auroc": 0.6350250626566416,
+ "n_pos": 28,
+ "n_neg": 57,
+ "seconds": 0.17058992385864258,
+ "config": {}
+}
