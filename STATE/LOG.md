@@ -3,3 +3,4 @@
 - 2026-11-29T21:50Z [D.1-D.6] 34 timeline samples, scoring, selected Frontiers in Plant Science / Plant Breeding; author guidelines extracted.
 - 2026-11-29T21:50Z [E.2-E.3] 16 candidate directions scored; kill test -> C1 (conformal GP under breeding shifts) survives.
 - 2026-11-29T21:54Z [E.4-E.5] literature matrix (58 rows), 59/59 references verified (Crossref/DataCite), gap statement, novelty map.
+- 2026-11-29T22:07Z [E.2-E.3 r2] 15 new candidates; R1 (R-protein predictors under homology/domain control) selected; topic written to state.json for siblings.

@@ -14,3 +14,7 @@
 ## 2026-11-29 Topic C1 withdrawn (sibling overlap)
 - Evidence: STATE/siblings.md (recheck 2). Decision rule E.2b.5: higher N changes direction. Journal stays Frontiers in Plant Science (allowed to share a journal).
 - Return to E.2 with new candidate list excluding conformal-GP topics and sibling primary datasets.
+
+## 2026-11-29 Topic round 2 -> R1 (R-protein predictor re-evaluation)
+- Alternatives: R2 phenomic calibration transfer (failed: only 2 open spectral datasets), R8 gas-exchange PIML (prior art + access risk); 12 others scored lower (literature/candidates.md).
+- Journal unchanged (Front. Plant Sci.); likely section Plant Bioinformatics or Plant Pathogen Interactions (to be decided with E.6 reference set).
