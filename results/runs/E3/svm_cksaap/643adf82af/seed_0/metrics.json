@@ -1,0 +1,12 @@
+{
+ "method": "svm_cksaap",
+ "seed": 0,
+ "auroc": 0.4843358395989975,
+ "n_pos": 28,
+ "n_neg": 57,
+ "seconds": 0.07962751388549805,
+ "config": {
+  "C": 10,
+  "gamma": "scale"
+ }
+}

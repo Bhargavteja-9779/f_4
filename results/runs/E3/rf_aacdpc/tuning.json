@@ -1,0 +1,73 @@
+{
+ "best": {
+  "n_estimators": 500,
+  "max_features": "sqrt",
+  "min_samples_leaf": 1
+ },
+ "grid_results": [
+  [
+   0.37030075187969924,
+   {
+    "n_estimators": 500,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+   }
+  ],
+  [
+   0.36152882205513787,
+   {
+    "n_estimators": 500,
+    "max_features": "sqrt",
+    "min_samples_leaf": 5
+   }
+  ],
+  [
+   0.3132832080200501,
+   {
+    "n_estimators": 500,
+    "max_features": 0.1,
+    "min_samples_leaf": 1
+   }
+  ],
+  [
+   0.34147869674185466,
+   {
+    "n_estimators": 500,
+    "max_features": 0.1,
+    "min_samples_leaf": 5
+   }
+  ],
+  [
+   0.3634085213032582,
+   {
+    "n_estimators": 500,
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+   }
+  ],
+  [
+   0.34899749373433586,
+   {
+    "n_estimators": 500,
+    "max_features": 0.3,
+    "min_samples_leaf": 5
+   }
+  ],
+  [
+   0.3032581453634085,
+   {
+    "n_estimators": 500,
+    "max_features": "log2",
+    "min_samples_leaf": 1
+   }
+  ],
+  [
+   0.28258145363408527,
+   {
+    "n_estimators": 500,
+    "max_features": "log2",
+    "min_samples_leaf": 5
+   }
+  ]
+ ]
+}

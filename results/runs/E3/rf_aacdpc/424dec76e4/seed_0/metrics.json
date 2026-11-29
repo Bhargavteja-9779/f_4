@@ -1,0 +1,13 @@
+{
+ "method": "rf_aacdpc",
+ "seed": 0,
+ "auroc": 0.30701754385964913,
+ "n_pos": 28,
+ "n_neg": 57,
+ "seconds": 4.69980263710022,
+ "config": {
+  "n_estimators": 500,
+  "max_features": "sqrt",
+  "min_samples_leaf": 1
+ }
+}
