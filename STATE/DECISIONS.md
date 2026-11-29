@@ -1,1 +1,12 @@
 # DECISIONS
+
+## 2026-11-29 D.5 Journal selection
+- Chosen: Frontiers in Plant Science, section Plant Breeding. Weighted score 4.25 (next: Microbiology 3.45; Forests & Global Change 3.25; Big Data 3.25).
+- Why: only Q1 Frontiers journal with measured median submission->acceptance <= 50 d (50 d, n=60; Plant Breeding 54 d, n=50), JIF 5.9, and the Plant Breeding section routinely publishes genomic-prediction papers on public data (computational fit).
+- Alternatives rejected: Front. AI (Q1, JIF 6.7, but median 81 d), Digital Health (75.5 d), Bioinformatics (71.5 d), Big Data (70 d, borderline, low similarity), Microbiology (58 d, low computational fit), Forests & Global Change (54 d, fit 3). Q2/Q3 journals (Genetics, Neuroscience, Robotics & AI, Computer Science, Oncology, Psychiatry, Neurorobotics, Cardiovascular Medicine, Environmental Science, Ecology & Evolution, Sustainable Food Systems, Molecular Biosciences, Neurology) fail hard filter 1.
+- Sibling separation: siblings (f_1..f_3) have not chosen journals yet; same journal would be allowed anyway.
+
+## 2026-11-29 E.2/E.3 Topic selection
+- Chosen: C1 — distribution-free prediction intervals and FDR-controlled line selection for genomic prediction under realistic breeding shifts (new families, new years/environments, distant populations), with a relatedness-aware calibration scheme.
+- Alternatives: 15 others in literature/candidates.md; C14, C2, C5, C12, C15 failed the kill test (subsumed, incremental, or too close to 2025-2026 work).
+- Siblings: none had chosen a topic (STATE/siblings.md); C1 is outside the default ML/medical domains. Recheck before topic-frozen.

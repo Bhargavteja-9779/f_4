@@ -1,11 +1,34 @@
 {
-  "phase": "P0_journal_selection", "step": "0.1_candidates",
-  "status": "in_progress", "completed_steps": ["C.1"],
-  "next_action": "D.1-D.3: list >=12 Frontiers candidate journals, verify JCR quartile, sample >=40 article timelines each",
-  "target_journal": null, "topic": null, "method": null, "datasets": null,
-  "review_round": 0, "open_fatal": 0, "open_major": 0, "open_moderate": 0,
-  "novelty_iteration": 0, "benchmark_score": null, "benchmark_gate_passed": false,
-  "consecutive_minor_only_rounds": 0, "stall_counter": 0,
-  "session_seq": 1, "working_branch": "pnbt/festive-feynman-mv8x2p",
-  "last_commit": null, "updated_utc": "2026-11-29T21:25:00Z"
+  "phase": "P1-4_literature_prior_art",
+  "step": "E.4_literature_matrix",
+  "status": "in_progress",
+  "completed_steps": [
+    "C.1",
+    "D.1-D.5",
+    "D.6",
+    "E.1",
+    "E.2-E.3"
+  ],
+  "next_action": "E.4: build literature/matrix.csv (>=40 papers, verified DOIs), then E.5 novelty map, then E.6 benchmark reference set from Front Plant Sci Plant Breeding",
+  "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
+  "topic": "Distribution-free (conformal) prediction intervals and FDR-controlled line selection for genomic prediction under realistic breeding shifts (new families, new years/environments, distant populations), with relatedness-aware calibration",
+  "method": "GBLUP/ridge, Bayesian and ML genomic predictors + split/CQR/weighted/Mondrian conformal; proposed genomic-relationship-weighted conformal calibration; conformal selection (BH on conformal p-values)",
+  "datasets": [
+    "SoyNAM (CRAN SoyNAM 1.6.2): 40 soybean RIL families x 18 environments 2011-2013",
+    "CIMMYT wheat 599 lines (CRAN BGLR 1.1.4)",
+    "EasyGeSe plant datasets (Zenodo 15348871, CC-BY-4.0): rice, maize, barley, lentil, bean, wheat G, soybean, loblolly pine"
+  ],
+  "review_round": 0,
+  "open_fatal": 0,
+  "open_major": 0,
+  "open_moderate": 0,
+  "novelty_iteration": 0,
+  "benchmark_score": null,
+  "benchmark_gate_passed": false,
+  "consecutive_minor_only_rounds": 0,
+  "stall_counter": 0,
+  "session_seq": 1,
+  "working_branch": "pnbt/festive-feynman-mv8x2p",
+  "last_commit": null,
+  "updated_utc": "2026-11-29T21:50:13+00:00"
 }

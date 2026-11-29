@@ -1,0 +1,25 @@
+slug,fit,similarity,risk,rationale
+front_artif_intell,5,4,3,Core venue for ML methods on public data; high volume of applied ML; reviewers expect method novelty
+front_big_data,4,4,3,Data-science methods on public data are in scope; smaller readership
+front_digit_health,4,3,3,Computational health on public data fits; clinical-relevance expectation; overlap risk with siblings (most likely default choice)
+front_comput_neurosci,3,3,3,Computational modelling fits but public-data neuroscience topics are narrower
+front_hum_neurosci,2,2,3,Mostly experimental human studies
+front_plant_sci,4,4,4,Plant Breeding / Plant Bioinformatics / Technical Advances sections routinely publish genomic-prediction and ML-on-public-data papers; scope requires plant-biology insight
+front_microbiol,3,3,3,Computational microbiology on public sequence data possible but most papers are wet-lab
+front_immunol,2,2,3,Mostly experimental/clinical immunology; computational immunology bioinformatics papers exist
+front_pharmacol,3,3,2,Network pharmacology dominated; reviewers increasingly sceptical of purely in-silico work
+front_bioeng_biotechnol,3,3,3,Computational bioengineering possible; broad
+front_physiol,3,3,3,Computational physiology (signals) fits; mixed
+front_med,2,2,3,General clinical medicine; computational papers usually clinical-data based
+front_public_health,2,2,3,Epidemiology on public data fits but mostly survey studies
+front_endocrinol,2,2,3,Mostly clinical
+front_mar_sci,3,3,3,Ocean data science on public data fits (Ocean Observation section)
+front_cell_infect_microbiol,2,2,3,Mostly experimental
+front_aging_neurosci,2,2,3,Mostly clinical/experimental
+front_forests_glob_change,3,3,3,Remote sensing / ecology data science fits
+front_nutr,2,2,3,Mostly clinical nutrition
+front_bioinform,5,4,3,Dedicated computational journal; small volume
+front_radiol,3,3,3,Imaging AI requires public imaging data and GPU
+front_agron,3,3,3,Agronomic data science fits; smaller journal
+front_soil_sci,2,2,3,Soil data science narrower
+front_cell_dev_biol,2,2,3,Mostly experimental

@@ -1,0 +1,35 @@
+slug,journal,JIF2025,quartile,n,median,IQR,le50,le70,hard_filter,fit,speed,jif,similarity,risk,weighted
+front_plant_sci,Frontiers in Plant Science,5.9,Q1,60,50.0,41-58,0.53,0.87,PASS,4.0,5,4,4.0,4.0,4.25
+front_microbiol,Frontiers in Microbiology,5.8,Q1,60,58.0,42-80,0.37,0.63,PASS,3.0,4,4,3.0,3.0,3.45
+front_forests_glob_change,Frontiers in Forests and Global Change,4.3,Q1,60,54.0,43-82,0.43,0.68,PASS,3.0,4,3,3.0,3.0,3.25
+front_big_data,Frontiers in Big Data,3.8,Q1,56,70.0,45-104,0.3,0.55,PASS,4.0,3,2,4.0,3.0,3.25
+front_soil_sci,Frontiers in Soil Science,6.0,Q1,60,55.5,47-78,0.38,0.67,PASS,2.0,4,5,2.0,3.0,3.2
+front_pharmacol,Frontiers in Pharmacology,5.4,Q1,60,70.0,57-100,0.22,0.5,PASS,3.0,3,4,3.0,2.0,3.1
+front_endocrinol,Frontiers in Endocrinology,5.7,Q1,60,56.5,40-79,0.47,0.68,PASS,2.0,4,4,2.0,3.0,3.0
+front_physiol,Frontiers in Physiology,4.3,Q1,60,68.0,48-96,0.27,0.53,PASS,3.0,3,3,3.0,3.0,3.0
+front_mar_sci,Frontiers in Marine Science,3.4,Q1,60,70.0,44-88,0.3,0.52,PASS,3.0,3,2,3.0,3.0,2.8
+front_cell_dev_biol,Frontiers in Cell and Developmental Biology,5.3,Q1,60,63.5,41-86,0.35,0.6,PASS,2.0,3,4,2.0,3.0,2.75
+front_nutr,Frontiers in Nutrition,5.5,Q1,60,64.5,46-90,0.3,0.53,PASS,2.0,3,4,2.0,3.0,2.75
+front_cell_infect_microbiol,Frontiers in Cellular and Infection Microbiology,5.5,Q1,60,69.0,56-99,0.22,0.53,PASS,2.0,3,4,2.0,3.0,2.75
+front_med,Frontiers in Medicine,3.6,Q1,60,56.5,44-82,0.42,0.72,PASS,2.0,4,2,2.0,3.0,2.6
+front_public_health,Frontiers in Public Health,4.1,Q1,60,64.5,49-100,0.28,0.55,PASS,2.0,3,3,2.0,3.0,2.55
+front_hum_neurosci,Frontiers in Human Neuroscience,3.6,Q1,60,64.5,44-87,0.35,0.62,PASS,2.0,3,2,2.0,3.0,2.35
+front_plant_sci__plant_breeding,Frontiers in Plant Science / Sec. plant breeding,5.9,Q1,50,54.0,41-72,0.46,0.72,PASS,,,,,,
+front_genet,Frontiers in Genetics,3.0,Q2,60,61.0,50-98,0.25,0.58,FAIL: not Q1,,,,,,
+front_neurorobot,Frontiers in Neurorobotics,3.5,Q2,47,61.0,42-96,0.4,0.55,FAIL: not Q1,,,,,,
+front_psychiatry,Frontiers in Psychiatry,3.8,Q2,60,62.0,42-98,0.32,0.6,FAIL: not Q1,,,,,,
+front_robot_ai,Frontiers in Robotics and AI,3.7,Q2,60,66.5,49-94,0.28,0.6,FAIL: not Q1,,,,,,
+front_neurosci,Frontiers in Neuroscience,4.0,Q2,60,69.0,47-88,0.3,0.53,FAIL: not Q1,,,,,,
+front_plant_sci__plant_bioinformatics,Frontiers in Plant Science / Sec. plant bioinformatics,5.9,Q1,25,70.0,37-90,0.32,0.52,PASS,,,,,,
+front_agron,Frontiers in Agronomy,4.2,Q1,60,70.5,50-106,0.27,0.5,FAIL: median>70d,,,,,,
+front_bioeng_biotechnol,Frontiers in Bioengineering and Biotechnology,5.8,Q1,60,71.5,52-97,0.23,0.47,FAIL: median>70d,,,,,,
+front_bioinform,Frontiers in Bioinformatics,3.6,Q1,60,71.5,44-107,0.3,0.48,FAIL: median>70d,,,,,,
+front_aging_neurosci,Frontiers in Aging Neuroscience,5.2,Q1,60,72.0,55-114,0.2,0.47,FAIL: median>70d,,,,,,
+front_immunol,Frontiers in Immunology,7.0,Q1,60,72.0,51-92,0.25,0.48,FAIL: median>70d,,,,,,
+front_oncol,Frontiers in Oncology,3.4,Q2,60,75.0,50-106,0.25,0.4,"FAIL: not Q1, median>70d",,,,,,
+front_radiol,Frontiers in Radiology,4.0,Q1,53,75.0,58-113,0.17,0.45,FAIL: median>70d,,,,,,
+front_digit_health,Frontiers in Digital Health,5.2,Q1,60,75.5,52-98,0.25,0.4,FAIL: median>70d,,,,,,
+front_cardiovasc_med,Frontiers in Cardiovascular Medicine,3.0,Q2,60,77.5,56-115,0.18,0.42,"FAIL: not Q1, median>70d",,,,,,
+front_comput_neurosci,Frontiers in Computational Neuroscience,3.3,Q1,60,80.5,60-114,0.2,0.42,FAIL: median>70d,,,,,,
+front_artif_intell,Frontiers in Artificial Intelligence,6.7,Q1,60,81.0,55-109,0.2,0.37,FAIL: median>70d,,,,,,
+front_comput_sci,Frontiers in Computer Science,3.4,Q3,60,84.0,58-117,0.22,0.38,"FAIL: not Q1, median>70d",,,,,,

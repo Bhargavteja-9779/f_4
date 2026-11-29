@@ -11,7 +11,7 @@ def jifs(x):
     x = float(x); return 5 if x >= 6 else 4 if x >= 5 else 3 if x >= 4 else 2 if x >= 3 else 1
 rows = []
 for slug, st in stats.items():
-    nm = names.get(slug, slug); j = jif.get(nm, {})
+    base = slug.split("__")[0]; nm = names.get(base, slug) + ((" / Sec. " + slug.split("__")[1].replace("_", " ")) if "__" in slug else ""); j = jif.get(names.get(base, ""), {})
     q = j.get("JIF_rank_quartile", "?")
     rec = dict(slug=slug, journal=nm, JIF2025=j.get("JIF2025", "?"), quartile=q, n=st["n"], median=st["median"],
                IQR=f"{st['q1']:.0f}-{st['q3']:.0f}", le50=round(st["share_le50"], 2), le70=round(st["share_le70"], 2))
@@ -19,7 +19,7 @@ for slug, st in stats.items():
     if q != "Q1": fails.append("not Q1")
     if st["median"] > 70: fails.append("median>70d")
     rec["hard_filter"] = "PASS" if not fails else "FAIL: " + ", ".join(fails)
-    if not fails and slug in judg:
+    if not fails and slug in judg and "__" not in slug:
         g = judg[slug]
         s = dict(fit=float(g["fit"]), speed=speed(st["median"]), jif=jifs(j["JIF2025"]), similarity=float(g["similarity"]), risk=float(g["risk"]))
         rec.update(s); rec["weighted"] = round(.30*s["fit"] + .25*s["speed"] + .20*s["jif"] + .15*s["similarity"] + .10*s["risk"], 2)
