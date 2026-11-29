@@ -1,0 +1,4 @@
+method: blast_nn
+protocol: cluster30
+seed: 5
+config: {}
