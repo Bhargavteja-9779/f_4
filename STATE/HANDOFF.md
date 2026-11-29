@@ -10,6 +10,7 @@
 2. E.4: literature/matrix.csv with >=40 rows (read abstracts via Europe PMC/OpenAlex).
 3. E.5 novelty map; E.6 benchmark reference set (15-25 FPS Plant Breeding GP papers, full text via Europe PMC).
 ## Known problems
+- Tag push refused (HTTP 403 from git proxy): milestone tags mirrored in STATE/milestones.md.
 - Crossref rate-limits 'sample' queries (429): use rows= paging. frontiersin.org scraping ~1 page/s with 6 threads.
 - No R in the container: R .RData files read with pyreadr.
 ## HUMAN BLOCKERS

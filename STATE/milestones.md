@@ -1,0 +1,4 @@
+# Milestone tags (git tag push is refused by the session git proxy with HTTP 403; tags exist locally only, so they are mirrored here)
+| tag | commit | date |
+|---|---|---|
+| journal-selected | 96273f4 | 2026-11-29 |
