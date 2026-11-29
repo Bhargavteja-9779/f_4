@@ -1,0 +1,4 @@
+method: rf_aacdpc
+protocol: cluster30
+seed: 1
+config: {"n_estimators": 500, "max_features": "sqrt", "min_samples_leaf": 1}
