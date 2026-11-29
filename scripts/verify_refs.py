@@ -16,7 +16,7 @@ for line in open(inp):
         rows.append(done[key]); continue
     rec = dict(key=key, doi=doi, expected=frag, crossref_title="", year="", container="", authors="", status="", similarity="", checked_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), source="api.crossref.org")
     try:
-        if doi.lower().startswith("10.48550"):
+        if doi.lower().startswith("10.48550") or doi.lower().startswith("10.5281"):
             a = json.loads(urllib.request.urlopen("https://api.datacite.org/dois/" + urllib.parse.quote(doi), timeout=30).read())["data"]["attributes"]
             js = {"title": [a["titles"][0]["title"]], "issued": {"date-parts": [[a.get("publicationYear")]]}, "container-title": [a.get("publisher") if isinstance(a.get("publisher"), str) else "arXiv"],
                   "author": [{"family": c.get("familyName", c.get("name", "")), "given": c.get("givenName", "")} for c in a.get("creators", [])]}
@@ -28,6 +28,9 @@ for line in open(inp):
         rec["year"] = (js.get("issued", {}).get("date-parts") or [[None]])[0][0]
         rec["container"] = (js.get("container-title") or [""])[0]
         rec["authors"] = "; ".join(f"{a.get('family','')} {a.get('given','')[:1]}" for a in js.get("author", [])[:8])
+        import re as _re, unicodedata as _ud
+        norm = lambda x: _re.sub(r"\s+", " ", _re.sub(r"<[^>]+>", "", _ud.normalize("NFKC", x)).replace("\u2010", "-").replace("\u2011", "-").replace("\u2013", "-")).strip()
+        t = norm(t); frag = norm(frag); rec["crossref_title"] = t
         sim = difflib.SequenceMatcher(None, frag.lower(), t.lower()[:len(frag) + 20]).ratio() if frag else 1.0
         rec["similarity"] = round(sim, 2)
         rec["status"] = "VERIFIED" if (frag.lower() in t.lower() or sim > 0.8) else "TITLE_MISMATCH"

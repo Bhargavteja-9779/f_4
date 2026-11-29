@@ -1,0 +1,49 @@
+key,paper,year,venue,DOI,problem,dataset,size,method,protocol,baselines,metrics,headline_result,ablation,robustness,external_validation,statistics_used,code_available,limitations,gap_it_leaves,source_read
+prgminer2025,Duhan et al.,2025,Front Plant Sci,10.3389/fpls.2025.1411525,Predict R genes (Phase I) and 8 receptor classes (Phase II),Phytozome/PRGdb-derived R and non-R proteins,NA,DPC + CNN (TFLite released),random 9:1 + 10-fold CV,feature encodings,"accuracy, MCC",98.75% accuracy 10-fold; 95.72% independent; MCC 0.98/0.91,y (encodings),n,independent split,none,"y (GitHub, models)",negatives lack R domains; no identity control (benchmark subagent),"domain-matched negatives, identity-controlled splits",full text
+prpred2021,Wang et al.,2021,Front Bioeng Biotechnol,10.3389/fbioe.2020.645520,Plant R-protein prediction,PRGdb-based,~150 pos,CKSAAP + SVM,CV + independent,other predictors,"accuracy, MCC",high accuracy (per abstract),n,n,y,none,web,small; random negatives,homology/negative design,known/abstract
+prpred_drlf2021,Wang et al.,2021,Proteomics,10.1002/pmic.202100161,Plant R-protein prediction,prPred data,~150 pos,deep representation learning features (UniRep/BiLSTM) + classifier,CV + independent,prPred etc.,accuracy,improves on prPred (per abstract),n,n,y,none,web,same data issues,—,abstract
+pec_stacking2022,Chen et al.,2022,Front Plant Sci,10.3389/fpls.2022.912599,Plant R-protein prediction,PRGdb-based,NA,pairwise energy content + stacking,CV + independent,"prPred, prPred-DRLF",accuracy,improves (per abstract),n,n,y,none,NA,—,—,abstract
+plantdrppred2024,Jain et al.,2024,Proteomics,10.1002/pmic.202400261,Plant disease-resistance protein prediction,curated,NA,composition ML + PSSM + BLAST hybrid,validation <=40% identity,"BLAST, MERCI",AUROC,"AUROC 0.91-0.95, hybrid 0.98",y,n,y (<=40% id),none,web,negatives not domain-matched,domain-matched negatives,abstract
+nblrr_homology2022,Andolfo et al.,2022,Plant J,10.1111/tpj.15756,NB-LRR prediction by full-length homology,plant genomes,NA,homology search,genome annotation,domain search,recall,homology beats domain search for annotation (per abstract),n,n,n,none,NA,annotation not function,—,abstract
+nlrannotator2020,Steuernagel et al.,2020,Plant Physiol,10.1104/pp.19.01273,Annotate NLR loci,wheat genome,—,motif-based,annotation,NLR-parser,recall,annotates NLR repertoire independent of gene models,n,n,n,none,y,architecture only,immune function,abstract
+refplantnlr2021,Kourelis et al.,2021,PLoS Biol,10.1371/journal.pbio.3001124,Reference set of validated NLRs,RefPlantNLR,481 (415 v20200528),curation; NLRtracker,benchmark annotation tools,NLR-Annotator etc.,—,canonical features of validated NLRs,n,n,n,none,y (Zenodo),NLR only,"non-NLR receptors, negatives",abstract
+resistify2025,Smith et al.,2025,Bioinform Biol Insights,10.1177/11779322241308944,NLR classification,Solanaceae genomes,—,domain/motif classifier,RefPlantNLR,NLRtracker,agreement,fast NLR classifier,n,n,y,none,y,architecture only,—,abstract
+plantnlratlas2023,Liu et al.,2023,Front Plant Sci,10.3389/fpls.2023.1178069,NLR atlas,100 plant genomes,~68k,domain annotation,—,—,—,atlas,n,n,n,—,y,architecture-defined,—,abstract
+nlrscape2022,Martin et al.,2022,Nucleic Acids Res,10.1093/nar/gkac1014,NLR atlas,UniProt,~80k,clustering,—,—,—,atlas of plant NLRs,n,n,n,—,y,architecture-defined,—,known/abstract
+mlrgenes2026,Liu et al.,2026,Plant Physiol,10.1093/plphys/kiag276,ML for R-gene discovery (review),—,—,review,—,—,—,ML for R-gene discovery,n,n,n,—,—,review,evaluation rigour,abstract
+nlr_alphabet2023,Contreras et al.,2023,EMBO Rep,10.15252/embr.202357495,NLR nomenclature/biology review,—,—,review,—,—,—,NLR classes and functions,n,n,n,—,—,review,—,known/abstract
+prr_ngou2021,Ngou et al.,2021,Nature,10.1038/s41586-021-03316-6,PRR–NLR interplay,Arabidopsis,—,genetics,—,—,—,PRRs required for NLR immunity,n,n,n,—,—,biology,—,known/abstract
+rk_pathogen2017,"Tang, Wang & Zhou",2017,Plant Cell,10.1105/tpc.16.00891,Receptor kinases in plant–pathogen interactions,review,—,review,—,—,—,RKs beyond PRRs,n,n,n,—,—,review,—,known/abstract
+lrrrlk_evol2017,Liu et al.,2017,BMC Evol Biol,10.1186/s12862-017-0891-5,Evolution of LRR-RLKs,plant genomes,—,phylogenetics,—,—,—,LRR-RLK diversification across plants,n,n,n,—,—,—,function prediction,known/abstract
+erecta2013,Shpak,2013,J Integr Plant Biol,10.1111/jipb.12108,ERECTA family in development,Arabidopsis,—,review,—,—,—,developmental roles of LRR-RLKs,n,n,n,—,—,—,—,known/abstract
+integrated_decoy2014,Cesari et al.,2014,Front Plant Sci,10.3389/fpls.2014.00606,Integrated decoy model,—,—,hypothesis,—,—,—,NLR pairs with decoy domains,n,n,n,—,—,—,—,known/abstract
+renseq2013,Jupe et al.,2013,Plant J,10.1111/tpj.12307,NB-LRR enrichment sequencing,potato,—,RenSeq,—,—,—,reannotation of NB-LRRs,n,n,n,—,—,—,—,known/abstract
+renseq_smrt2016,Witek et al.,2016,Nat Biotechnol,10.1038/nbt.3540,Accelerated R-gene cloning,potato,—,SMRT-RenSeq,—,—,—,cloned Rpi-amr3,n,n,n,—,—,—,—,known/abstract
+nlr_highthroughput2025,Brabham et al.,2025,Nat Plants,10.1038/s41477-025-02110-w,Discover functional NLRs at scale,wheat etc.,—,expression + transformation,phenotyping,—,—,functional NLRs from expression level (per abstract),n,n,n,—,—,experimental,computational prioritisation precision,abstract
+nlr_diversity2018,Monteiro et al.,2018,Annu Rev Phytopathol,10.1146/annurev-phyto-080417-045817,NLR diversity review,—,—,review,—,—,—,—,n,n,n,—,—,review,—,known/abstract
+jones_dangl2006,Jones & Dangl,2006,Nature,10.1038/nature05286,Plant immune system model,—,—,review,—,—,—,PTI/ETI zig-zag model,n,n,n,—,—,review,—,known/abstract
+fls2_2000,Gomez-Gomez & Boller,2000,Mol Cell,10.1016/S1097-2765(00)80265-8,Flagellin receptor,Arabidopsis,—,genetics,—,—,—,FLS2 LRR-RLK immune receptor,n,n,n,—,—,—,—,known/abstract
+efr2006,Zipfel et al.,2006,Cell,10.1016/j.cell.2006.03.037,EF-Tu receptor,Arabidopsis,—,genetics,—,—,—,EFR LRR-RLK,n,n,n,—,—,—,—,known/abstract
+xa21_1995,Song et al.,1995,Science,10.1126/science.270.5243.1804,Xa21 cloning,rice,—,map-based cloning,—,—,—,RLK-type R gene,n,n,n,—,—,—,—,known/abstract
+bri1_1997,Li & Chory,1997,Cell,10.1016/S0092-8674(00)80357-8,Brassinosteroid receptor,Arabidopsis,—,genetics,—,—,—,BRI1 developmental LRR-RLK,n,n,n,—,—,—,—,known/abstract
+clv1_1997,"Clark, Williams & Meyerowitz",1997,Cell,10.1016/S0092-8674(00)80239-1,Meristem receptor,Arabidopsis,—,genetics,—,—,—,CLV1 developmental LRR-RLK,n,n,n,—,—,—,—,known/abstract
+prgdb4_2022,Calle Garcia et al.,2021,Nucleic Acids Res,10.1093/nar/gkab1087,R-gene database,PRGdb 4.0,153 reference genes,curation,—,—,—,reference cloned R genes,n,n,n,—,y,—,—,known/abstract
+mmseqs2_2017,Steinegger & Soding,2017,Nat Biotechnol,10.1038/nbt.3988,Fast sensitive search/clustering,—,—,MMseqs2,—,BLAST,—,sensitive and fast,n,n,n,—,y,—,—,known/abstract
+esm2_2023,Lin et al.,2023,Science,10.1126/science.ade2574,Protein language models,UniRef,—,ESM-2,—,—,—,PLM embeddings encode structure,n,n,n,—,y,—,—,known/abstract
+blast1997,Altschul et al.,1997,Nucleic Acids Res,10.1093/nar/25.17.3389,Homology search,—,—,BLAST,—,—,—,—,n,n,n,—,y,—,—,known/abstract
+pfam2021,Mistry et al.,2020,Nucleic Acids Res,10.1093/nar/gkaa913,Protein families,Pfam,—,HMMs,—,—,—,—,n,n,n,—,y,—,—,known/abstract
+pfam2025,Paysan-Lafosse et al.,2024,Nucleic Acids Res,10.1093/nar/gkae997,Pfam update,Pfam,—,HMMs,—,—,—,—,n,n,n,—,y,—,—,known/abstract
+hmmer_eddy2011,Eddy,2011,PLoS Comput Biol,10.1371/journal.pcbi.1002195,Profile HMM search,—,—,HMMER3,—,—,—,—,n,n,n,—,y,—,—,known/abstract
+datasail2025,Joeres et al.,2025,Nat Commun,10.1038/s41467-025-58606-8,Leakage-reduced splitting,biomedical,—,DataSAIL,similarity-aware splits,random,—,similarity-aware splitting reduces inflation (per abstract),n,n,n,—,y,generic,plant R-protein application,abstract
+protify2026,Rafailidis et al.,2026,bioRxiv,10.64898/2026.11.04.764373,PLM evaluation and homology leakage,many tasks,—,benchmark,homology-aware,—,—,task dependence and homology leakage,n,n,n,—,—,generic,plant immunity,abstract
+dome2021,Walsh et al.,2021,Nat Methods,10.1038/s41592-021-01205-4,ML validation recommendations,—,—,DOME guidelines,—,—,—,—,n,n,n,—,—,—,—,known/abstract
+kapoor2023,Kapoor & Narayanan,2023,Patterns,10.1016/j.patter.2023.100804,Leakage in ML science,survey,—,taxonomy,—,—,—,leakage widespread,n,n,n,—,—,—,—,known/abstract
+geirhos2020,Geirhos et al.,2020,Nat Mach Intell,10.1038/s42256-020-00257-z,Shortcut learning,—,—,perspective,—,—,—,—,n,n,n,—,—,—,—,known/abstract
+uniprot2025,UniProt Consortium,2024,Nucleic Acids Res,10.1093/nar/gkae1010,Protein knowledgebase,UniProt,—,—,—,—,—,—,n,n,n,—,y,—,—,known/abstract
+go2023,Gene Ontology Consortium,2023,Genetics,10.1093/genetics/iyad031,GO knowledgebase,GO,—,—,—,—,—,—,n,n,n,—,y,—,—,known/abstract
+quickgo2009,Binns et al.,2009,Bioinformatics,10.1093/bioinformatics/btp536,GO browser/API,QuickGO,—,—,—,—,—,—,n,n,n,—,y,—,—,known/abstract
+deeploc2_2022,Thumuluri et al.,2022,Nucleic Acids Res,10.1093/nar/gkac278,Localisation with PLMs,UniProt,—,ESM/ProtT5,homology partitioned,DeepLoc 1,accuracy,homology-partitioned PLM predictor,y,n,y,—,y,not immunity,—,known/abstract
+cdhit2006,Li & Godzik,2006,Bioinformatics,10.1093/bioinformatics/btl158,Clustering,—,—,CD-HIT,—,—,—,—,n,n,n,—,y,—,—,known/abstract
+cksaap_chen2007,"Chen, Kurgan & Ruan",2007,BMC Struct Biol,10.1186/1472-6807-7-25,k-spaced pair features,—,—,CKSAAP,—,—,—,—,n,n,n,—,—,—,—,known/abstract
+saito2015,Saito & Rehmsmeier,2015,PLoS One,10.1371/journal.pone.0118432,PR vs ROC under imbalance,—,—,—,—,—,—,PR curves more informative under imbalance,n,n,n,—,—,—,—,known/abstract
+wilson1927,Wilson,1927,JASA,10.1080/01621459.1927.10502953,Binomial interval,—,—,Wilson score interval,—,—,—,—,n,n,n,—,—,—,—,known/abstract

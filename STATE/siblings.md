@@ -20,3 +20,6 @@ Recheck before tagging topic-frozen.
 | f_2 | P2_literature | Front. Microbiol. (Antimicrobials) | Breakpoint drift as label noise in public AST data | NCBI BioSample antibiograms |
 | f_3 | P4_literature | Front. Plant Sci. (Technical Advances) | Environment-level conformal intervals for untested environments (GxE) | G2F maize, SoyNAM |
 Result: f_4's C1 overlaps f_1 (method + data) and f_3 (method + SoyNAM). f_4 abandons C1 and excludes these topics/datasets.
+
+## Recheck 3 — 2026-11-29T22:35Z (before topic-frozen for R1)
+f_1 conformal FDR selection (GP); f_2 AST breakpoint drift; f_3 environment-level conformal GP. No overlap with R1 (plant R-protein predictor re-evaluation).

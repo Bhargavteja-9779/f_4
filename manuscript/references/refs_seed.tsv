@@ -1,61 +1,53 @@
 # key	doi	expected title fragment
-meuwissen2001	10.1093/genetics/157.4.1819	Prediction of total genetic value using genome-wide dense marker maps
-vanraden2008	10.3168/jds.2007-0980	Efficient methods to compute genomic predictions
-crossa2017	10.1016/j.tplants.2017.08.011	Genomic Selection in Plant Breeding: Methods, Models, and Perspectives
-perez2014	10.1534/genetics.114.164442	Genome-Wide Regression and Prediction with the BGLR Statistical Package
-endelman2011	10.3835/plantgenome2011.08.0024	Ridge Regression and Other Kernels for Genomic Selection with R Package rrBLUP
-crossa2010	10.1534/genetics.110.118521	Prediction of Genetic Values of Quantitative Traits in Plant Breeding Using Pedigree and Molecular Markers
-daetwyler2013	10.1534/genetics.112.147983	Genomic Prediction in Animals and Plants: Simulation of Data, Validation, Reporting, and Benchmarking
-habier2007	10.1534/genetics.107.081190	The Impact of Genetic Relationship Information on Genome-Assisted Breeding Values
-riedelsheimer2013	10.1534/genetics.113.150227	Genomic Predictability of Interconnected Biparental Maize Populations
-scutari2016	10.1371/journal.pgen.1006288	Using Genetic Distance to Infer the Accuracy of Genomic Prediction
-lorenz2015	10.2135/cropsci2014.12.0827	Adding Genetically Distant Individuals to Training Populations Reduces Genomic Prediction Accuracy in Barley
-werner2020	10.3389/fpls.2020.592977	How Population Structure Impacts Genomic Selection Accuracy in Cross-Validation
-xavier2016	10.1534/g3.116.032268	Assessing Predictive Properties of Genome-Wide Selection in Soybeans
-zhao2011	10.1038/ncomms1467	Genome-wide association mapping reveals a rich genetic architecture of complex traits in Oryza sativa
-azodi2019	10.1534/g3.119.400498	Benchmarking Parametric and Machine Learning Models for Genomic Prediction of Complex Traits
-montesinos2021	10.1186/s12864-020-07319-x	A review of deep learning applications for genomic selection
-easygese2025	10.1186/s12864-025-12129-0	EasyGeSe
-jarquin2014	10.1007/s00122-013-2243-1	A reaction norm model for genomic selection using high-dimensional genomic and environmental data
-rincent2012	10.1534/genetics.112.141473	Maximizing the Reliability of Genomic Selection by Optimizing the Calibration Set of Reference Individuals
-isidro2015	10.1007/s00122-014-2418-4	Training set optimization under population structure in genomic selection
-heslot2012	10.2135/cropsci2011.06.0297	Genomic Selection in Plant Breeding: A Comparison of Models
-vovk2005	10.1007/b106715	Algorithmic Learning in a Random World
-lei2018	10.1080/01621459.2017.1307116	Distribution-Free Predictive Inference for Regression
-romano2019	10.48550/arXiv.1905.03222	Conformalized Quantile Regression
-tibshirani2019	10.48550/arXiv.1904.06019	Conformal Prediction Under Covariate Shift
-barber2023	10.1214/23-AOS2276	Conformal prediction beyond exchangeability
-angelopoulos2023	10.1561/2200000101	Conformal Prediction: A Gentle Introduction
-jin2023	10.48550/arXiv.2210.01408	Selection by Prediction with Conformal p-values
-jin2025weighted	10.1093/biomet/asaf066	Model-free selective inference under covariate shift via weighted conformal p
-dunn2023	10.1080/01621459.2022.2060112	Distribution-Free Prediction Sets for Two-Layer Hierarchical Models
-gibbs2025	10.1093/jrsssb/qkaf008	Conformal prediction with conditional guarantees
-bai2025	10.1021/acs.jcim.5c01633	Conformal Selection for Efficient and Accurate Compound Screening in Drug Discovery
-hou2024	10.1038/s41588-024-01792-w	Calibrated prediction intervals for polygenic scores across diverse contexts
-ding2023	10.1038/s41586-023-06079-4	Polygenic scoring accuracy varies across the genetic ancestry continuum
-benjamini1995	10.1111/j.2517-6161.1995.tb02031.x	Controlling the False Discovery Rate
-bnn2026	10.1007/s00122-025-05127-z	Bayesian neural networks for genomic prediction
-mulpheg2p2026	10.1111/nph.71461	PheG2P
-genomes2fields2023	10.1186/s13104-023-06421-z	Genomes to Fields 2022 Maize genotype by Environment Prediction Competition
-heffner2009	10.2135/cropsci2008.08.0512	Genomic Selection for Crop Improvement
-bernardo2007	10.2135/cropsci2006.11.0690	Prospects for Genomewide Selection for Quantitative Traits in Maize
-gibbs2021aci	10.48550/arXiv.2106.00170	Adaptive Conformal Inference Under Distribution Shift
-cauchois2024	10.1080/01621459.2023.2298037	Robust Validation: Confident Predictions Even When Distributions Shift
-wang2020pgs	10.1038/s41467-020-17719-y	Theoretical and empirical quantification of the accuracy of polygenic scores in ancestry divergent populations
-
-fps_selectionaware2026	10.3389/fpls.2026.1951182	Selection-aware metrics provide complementary decision-level information
-fps_pearson2024	10.3389/fpls.2024.1480463	Using the Pearson
-fps_classsoy2026	10.3389/fpls.2026.1770360	Classification-based genomic prediction for early identification
-fps_stackcoffee2024	10.3389/fpls.2024.1373318	Enhancing genomic prediction with Stacking Ensemble Learning
-fps_eucalyptus2024	10.3389/fpls.2024.1462285	Genomic selection in forest trees comes to life
-fps_hybridkernel2025	10.3389/fpls.2025.1605202	Enhancing wheat genomic prediction by a hybrid kernel approach
-fps_envuncert2026	10.3389/fpls.2025.1754446	Rethinking genomic selection under environmental uncertainty
-fps_shinygs2024	10.3389/fpls.2024.1480902	ShinyGS
-fps_pnngs2024	10.3389/fpls.2024.1410596	PNNGS
-fps_redclover2024	10.3389/fpls.2024.1407609	Including marker x environment interactions improves genomic prediction in red clover
-g2f_genetics2024	10.1093/genetics/iyae195	Global Genotype by Environment Prediction Competition
-yarrow_hazel2024	10.1007/s00122-024-04687-w	Using machine learning to combine genetic and environmental data for maize grain yield predictions
-diers2018	10.1534/g3.118.200332	Genetic Architecture of Soybean Yield and Agronomic Traits
-song2017	10.3835/plantgenome2016.10.0109	Genetic Characterization of the Soybean Nested Association Mapping Population
-confhier2024	10.48550/arXiv.2411.13479	Conformal Prediction for Hierarchical Data
-selhier2025	10.48550/arXiv.2501.02514	Selection from Hierarchical Data with Conformal e-values
+prgminer2025	10.3389/fpls.2025.1411525	PRGminer
+prpred_drlf2021	10.1002/pmic.202100161	prPred-DRLF
+pec_stacking2022	10.3389/fpls.2022.912599	Prediction of Plant Resistance Proteins Based on Pairwise Energy Content
+plantdrppred2024	10.1002/pmic.202400261	Prediction of Plant Resistance Proteins Using Alignment
+nblrr_homology2022	10.1111/tpj.15756	Prediction of NB-LRR resistance genes based on full-length sequence homology
+nlrannotator2020	10.1104/pp.19.01273	The NLR-Annotator Tool
+refplantnlr2021	10.1371/journal.pbio.3001124	RefPlantNLR is a comprehensive collection
+resistify2025	10.1177/11779322241308944	Resistify
+plantnlratlas2023	10.3389/fpls.2023.1178069	PlantNLRatlas
+nlrscape2022	10.1093/nar/gkac1014	NLRscape
+mlrgenes2026	10.1093/plphys/kiag276	Machine learning empowers precise discovery of disease-resistance genes
+nlr_alphabet2023	10.15252/embr.202357495	NLR receptors in plant immunity
+prr_ngou2021	10.1038/s41586-021-03316-6	Pattern-recognition receptors are required for NLR-mediated plant immunity
+rk_pathogen2017	10.1105/tpc.16.00891	Receptor Kinases in Plant-Pathogen Interactions
+prr_review2014	10.1016/j.it.2014.05.004	Plant pattern-recognition receptors
+lrrrlk_evol2017	10.1186/s12862-017-0891-5	Origin and diversification of leucine-rich repeat receptor-like protein kinase
+erecta2013	10.1111/jipb.12108	Diverse Roles of ERECTA Family Genes in Plant Development
+integrated_decoy2014	10.3389/fpls.2014.00606	integrated decoy
+ids_review2018	10.1104/pp.18.01134	Plant NLRs with Integrated Domains
+renseq2013	10.1111/tpj.12307	Resistance gene enrichment sequencing (RenSeq)
+renseq_smrt2016	10.1038/nbt.3540	Accelerated cloning of a potato late blight
+nlr_highthroughput2025	10.1038/s41477-025-02110-w	Discovery of functional NLRs
+nlr_diversity2018	10.1146/annurev-phyto-080417-045817	Structural, Functional, and Genomic Diversity of Plant NLR Proteins
+mmseqs2_2017	10.1038/nbt.3988	MMseqs2 enables sensitive protein sequence searching
+esm2_2023	10.1126/science.ade2574	Evolutionary-scale prediction of atomic-level protein structure
+blast1997	10.1093/nar/25.17.3389	Gapped BLAST and PSI-BLAST
+pfam2021	10.1093/nar/gkaa913	Pfam: The protein families database in 2021
+pfam2025	10.1093/nar/gkae997	The Pfam protein families database: embracing AI/ML
+hmmer_eddy2011	10.1371/journal.pcbi.1002195	Accelerated Profile HMM Searches
+datasail2025	10.1038/s41467-025-58606-8	Data splitting to avoid information leakage with DataSAIL
+protify2026	10.64898/2026.11.04.764373	Protify
+dome2021	10.1038/s41592-021-01205-4	DOME: recommendations for supervised machine learning validation in biology
+kapoor2023	10.1016/j.patter.2023.100804	Leakage and the reproducibility crisis in machine-learning-based science
+geirhos2020	10.1038/s42256-020-00257-z	Shortcut learning in deep neural networks
+uniprot2025	10.1093/nar/gkae1010	UniProt: the Universal Protein Knowledgebase in 2025
+go2023	10.1093/genetics/iyad031	The Gene Ontology knowledgebase in 2023
+quickgo2009	10.1093/bioinformatics/btp536	QuickGO
+deeploc2_2022	10.1093/nar/gkac278	DeepLoc 2.0
+cdhit2006	10.1093/bioinformatics/btl158	Cd-hit: a fast program for clustering and comparing large sets of protein
+jones_dangl2006	10.1038/nature05286	The plant immune system
+fls2_2000	10.1016/S1097-2765(00)80265-8	FLS2
+efr2006	10.1016/j.cell.2006.03.037	Perception of the Bacterial PAMP EF-Tu by the Receptor EFR
+xa21_1995	10.1126/science.270.5243.1804	A receptor kinase-like protein encoded by the rice disease resistance gene, Xa21
+bri1_1997	10.1016/S0092-8674(00)80357-8	A Putative Leucine-Rich Repeat Receptor Kinase Involved in Brassinosteroid
+clv1_1997	10.1016/S0092-8674(00)80239-1	The CLAVATA1 Gene Encodes a Putative Receptor Kinase
+prgdb4_2022	10.1093/nar/gkab1087	PRGdb 4.0
+wilson1927	10.1080/01621459.1927.10502953	Probable Inference, the Law of Succession, and Statistical Inference
+sklearn2011	10.48550/arXiv.1201.0490	Scikit-learn: Machine Learning in Python
+pytorch2019	10.48550/arXiv.1912.01703	PyTorch: An Imperative Style
+cksaap_chen2007	10.1186/1472-6807-7-25	Prediction of flexible/rigid regions from protein sequences using k-spaced amino acid pairs
+saito2015	10.1371/journal.pone.0118432	The Precision-Recall Plot Is More Informative than the ROC Plot
+prpred2021	10.3389/fbioe.2020.645520	prPred: A Predictor to Identify Plant Resistance Proteins
