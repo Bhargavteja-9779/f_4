@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Re-evaluating plant disease-resistance protein predictors under homology and domain control"
+authors:
+  - family-names: "AUTHOR_PLACEHOLDER"
+    given-names: "AUTHOR_PLACEHOLDER"
+version: 0.1.0
+date-released: 2026-11-30
+license: MIT
