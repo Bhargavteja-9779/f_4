@@ -1,0 +1,9 @@
+data/raw/
+data/processed/*.npz
+data/processed/*.parquet
+__pycache__/
+*.pyc
+.pytest_cache/
+*.part
+results/runs/**/checkpoint*
+benchmark/fulltext/

@@ -12,3 +12,11 @@ visible, f_4 applies the deterministic diversification rule (E.2b.4): position (
 kill-test survivors, and prefers a research domain different from the most "default" computational
 choice (generic ML/AI in Front. AI / Digital Health), which siblings are most likely to take.
 Recheck before tagging topic-frozen.
+
+## Recheck 2 — 2026-11-29T22:40Z (pre topic-frozen)
+| repo | phase | journal | topic | primary data |
+|---|---|---|---|---|
+| f_1 | P1_topic_discovery | Front. Plant Sci. | FDR-controlled conformal selection of breeding candidates under relatedness shift | EasyGeSe (all species) |
+| f_2 | P2_literature | Front. Microbiol. (Antimicrobials) | Breakpoint drift as label noise in public AST data | NCBI BioSample antibiograms |
+| f_3 | P4_literature | Front. Plant Sci. (Technical Advances) | Environment-level conformal intervals for untested environments (GxE) | G2F maize, SoyNAM |
+Result: f_4's C1 overlaps f_1 (method + data) and f_3 (method + SoyNAM). f_4 abandons C1 and excludes these topics/datasets.

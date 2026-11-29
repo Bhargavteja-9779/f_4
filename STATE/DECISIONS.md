@@ -10,3 +10,7 @@
 - Chosen: C1 — distribution-free prediction intervals and FDR-controlled line selection for genomic prediction under realistic breeding shifts (new families, new years/environments, distant populations), with a relatedness-aware calibration scheme.
 - Alternatives: 15 others in literature/candidates.md; C14, C2, C5, C12, C15 failed the kill test (subsumed, incremental, or too close to 2025-2026 work).
 - Siblings: none had chosen a topic (STATE/siblings.md); C1 is outside the default ML/medical domains. Recheck before topic-frozen.
+
+## 2026-11-29 Topic C1 withdrawn (sibling overlap)
+- Evidence: STATE/siblings.md (recheck 2). Decision rule E.2b.5: higher N changes direction. Journal stays Frontiers in Plant Science (allowed to share a journal).
+- Return to E.2 with new candidate list excluding conformal-GP topics and sibling primary datasets.

@@ -1,25 +1,18 @@
 {
-  "phase": "P1-4_literature_prior_art",
-  "step": "E.6_benchmark",
+  "phase": "P1-4_topic_rediscovery",
+  "step": "E.2_candidates_round2",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
     "D.1-D.5",
     "D.6",
-    "E.1",
-    "E.2-E.3",
-    "E.4",
-    "E.5"
+    "E.1"
   ],
-  "next_action": "E.6.1: build benchmark/reference_set.csv (15-25 FPS GP Original Research papers 2024-2026), fetch full texts (Europe PMC), score rubric",
+  "next_action": "E.2 round 2: new candidates excluding conformal-GP and datasets EasyGeSe/SoyNAM/G2F (siblings f_1, f_3); check phenomic-selection calibration transfer (Rincent NIRS data, doi:10.15454/MB4G3T) and other directions",
   "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
-  "topic": "Distribution-free (conformal) prediction intervals and FDR-controlled line selection for genomic prediction under realistic breeding shifts (new families, new years/environments, distant populations), with relatedness-aware calibration",
-  "method": "GBLUP/ridge, Bayesian and ML genomic predictors + split/CQR/weighted/Mondrian conformal; proposed genomic-relationship-weighted conformal calibration; conformal selection (BH on conformal p-values)",
-  "datasets": [
-    "SoyNAM (CRAN SoyNAM 1.6.2): 40 soybean RIL families x 18 environments 2011-2013",
-    "CIMMYT wheat 599 lines (CRAN BGLR 1.1.4)",
-    "EasyGeSe plant datasets (Zenodo 15348871, CC-BY-4.0): rice, maize, barley, lentil, bean, wheat G, soybean, loblolly pine"
-  ],
+  "topic": null,
+  "method": null,
+  "datasets": null,
   "review_round": 0,
   "open_fatal": 0,
   "open_major": 0,
@@ -32,5 +25,5 @@
   "session_seq": 1,
   "working_branch": "pnbt/festive-feynman-mv8x2p",
   "last_commit": null,
-  "updated_utc": "2026-11-29T21:54:10+00:00"
+  "updated_utc": "2026-11-29T22:04:24+00:00"
 }

@@ -1,0 +1,40 @@
+{
+ "soynam": {
+  "n": 5544,
+  "p": 4315,
+  "families": 40,
+  "years": [
+   "2011",
+   "2012",
+   "2013"
+  ]
+ },
+ "wheat": {
+  "n": 599,
+  "p": 1183,
+  "groups": [
+   105,
+   186,
+   67,
+   176,
+   65
+  ]
+ },
+ "rice": {
+  "n": 352,
+  "p": 25815,
+  "traits": [
+   "Flowering_time_at_Arkansas",
+   "Plant_height",
+   "Panicle_length",
+   "Seed_length"
+  ],
+  "groups": [
+   87,
+   81,
+   55,
+   52,
+   77
+  ]
+ }
+}
