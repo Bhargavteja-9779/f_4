@@ -2,7 +2,7 @@
 """D.3: sample Frontiers Original Research articles via Crossref (by ISSN, date window),
 then scrape Received/Accepted/Published dates + article type + section from frontiersin.org.
 Usage: sample_timelines.py <slug> <ISSN> <from-date> <until-date> <n_target> [section_substring]"""
-import urllib.error, sys, re, csv, json, random, time, urllib.request, urllib.parse
+import os, urllib.error, sys, re, csv, json, random, time, urllib.request, urllib.parse
 from datetime import datetime
 slug, issn, d0, d1, n_target = sys.argv[1:6]
 sec_filter = sys.argv[6] if len(sys.argv) > 6 else None
@@ -19,7 +19,7 @@ def get(url, t=40, tries=6):
 q = f"https://api.crossref.org/works?filter=issn:{issn},from-pub-date:{d0},until-pub-date:{d1},type:journal-article&rows=1000&select=DOI,title&sample=" 
 # crossref 'sample' max 100; draw several samples
 dois = set()
-js = json.loads(get(f"https://api.crossref.org/works?filter=issn:{issn},from-pub-date:{d0},until-pub-date:{d1},type:journal-article&rows=400&select=DOI"))
+js = json.loads(get(f"https://api.crossref.org/works?filter=issn:{issn},from-pub-date:{d0},until-pub-date:{d1},type:journal-article&rows={int(os.environ.get("ROWS","400"))}&select=DOI"))
 dois.update(i["DOI"] for i in js["message"]["items"])
 dois = sorted(dois); random.Random(0).shuffle(dois)
 out = f"journal_selection/timeline_samples/{slug}.csv"
