@@ -61,3 +61,4 @@ All seeds are run; no early stopping on evaluation data; neural models use early
 
 ## Deviations
 (none yet)
+- 2026-11-29 (before any model was trained or evaluated): the locked-test selection drew 20% of clu30 *clusters* per group, which put 39 of 68 N_dev proteins in the locked test because N_dev clusters are few and large. Replaced by a greedy draw of shuffled clusters (same seed) until ~20% of *proteins* per group is reached, skipping clusters that would exceed 1.5x the target. Justification: keep enough developmental receptors in the development set for E3; decided from counts only.
