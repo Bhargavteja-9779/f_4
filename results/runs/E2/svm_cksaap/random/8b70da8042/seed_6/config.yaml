@@ -1,0 +1,4 @@
+method: svm_cksaap
+protocol: random
+seed: 6
+config: {"C": 10, "gamma": "scale"}

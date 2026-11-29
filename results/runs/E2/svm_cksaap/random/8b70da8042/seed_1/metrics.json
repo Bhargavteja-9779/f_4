@@ -1,0 +1,14 @@
+{
+ "auroc_N_gen": 0.9974925727866905,
+ "auroc_N_gen_len": 0.9916179438091789,
+ "auroc_N_dev": 0.672362724994304,
+ "auprc_N_gen": 0.9855847358098955,
+ "seconds": 18.885007619857788,
+ "method": "svm_cksaap",
+ "protocol": "random",
+ "seed": 1,
+ "config": {
+  "C": 10,
+  "gamma": "scale"
+ }
+}
