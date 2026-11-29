@@ -1,0 +1,75 @@
+{
+ "best": {
+  "n_estimators": 500,
+  "max_features": "sqrt",
+  "min_samples_leaf": 1
+ },
+ "grid_results": [
+  [
+   0.9929002206943384,
+   {
+    "n_estimators": 500,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+   }
+  ],
+  [
+   0.9915257618198795,
+   {
+    "n_estimators": 500,
+    "max_features": "sqrt",
+    "min_samples_leaf": 5
+   }
+  ],
+  [
+   0.9892076224429166,
+   {
+    "n_estimators": 500,
+    "max_features": 0.1,
+    "min_samples_leaf": 1
+   }
+  ],
+  [
+   0.9881156098803158,
+   {
+    "n_estimators": 500,
+    "max_features": 0.1,
+    "min_samples_leaf": 5
+   }
+  ],
+  [
+   0.9904857397504456,
+   {
+    "n_estimators": 500,
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+   }
+  ],
+  [
+   0.9859837874543756,
+   {
+    "n_estimators": 500,
+    "max_features": 0.3,
+    "min_samples_leaf": 5
+   }
+  ],
+  [
+   0.991937441643324,
+   {
+    "n_estimators": 500,
+    "max_features": "log2",
+    "min_samples_leaf": 1
+   }
+  ],
+  [
+   0.9926436635260165,
+   {
+    "n_estimators": 500,
+    "max_features": "log2",
+    "min_samples_leaf": 5
+   }
+  ]
+ ],
+ "seconds": 161.83386778831482,
+ "protocol": "inner 3-fold, same split type, seed 0, all development training-eligible rows"
+}
