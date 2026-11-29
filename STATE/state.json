@@ -13,7 +13,7 @@
     "E.6a",
     "F.2"
   ],
-  "next_action": "Wait for ESM embeddings (scripts/compute_embeddings.py), compute dev all-vs-all blastp (data/interim/dev_allvsall.blastp.tsv), then run E2: rf_aacdpc svm_cksaap esm8m_lr esm35m_lr blast_nn dpccnn",
+  "next_action": "Finish ESM2-35M embeddings -> run E2 esm35m_lr, E3 esm35m_lr; run E2 dpccnn (slow, ~hours); then run_all.py --release; then scripts/make_tables.py, make_figures.py, statistics.json; then manuscript",
   "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
   "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
   "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -35,5 +35,5 @@
   "session_seq": 1,
   "working_branch": "pnbt/festive-feynman-mv8x2p",
   "last_commit": null,
-  "updated_utc": "2026-11-29T22:35:39+00:00"
+  "updated_utc": "2026-11-29T23:16:31+00:00"
 }

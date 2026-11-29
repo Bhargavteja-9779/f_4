@@ -18,3 +18,6 @@
 ## 2026-11-29 Topic round 2 -> R1 (R-protein predictor re-evaluation)
 - Alternatives: R2 phenomic calibration transfer (failed: only 2 open spectral datasets), R8 gas-exchange PIML (prior art + access risk); 12 others scored lower (literature/candidates.md).
 - Journal unchanged (Front. Plant Sci.); likely section Plant Bioinformatics or Plant Pathogen Interactions (to be decided with E.6 reference set).
+
+## 2026-11-30 Post-hoc decomposition of E2 N_dev AUROC (exploratory)
+- Observation: P-vs-N_dev AUROC 0.84-0.94 for several models, but restricted to architecture-matched positives every model is <=0.51. Decision: report both; treat the matched analysis as exploratory (added to PREREGISTRATION deviations before any release run).
