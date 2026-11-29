@@ -4,3 +4,5 @@
 - 2026-11-29T21:50Z [E.2-E.3] 16 candidate directions scored; kill test -> C1 (conformal GP under breeding shifts) survives.
 - 2026-11-29T21:54Z [E.4-E.5] literature matrix (58 rows), 59/59 references verified (Crossref/DataCite), gap statement, novelty map.
 - 2026-11-29T22:07Z [E.2-E.3 r2] 15 new candidates; R1 (R-protein predictors under homology/domain control) selected; topic written to state.json for siblings.
+- 2026-11-29T22:28Z [G.E1-dev] released PRGminer on development rows: N_dev called R 57/57; N_gen 3.9%; positives 99.6-100%. Locked/external rows untouched (release only).
+- 2026-11-29T22:28Z [E.6.1] benchmark reference set rebuilt for R1 (16 FPS sequence-predictor Original Research papers) and scored from full text by a subagent.

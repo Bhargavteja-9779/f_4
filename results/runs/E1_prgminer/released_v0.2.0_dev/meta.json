@@ -1,0 +1,14 @@
+{
+ "prgminer_commit": "15322bf61fc08bc8efcc534a60fc4f134f00981b",
+ "sets": [
+  [
+   "benchmark_dev",
+   8015,
+   0.6737594818667331
+  ]
+ ],
+ "threshold": 0.5,
+ "python": "3.13.18",
+ "cpu": "x86_64",
+ "n_cpu": 4
+}
