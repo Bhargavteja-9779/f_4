@@ -1,0 +1,4 @@
+method: svm_cksaap
+protocol: cluster30
+seed: 3
+config: {"C": 3, "gamma": 0.0001}

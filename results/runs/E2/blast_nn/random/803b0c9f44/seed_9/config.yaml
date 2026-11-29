@@ -1,0 +1,4 @@
+method: blast_nn
+protocol: random
+seed: 9
+config: {}
