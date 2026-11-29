@@ -1,0 +1,4 @@
+method: rf_aacdpc
+protocol: random
+seed: 5
+config: {"n_estimators": 500, "max_features": "log2", "min_samples_leaf": 5}

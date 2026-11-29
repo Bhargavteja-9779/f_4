@@ -1,0 +1,15 @@
+{
+ "auroc_N_gen": 0.9944236482471775,
+ "auroc_N_gen_len": 0.9722667770476536,
+ "auroc_N_dev": 0.9093757120072911,
+ "auprc_N_gen": 0.9591445850626212,
+ "seconds": 11.623771905899048,
+ "method": "rf_aacdpc",
+ "protocol": "random",
+ "seed": 5,
+ "config": {
+  "n_estimators": 500,
+  "max_features": "log2",
+  "min_samples_leaf": 5
+ }
+}
