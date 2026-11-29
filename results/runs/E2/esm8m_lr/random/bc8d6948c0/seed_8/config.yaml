@@ -1,0 +1,4 @@
+method: esm8m_lr
+protocol: random
+seed: 8
+config: {"C": 0.1}
