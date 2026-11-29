@@ -1,0 +1,63 @@
+# Pre-registration — R-protein predictor re-evaluation (project f_4)
+Registered: 2026-11-29 (git commit timestamp is the proof). No model has been run on any evaluation set at registration time. Only dataset construction and descriptive counts (data/processed/rprot_summary.json) had been computed.
+
+## Hypothesis (one)
+Sequence-based plant disease-resistance (R) protein predictors that report near-perfect accuracy learn receptor domain architecture, protein length/composition and close homology rather than immune function; their performance therefore collapses when (a) negatives share the receptor architecture of positives (developmental receptors), (b) negatives are length-matched, and (c) test proteins share <30% identity with training proteins.
+
+## Research questions -> experiments
+- RQ1 (published tool): Does the released PRGminer Phase I model (v0.2.0 TFLite, GPL-3, git commit recorded in results) call developmental receptor proteins "R genes"? -> E1: PRGminer on P (RefPlantNLR + P_imm_exp), N_dev, N_gen, N_gen_len (length-matched), and PRGdb reference R genes.
+- RQ2 (evaluation protocol): How much do performance estimates of retrained predictors change from random CV to cluster-disjoint CV at 30% identity, and from generic to domain-matched/length-matched negatives? -> E2.
+- RQ3 (simple baselines): Do BLAST nearest-neighbour and a Pfam-architecture rule match learned predictors under each protocol? -> E2 baseline rows.
+- RQ4 (immune vs developmental receptors): Among receptor-architecture proteins, can any method discriminate experimentally immune from experimentally developmental receptors under 30%-identity cluster-disjoint CV? -> E3 (secondary; small n, reported with CIs regardless of outcome).
+- RQ5 (proteome scale): What fraction of Arabidopsis thaliana reference-proteome (UP000006548, one longest isoform per gene) proteins does PRGminer call R, versus counts of NLR- and receptor-architecture proteins, and what is the implied precision under plausible prevalence? -> E4.
+
+## Datasets (frozen definitions; scripts: src/rprot/build_sets.py)
+- UniProtKB/Swiss-Prot Viridiplantae, release 2026_04 (42,110 entries); Pfam 39.0 (23 receptor-relevant HMMs, hmmsearch --cut_ga); QuickGO experimental-evidence annotations (ECO:0000269 and descendants), downloaded 2026-11-29.
+- P_refplantnlr: RefPlantNLR v20200528 (415 experimentally validated NLRs; Kourelis et al. 2021; Zenodo 3936022, CC-BY-4.0).
+- P_imm_exp: Swiss-Prot proteins with receptor architecture (NLR, LRR/LysM/lectin/other-ectodomain RLK, LRR-RLP, LysM-RLP, TIR-only) and experimental GO:0098542 (defense response to other organism) (n=54).
+- N_dev: receptor-architecture Swiss-Prot proteins with experimental GO:0032502 (developmental process) and NO defense/immunity annotation of any evidence (GO text or "Plant defense" keyword) (n=68).
+- N_gen: fixed random sample (seed 20261129) of 10,000 Swiss-Prot plant proteins with no receptor architecture and no defense annotation.
+- N_gen_len: length-matched generic negatives: from N_gen, for each positive draw (without replacement, seed 20261129) one protein from the same length decile of the positive length distribution; size = number of positives.
+- Exact-duplicate sequences: only the first occurrence kept (Swiss-Prot before RefPlantNLR).
+- External positives (never used for any training or decision): PRGdb 4.0 reference resistance genes (152 cloned R genes; prgdb.org), restricted to sequences with <90% identity (MMseqs2, coverage 0.5) to any development/locked-test sequence.
+- Arabidopsis proteome (E4 only): UniProt UP000006548, longest isoform per gene.
+
+## Splits and test lock
+- Identity clusters: MMseqs2 easy-cluster at 30% identity, coverage 0.5, sensitivity 7.5 (clu30); also 40/60/90% for sensitivity analysis.
+- Locked test: 20% of clu30 clusters, stratified by label (P / N_dev / N_gen), chosen with seed 20261129 before any model training; file data/splits/locked_test_clusters.txt. Never used for tuning or method choices. Accessed only by `run_all.py --release --reason "..."`; each access logged in results/test_access_log.csv.
+- Development set = remaining 80%. Protocols on development data: (i) random stratified 5-fold CV; (ii) cluster-disjoint 5-fold GroupKFold on clu30. Repeated with seeds 0-9 (fold assignment varies with seed).
+- External set: PRGdb filtered as above; evaluated only in release runs.
+
+## Methods compared (same features/splits; tuning budget: 20 random configurations per method via inner 3-fold cluster-disjoint CV on the training folds only, selection by AUROC)
+1. PRGminer Phase I as released (no retraining) — E1/E4 only.
+2. DPC-CNN retrained (PRGminer architecture re-implemented from its code: dipeptide composition 400-d input; Keras architecture translated to PyTorch).
+3. CKSAAP (k-spaced amino-acid pairs, k=0..5) + SVM (RBF) — prPred-style.
+4. AAC+DPC + random forest.
+5. ESM2-8M (facebook/esm2_t6_8M_UR50D) mean-pooled embeddings + L2 logistic regression.
+6. ESM2-35M (facebook/esm2_t12_35M_UR50D) mean-pooled embeddings + L2 logistic regression. Sequences longer than 1,022 residues: mean of embeddings over non-overlapping 1,022-residue windows.
+7. BLAST nearest neighbour: score = max bitscore to a training positive minus max bitscore to a training negative (blastp, e-value 10).
+8. Pfam-architecture rule: score = 1 if receptor architecture (as defined above), else 0 (no training).
+9. Length-only logistic regression (shortcut control).
+
+## Metrics
+Primary (E1): false-positive rate (FPR) of PRGminer Phase I at its default decision (argmax) on N_dev, compared with FPR on N_gen and N_gen_len; 95% Wilson CIs; Fisher exact test N_dev vs N_gen.
+Primary (E2): AUROC with positives vs each negative tier separately (N_gen, N_gen_len, N_dev), under random vs cluster-disjoint CV; mean ± SD over 10 seeds and 95% cluster-bootstrap CI (2,000 resamples of clu30 clusters) on pooled out-of-fold predictions.
+Secondary: AUPRC, MCC and sensitivity at threshold 0.5, specificity per tier, Brier score/ECE (10 bins) for probabilistic models, inference time per 1,000 proteins, parameters.
+
+## Statistical tests
+- Unit of analysis: protein for FPR; cluster (clu30) for resampling. Paired comparisons between methods: cluster-bootstrap distribution of ΔAUROC on the same out-of-fold predictions (two-sided p = 2*min(P(Δ<=0), P(Δ>=0))). Protocol effects (random vs cluster CV): paired over seeds, Wilcoxon signed-rank on per-seed AUROC (n=10).
+- Multiple comparisons: Holm correction within each family (E2 method comparisons per negative tier; E3).
+- Significance level 0.05 after correction. Effect sizes reported as ΔAUROC with CI; FPR differences with Newcombe CI.
+
+## Pre-specified outcomes
+- H1 (E1) supported if PRGminer FPR on N_dev >= 0.50 AND FPR(N_dev) - FPR(N_gen) >= 0.30 with Fisher p < 0.05. Refuted if FPR(N_dev) <= FPR(N_gen) + 0.10.
+- H2 (E2) supported if, for the composition-based learned models (2-4), AUROC vs N_dev under cluster-disjoint CV is >= 0.10 lower than AUROC vs N_gen under random CV.
+- H3 (E2/RQ3) supported if the Pfam-architecture rule or BLAST-NN is within 0.02 AUROC of the best composition-based model vs N_gen under cluster-disjoint CV.
+- RQ4 is exploratory in power (32 immune vs 68 developmental receptors in development data); "discrimination exists" only if the 95% cluster-bootstrap CI of the best model's AUROC excludes 0.5 on the locked test.
+- Failure of the overall hypothesis: H1 refuted AND H2 not supported.
+
+## Stopping rules / compute
+All seeds are run; no early stopping on evaluation data; neural models use early stopping on an inner validation split of the training fold (patience 10, max 200 epochs).
+
+## Deviations
+(none yet)
