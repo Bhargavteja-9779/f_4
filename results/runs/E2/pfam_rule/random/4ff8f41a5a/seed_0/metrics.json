@@ -1,0 +1,11 @@
+{
+ "auroc_N_gen": 1.0,
+ "auroc_N_gen_len": 1.0,
+ "auroc_N_dev": 0.5,
+ "auprc_N_gen": 1.0,
+ "seconds": 0.04631185531616211,
+ "method": "pfam_rule",
+ "protocol": "random",
+ "seed": 0,
+ "config": {}
+}

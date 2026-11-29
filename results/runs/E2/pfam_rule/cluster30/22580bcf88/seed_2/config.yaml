@@ -1,0 +1,4 @@
+method: pfam_rule
+protocol: cluster30
+seed: 2
+config: {}

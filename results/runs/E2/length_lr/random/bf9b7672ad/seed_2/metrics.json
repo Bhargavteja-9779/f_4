@@ -1,0 +1,13 @@
+{
+ "auroc_N_gen": 0.9614264493676259,
+ "auroc_N_gen_len": 0.5353650333730016,
+ "auroc_N_dev": 0.7005297334244702,
+ "auprc_N_gen": 0.37749056069530335,
+ "seconds": 0.0998070240020752,
+ "method": "length_lr",
+ "protocol": "random",
+ "seed": 2,
+ "config": {
+  "C": 1.0
+ }
+}

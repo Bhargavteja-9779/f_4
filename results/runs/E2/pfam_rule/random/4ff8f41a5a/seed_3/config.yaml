@@ -1,0 +1,4 @@
+method: pfam_rule
+protocol: random
+seed: 3
+config: {}

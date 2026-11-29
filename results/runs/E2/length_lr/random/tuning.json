@@ -1,0 +1,8 @@
+{
+ "best": {
+  "C": 1.0
+ },
+ "grid_results": [],
+ "seconds": 3.0994415283203125e-06,
+ "protocol": "inner 3-fold, same split type, seed 0, all development training-eligible rows"
+}

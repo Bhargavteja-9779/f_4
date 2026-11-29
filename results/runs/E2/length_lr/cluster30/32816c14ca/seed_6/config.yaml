@@ -1,0 +1,4 @@
+method: length_lr
+protocol: cluster30
+seed: 6
+config: {"C": 1.0}
