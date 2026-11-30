@@ -52,9 +52,10 @@ if "E3" in S:
     fig, ax = plt.subplots(figsize=(3.8, 2.6))
     for i, m in enumerate(ms):
         c = E3[m]["cluster30"]; ax.plot([c["null_q05"], c["null_q95"]], [i, i], color="#999999", lw=5, alpha=0.5, solid_capstyle="butt")
-        ax.plot(c["fold_auroc_mean"], i, "o", color=OI[3], ms=6)
+        ax.plot(c["obs_seed0"], i, "o", color=OI[3], ms=6, label="observed" if i == 0 else None)
+        if c.get("drop_dominant") is not None: ax.plot(c["drop_dominant"], i, "x", color=OI[0], ms=7, mew=2, label="drop dominant cluster" if i == 0 else None)
     ax.axvline(0.5, ls=":", c="k"); ax.set_yticks(range(len(ms))); ax.set_yticklabels([short.get(m, m) for m in ms]); ax.set_xlabel("AUROC (point = observed; band = permutation null 5-95%)"); ax.set_xlim(0, 1)
-    ax.set_title(f"Immune ({S['E3']['subset']['n_pos']}) vs developmental ({S['E3']['subset']['n_neg']}) LRR receptors", fontsize=7); save(fig, "fig5_e3")
+    ax.set_title(f"Immune ({S['E3']['subset']['n_pos']}) vs developmental ({S['E3']['subset']['n_neg']}) LRR receptors", fontsize=7); ax.legend(fontsize=6, frameon=False, loc="lower right"); save(fig, "fig5_e3")
 # Fig 6 proteome
 if "E4" in S:
     a = S["E4"]; cats = sorted(a["arch_counts"], key=lambda c: -a["arch_counts"][c]); lab6 = {"none": "No receptor/kinase", "cytoplasmic-kinase": "Cytoplasmic kinase"}
