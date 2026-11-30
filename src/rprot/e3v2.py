@@ -1,0 +1,70 @@
+"""E3 v2 (amendment A1 item 4): subclass-matched immune (P_imm_exp) vs developmental (N_dev) receptors within LRR-RLK and LRR-RLP.
+Trained on this contrast; cluster-disjoint (clu30, primary) and random 5-fold CV x 10 seeds; nested tuning; AUROC within folds,
+fold-weighted. Label-permutation null: labels permuted within subclass (LRR-RLK / LRR-RLP), model refitted, 500 permutations, seed 0
+fold split; p = (1 + #null >= observed) / (1 + n); minimum detectable AUROC = 95th percentile of the null."""
+import os, json, numpy as np, pandas as pd
+from sklearn.metrics import roc_auc_score
+from rprot import sets, e2_cv, e2v2, models
+OUT = os.path.join(sets.ROOT, "results", "runs_v2", "E3")
+METHODS = ["length_lr", "rf_aacdpc", "svm_cksaap", "esm8m_lr", "esm35m_lr", "blast_nn"]
+def subset():
+    d = sets.load_benchmark(); s = d[d.matched_sub].reset_index(drop=True); s["y"] = (s.grp == "P").astype(int); return s
+def folds(s, protocol, seed, k=5):
+    from sklearn.model_selection import StratifiedKFold, StratifiedGroupKFold
+    sp = StratifiedKFold(k, shuffle=True, random_state=seed).split(s, s.y) if protocol == "random" else StratifiedGroupKFold(k, shuffle=True, random_state=seed).split(s, s.y, groups=s.clu30)
+    f = np.empty(len(s), int)
+    for i, (_, te) in enumerate(sp): f[te] = i
+    return f
+def fold_auc(y, sc, f):
+    num = den = 0.0
+    for k in np.unique(f):
+        m = f == k
+        if y[m].min() != y[m].max(): w = m.sum(); num += roc_auc_score(y[m], sc[m]) * w; den += w
+    return num / den if den else np.nan
+def cv_scores(method, s, X, y, protocol, seed, tune=True):
+    f = folds(s.assign(y=y), protocol, seed); sc = np.zeros(len(s))
+    for k in range(5):
+        te = f == k; tr = ~te
+        dtr = s[tr].assign(y=y[tr]).reset_index(drop=True)
+        cfg = models.GRIDS.get(method, [{}])[0]
+        if tune and len(models.GRIDS.get(method, [{}])) > 1 and dtr.y.nunique() == 2:
+            fi = folds(dtr, "random", seed + 1000, k=3); best = -1
+            for c in models.GRIDS[method]:
+                si = np.zeros(len(dtr))
+                for j in range(3):
+                    t2 = fi == j
+                    if dtr.y[~t2].nunique() < 2: continue
+                    si[t2] = e2_cv.fit_score(method, c, X[tr][~t2], dtr.y.values[~t2], X[tr][t2], seed, dtr[~t2], dtr[t2])
+                a = roc_auc_score(dtr.y, si) if dtr.y.nunique() == 2 else 0
+                if a > best: best, cfg = a, c
+        sc[te] = e2_cv.fit_score(method, cfg, None if X is None else X[tr], y[tr], None if X is None else X[te], seed, dtr, s[te])
+    return sc, f
+def run(methods=METHODS, n_perm=500):
+    s = subset(); os.makedirs(OUT, exist_ok=True)
+    meta = dict(n_pos=int(s.y.sum()), n_neg=int((1 - s.y).sum()), n_clusters=int(s.clu30.nunique()), by_arch=pd.crosstab(s.arch, s.label).to_dict())
+    json.dump(meta, open(os.path.join(OUT, "subset.json"), "w"), indent=1)
+    rng = np.random.default_rng(sets.SEED)
+    for method in methods:
+        X = e2_cv.feats(s, method); od = os.path.join(OUT, method); os.makedirs(od, exist_ok=True)
+        res_p = os.path.join(od, "results.json")
+        if os.path.exists(res_p): continue
+        R = {}
+        for protocol in ("cluster30", "random"):
+            aucs, preds = [], []
+            for seed in range(10):
+                sc, f = cv_scores(method, s, X, s.y.values, protocol, seed); aucs.append(fold_auc(s.y.values, sc, f)); preds.append(sc)
+            R[protocol] = dict(fold_auroc_mean=float(np.nanmean(aucs)), fold_auroc_sd=float(np.nanstd(aucs, ddof=1)), per_seed=[float(a) for a in aucs])
+            pd.DataFrame({"id": s.id, "y": s.y, **{f"seed{i}": p for i, p in enumerate(preds)}}).to_csv(os.path.join(od, f"predictions_{protocol}.csv.gz"), index=False)
+            # permutation null (seed-0 split, labels permuted within subclass, no inner tuning for speed: first grid config)
+            null = []
+            for b in range(n_perm):
+                yp = s.y.values.copy()
+                for a in s.arch.unique():
+                    m = (s.arch == a).values; yp[m] = rng.permutation(yp[m])
+                scp, fp = cv_scores(method, s, X, yp, protocol, 0, tune=False); null.append(fold_auc(yp, scp, fp))
+            null = np.array(null); obs0 = aucs[0]
+            R[protocol].update(null_mean=float(np.nanmean(null)), null_q95=float(np.nanpercentile(null, 95)), null_q05=float(np.nanpercentile(null, 5)),
+                               p_perm_seed0=float((1 + np.sum(null >= obs0)) / (1 + np.sum(~np.isnan(null)))), n_perm=int(np.sum(~np.isnan(null))))
+        json.dump(R, open(res_p, "w"), indent=1); print("E3v2", method, {p: {k: round(v, 3) for k, v in R[p].items() if isinstance(v, float)} for p in R}, flush=True)
+if __name__ == "__main__":
+    import sys; run(sys.argv[1:] or METHODS)
