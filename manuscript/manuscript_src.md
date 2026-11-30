@@ -68,7 +68,7 @@ Independent review of a first version prompted the following changes, each dated
 
 ### Software and hardware
 
-Analyses used Python 3.13 with scikit-learn (Pedregosa et al., 2011), PyTorch (Paszke et al., 2019), Hugging Face transformers, HMMER 3, MMseqs2 and BLAST+, on 4 CPU cores with 15 GB RAM and no GPU. A single command (run_all.py) reproduces every result, table and figure; a quick mode exercises every code path in minutes.
+Analyses used Python 3.13 with scikit-learn (Pedregosa et al., 2011), PyTorch (Paszke et al., 2019), Hugging Face transformers, HMMER 3, MMseqs2 and BLAST+, on 4 CPU cores with 15 GB RAM and no GPU. A single command (run_all.py) reproduces every result, table and figure; a quick mode exercises every code path in minutes. Generative AI (Claude, Anthropic, accessed through Claude Code; see the Acknowledgments for versions) was used to help write the analysis code and draft text; all code was executed and all outputs were checked by the authors, and every number in this manuscript is read by a script from a machine-generated results file.
 
 ## Results
 
@@ -130,7 +130,7 @@ FUNDING_PLACEHOLDER (or: The authors declare that no financial support was recei
 
 ## Acknowledgments
 
-Generative AI statement: the study design, code, analyses and draft text of this manuscript were produced with the assistance of Claude (Anthropic; model Claude Opus 5.5, accessed through Claude Code in November 2026). The authors reviewed, verified and take full responsibility for all content, including every number, citation and conclusion. The AI tool is not an author. Prompts and full logs are available in the code repository.
+Generative AI statement: this study was carried out with the assistance of Claude (Anthropic), an AI system accessed through Claude Code (Opus-family models, identifiers claude-opus-5-5 and claude-opus-4-8 as served during November 2026; https://www.anthropic.com). It was used to help design the analysis, write and run the code, and draft and revise the text. The authors reviewed and verified all content and take full responsibility for it, including every number, citation and conclusion; every reported number is read by a script from a committed results file. The AI system is not and cannot be an author. The full prompts and session logs are available in the code repository.
 
 ## Conflict of Interest
 
@@ -142,26 +142,26 @@ REFERENCES_PLACEHOLDER
 
 ## Figure legends
 
-**Figure 1.** Study design. Positives (experimentally validated NLRs and plant receptors with experimental immune annotation) are contrasted with three negative tiers that remove, in turn, the domain-architecture and length differences between classes. Predictors are evaluated under random and 30%-identity cluster-disjoint cross-validation (ten seeds) on development data, and once on a locked test set, an external set of PRGdb reference R genes and the Arabidopsis proteome.
+**Figure 1.** Study design. Immune positives (experimentally validated NLRs and plant receptors with experimental defence annotation) are contrasted with three negative tiers that remove, in turn, the domain-architecture and length differences between classes; receptors with both immune and developmental evidence form a separate dual-function class. Predictors are evaluated under random and 30%-identity cluster-disjoint cross-validation (ten seeds), once on an external set of newly curated PRGdb 5.0 reference R genes, and on the Arabidopsis proteome.
 
-**Figure 2.** Fraction of proteins called R proteins by the released PRGminer model (default threshold) in each benchmark set, pooled over development and locked-test partitions. Bars show proportions; error bars are 95% Wilson intervals; numbers above bars give called/total. Developmental receptors: {{E1_all.N_dev.called_R|int}}/{{E1_all.N_dev.n|int}}.
+**Figure 2.** Fraction of proteins called R proteins by the released PRGminer model (default threshold) in each benchmark set. Bars show proportions; error bars are 95% Wilson intervals; numbers above bars give called/total. Developmental receptors: {{E1.N_dev.called_R|int}}/{{E1.N_dev.n|int}}; dual-function receptors: {{E1.D_dual.called_R|int}}/{{E1.D_dual.n|int}}.
 
-**Figure 3.** AUROC of retrained predictors under random (blue) and 30%-identity cluster-disjoint (orange) cross-validation on development data. (A) Positives versus generic proteins. (B) Positives versus length-matched generic proteins. (C) Positives versus developmental receptors. (D) Non-NLR immune receptors versus developmental receptors (exploratory, architecture-matched). Bars are means over ten seeds and error bars standard deviations (DPC-CNN*: one seed). The dotted line marks chance (0.5). The Pfam rule is untrained.
+**Figure 3.** AUROC of predictors under random (blue) and 30%-identity cluster-disjoint (orange) cross-validation. (A) Positives versus generic proteins. (B) Positives versus length-matched generic proteins. (C) Positives versus developmental receptors. (D) Positives versus dual-function receptors. Tier AUROCs are computed within folds and fold-weighted; bars are means over ten seeds and error bars standard deviations. The dotted line marks chance (0.5). The Pfam architecture rule is untrained.
 
 **Figure 4.** Length distributions (log10 residues) of immune positives, developmental receptors and generic proteins. The length difference between positives and generic proteins is a shortcut that length-matched negatives remove.
 
-**Figure 5.** Immune versus developmental receptors of non-NLR architecture when predictors are trained on this contrast (development data; {{E3_dev.n_pos|int}} immune, {{E3_dev.n_neg|int}} developmental receptors in {{E3_dev.n_clusters|int}} identity clusters). Points are pooled out-of-fold AUROCs over ten seeds of cluster-disjoint cross-validation; error bars are 95% intervals from 2,000 bootstrap resamples of identity clusters. The dotted line marks chance.
+**Figure 5.** Immune versus developmental leucine-rich-repeat receptors when predictors are trained on this contrast ({{E3.subset.n_pos|int}} immune, {{E3.subset.n_neg|int}} developmental receptors in {{E3.subset.n_clusters|int}} identity clusters). Filled points are observed fold-weighted AUROCs under cluster-disjoint cross-validation (mean over ten seeds); grey bars span the 5th-95th percentile of the within-subclass label-permutation null, whose 95th percentile is the smallest distinguishable AUROC. The dotted line marks chance (0.5).
 
-**Figure 6.** Released PRGminer applied to the Arabidopsis thaliana proteome ({{E4.n_genes|int}} genes, longest isoform). (A) Fraction of proteins called R in each architecture class, with called/total. (B) Number of R calls per class; proteins without receptor architecture make up {{E4.frac_calls_non_receptor|pct0}} of all calls.
+**Figure 6.** Released PRGminer applied to the Arabidopsis thaliana proteome ({{E4.n_genes|int}} genes, longest isoform). (A) Fraction of proteins called R in each architecture class, with called/total. (B) Number of R calls per class; proteins with neither receptor nor kinase architecture make up {{E4.frac_calls_other|pct0}} of all calls.
 
 ## Tables
 
-**Table 1.** Benchmark composition: number of proteins, median length, number of 30%-identity clusters, number in the locked test set, and receptor-architecture classes per set (tables/table1_benchmark.csv).
+**Table 1.** Benchmark composition: number of proteins, median length, number of 30%-identity clusters and receptor-architecture classes per set (tables/table1_benchmark.csv).
 
-**Table 2.** Released PRGminer calls by set and partition with 95% Wilson intervals, including the external PRGdb set (tables/table2_prgminer.csv).
+**Table 2.** Released PRGminer calls by set with 95% Wilson intervals, including the external PRGdb 5.0 set (tables/table2_prgminer.csv).
 
-**Table 3.** Development AUROCs (mean ± SD over ten seeds) of all predictors by protocol and negative tier, including the exploratory architecture-matched comparison (tables/table3_e2.csv).
+**Table 3.** AUROCs (fold-weighted, mean ± SD over ten seeds) of all predictors by protocol and negative tier, with cluster-bootstrap intervals in Supplementary Table S2 (tables/table3_e2.csv).
 
-**Table 4.** Immune versus developmental receptors trained on that contrast: seed mean ± SD, pooled AUROC and 95% cluster-bootstrap interval (tables/table4_e3.csv).
+**Table 4.** Immune versus developmental LRR receptors trained on that contrast: observed AUROC (mean over ten seeds), label-permutation null mean and 95th percentile, and permutation p-value, by protocol (tables/table4_e3.csv).
 
-**Table 5.** Locked-test AUROCs by negative tier and external PRGdb sensitivity at 95% specificity on locked generic proteins for each retrained predictor (tables/table5_release.csv).
+**Table 5.** External PRGdb 5.0 reference R genes (<40% identity): released PRGminer call rate and, for each retrained predictor, sensitivity at the threshold giving 95% specificity on held-out generic proteins (tables/table5_release.csv).
