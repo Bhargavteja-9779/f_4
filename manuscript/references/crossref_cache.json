@@ -11928,5 +11928,395 @@
 "issue": "1",
 "page": null,
 "article-number": "8"
+},
+"10.64898/2026.10.21.760626": {
+"author": [
+{
+"ORCID": "https://orcid.org/0009-0007-2075-9785",
+"authenticated-orcid": false,
+"given": "Rita",
+"family": "Dublino",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Department of Agricultural Sciences, University of Naples \u201cFederico II\u201d, Piazza Carlo di Borbone I, Portici, 80055, Naples, Italy"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Vincenzo",
+"family": "Carandente",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Electrical and Information Technology, University of Naples \u201cFederico II\u201d, Via Claudio 21, 80125, Naples, Italy"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Giancarlo",
+"family": "Sperl\u00ec",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Electrical and Information Technology, University of Naples \u201cFederico II\u201d, Via Claudio 21, 80125, Naples, Italy"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Mara",
+"family": "Ercolano",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Agricultural Sciences, University of Naples \u201cFederico II\u201d, Piazza Carlo di Borbone I, Portici, 80055, Naples, Italy"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"DREM: integrating resistance and domain probabilities to prioritize plant immune receptors"
+],
+"container-title": [],
+"issued": {
+"date-parts": [
+[
+2026,
+10,
+22
+]
+]
+},
+"volume": null,
+"issue": null,
+"page": null,
+"article-number": null
+},
+"10.1093/nar/gkag1217": {
+"author": [
+{
+"ORCID": "https://orcid.org/0009-0007-2075-9785",
+"authenticated-orcid": false,
+"given": "Rita",
+"family": "Dublino",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Department of Agricultural Sciences, University of Naples \u2018Federico II\u2019 , Piazza Carlo di Borbone 1, Portici 80055 ,",
+"place": [
+"Italy"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Andreu",
+"family": "Paytuv\u00ed-Gallart",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Sequentia Biotech SL , Carrer del Dr. Trueta, 179, Barcelona 08005 ,",
+"place": [
+"Spain"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Marc Rodr\u00edguez",
+"family": "Mart\u00ednez",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Sequentia Biotech SL , Carrer del Dr. Trueta, 179, Barcelona 08005 ,",
+"place": [
+"Spain"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Fulvio",
+"family": "Vigilante",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Sequentia Biotech SL , Carrer del Dr. Trueta, 179, Barcelona 08005 ,",
+"place": [
+"Spain"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Vincenzo",
+"family": "Carandente",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Electrical and Information Technology, University of Naples \u2018Federico II\u2019 , Via Claudio 21, Naples 80125 ,",
+"place": [
+"Italy"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Giancarlo",
+"family": "Sperl\u00ec",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Electrical and Information Technology, University of Naples \u2018Federico II\u2019 , Via Claudio 21, Naples 80125 ,",
+"place": [
+"Italy"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3324-5912",
+"authenticated-orcid": false,
+"given": "Walter",
+"family": "Sanseverino",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Sequentia Biotech SL , Carrer del Dr. Trueta, 179, Barcelona 08005 ,",
+"place": [
+"Spain"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4475-6112",
+"authenticated-orcid": false,
+"given": "Maria Raffaella",
+"family": "Ercolano",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Agricultural Sciences, University of Naples \u2018Federico II\u2019 , Piazza Carlo di Borbone 1, Portici 80055 ,",
+"place": [
+"Italy"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"PRGdb 5.0: a multi-layered resource for plant resistance gene discovery and exploration"
+],
+"container-title": [
+"Nucleic Acids Research"
+],
+"issued": {
+"date-parts": [
+[
+2026,
+11,
+19
+]
+]
+},
+"volume": null,
+"issue": null,
+"page": null,
+"article-number": "gkag1217"
+},
+"10.3390/ijms160819248": {
+"author": [
+{
+"given": "Manoj",
+"family": "Sekhwal",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Cereal Research Centre, Agriculture and Agri-Food Canada, Morden, MB R6M 1Y5, Canada"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Pingchuan",
+"family": "Li",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Cereal Research Centre, Agriculture and Agri-Food Canada, Morden, MB R6M 1Y5, Canada"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Irene",
+"family": "Lam",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Cereal Research Centre, Agriculture and Agri-Food Canada, Morden, MB R6M 1Y5, Canada"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Xiue",
+"family": "Wang",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Crop Genetics and Germplasm Enhancement, Cytogenetics Institute, Nanjing Agricultural University, Nanjing 210095, China"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Sylvie",
+"family": "Cloutier",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Eastern Cereal and Oilseed Research Centre, Agriculture and Agri-Food Canada, Ottawa,  ON K1A 0C6, Canada"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Frank",
+"family": "You",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Cereal Research Centre, Agriculture and Agri-Food Canada, Morden, MB R6M 1Y5, Canada"
+},
+{
+"name": "Plant Science Department, University of Manitoba, Winnipeg, MB R3T 2N6, Canada"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Disease Resistance Gene Analogs (RGAs) in Plants"
+],
+"container-title": [
+"International Journal of Molecular Sciences"
+],
+"issued": {
+"date-parts": [
+[
+2015,
+8,
+14
+]
+]
+},
+"volume": "16",
+"issue": "8",
+"page": "19248-19290",
+"article-number": null
 }
 }

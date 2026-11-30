@@ -15,3 +15,6 @@ The human authors are fully accountable for this manuscript. Each item must be c
 13. Suggested reviewers in the cover letter must be filled by the authors with no conflicts of interest.
 14. Read the 200-word scope statement and the cover letter for accuracy.
 15. Optional: request DREM model weights from its corresponding author (Ercolano MR) so the second recent tool can be audited.
+16. (v2) Confirm the corrected protein labels on a sample against UniProt (XA21 immune; ZAR1 kinase Q9ZU46, TMM Q9SSD1 and ERECTA Q42371 in the dual-function or developmental class; BRI1/CLV1 developmental).
+17. (v2) PRGdb 5.0 data reuse terms (prgdb.org) and the DREM model licence (figshare, GPL-3.0; weights by request) — confirm before citing as auditable.
+18. (v2) Confirm the Supplementary audit file benchmark/rubric_scores.csv is included as supplementary material and its method described.

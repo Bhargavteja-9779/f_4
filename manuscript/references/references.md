@@ -20,6 +20,10 @@ Clark SE, Williams RW, Meyerowitz EM (1997). CLAVATA1Gene Encodes a Putative Rec
 
 Contreras MP, Lüdke D, Pai H, Toghani A, Kamoun S (2023). NLR receptors in plant immunity: making sense of the alphabet soup. *EMBO Reports* 24, EMBR202357495. doi: 10.15252/embr.202357495
 
+Dublino R, Carandente V, Sperlì G, Ercolano M (2026a). DREM: integrating resistance and domain probabilities to prioritize plant immune receptors. **. doi: 10.64898/2026.10.21.760626
+
+Dublino R, Paytuví-Gallart A, Martínez MR, Vigilante F, Carandente V, Sperlì G, et al. (2026b). PRGdb 5.0: a multi-layered resource for plant resistance gene discovery and exploration. *Nucleic Acids Research*, gkag1217. doi: 10.1093/nar/gkag1217
+
 Duhan N, Kaundal R (2025). PRGminer: harnessing deep learning for the prediction of resistance genes involved in plant defense mechanisms. *Frontiers in Plant Science* 16, 1411525. doi: 10.3389/fpls.2025.1411525
 
 Eddy SR (2011). Accelerated Profile HMM Searches. *PLoS Computational Biology* 7, e1002195. doi: 10.1371/journal.pcbi.1002195
@@ -52,6 +56,8 @@ Lin Z, Akin H, Rao R, Hie B, Zhu Z, Lu W, et al. (2023). Evolutionary-scale pred
 
 Liu PL, Du L, Huang Y, Gao SM, Yu M (2017). Origin and diversification of leucine-rich repeat receptor-like protein kinase (LRR-RLK) genes in plants. *BMC Evolutionary Biology* 17, 47. doi: 10.1186/s12862-017-0891-5
 
+Liu Z, Wang X, Cao S, Lei T, Chen Z, Zhang M, et al. (2026). Machine learning empowers precise discovery of disease-resistance genes in plants. *Plant Physiology* 201, kiag276. doi: 10.1093/plphys/kiag276
+
 Martin EC, Ion CF, Ifrimescu F, Spiridon L, Bakker J, Goverse A, et al. (2022). NLRscape: an atlas of plant NLR proteins. *Nucleic Acids Research* 51, D1470-D1482. doi: 10.1093/nar/gkac1014
 
 Monteiro F, Nishimura MT (2018). Structural, Functional, and Genomic Diversity of Plant NLR Proteins: An Evolved Resource for Rational Engineering of Plant Immunity. *Annual Review of Phytopathology* 56, 243-267. doi: 10.1146/annurev-phyto-080417-045817
@@ -64,9 +70,9 @@ Pedregosa F, Varoquaux G, Gramfort A, Michel V, Thirion B, Grisel O, et al. (201
 
 Rafailidis N, Hallee L, Peleg T, Horger C, Haviland L, Gleghorn JP (2026). Protify: A Benchmarking Platform Revealing Task Dependence and Homology Leakage in Protein Language Model Evaluation. **. doi: 10.64898/2026.11.04.764373
 
-Saito T, Rehmsmeier M (2015). Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets. *PLOS ONE* 10, e0118432. doi: 10.1371/journal.pone.0118432
-
 Sarris PF, Cevik V, Dagdas G, Jones JDG, Krasileva KV (2016). Comparative analysis of plant immune receptor architectures uncovers host proteins likely targeted by pathogens. *BMC Biology* 14, 8. doi: 10.1186/s12915-016-0228-7
+
+Sekhwal M, Li P, Lam I, Wang X, Cloutier S, You F (2015). Disease Resistance Gene Analogs (RGAs) in Plants. *International Journal of Molecular Sciences* 16, 19248-19290. doi: 10.3390/ijms160819248
 
 Shpak ED (2013). Diverse Roles of ERECTA Family Genes in Plant Development. *Journal of Integrative Plant Biology* 55, 1238-1250. doi: 10.1111/jipb.12108
 

@@ -114,7 +114,7 @@ Plant R-protein predictors, including the released PRGminer model, label recepto
 
 ## Data Availability Statement
 
-All data are public. Code, benchmark protein lists and sequences, split files, results, tables and figures are available at REPOSITORY_URL_PLACEHOLDER and will be archived at Zenodo (DOI_PLACEHOLDER) on acceptance. Source data: UniProtKB/Swiss-Prot release 2026_04, QuickGO experimental annotations (downloaded 29 November 2026), RefPlantNLR v20200528 (Zenodo 10.5281/zenodo.3936022), PRGdb 4.0 reference R genes, Pfam 39.0, and PRGminer v0.2.0 (GitHub usubioinfo/PRGminer, commit 15322bf).
+All data are public. Code, benchmark protein lists and sequences, split files, results, tables and figures are available at REPOSITORY_URL_PLACEHOLDER and will be archived at Zenodo (DOI_PLACEHOLDER) on acceptance. Source data: UniProtKB/Swiss-Prot release 2026_04, QuickGO experimental annotations (downloaded 29 November 2026), RefPlantNLR v20200528 (Zenodo 10.5281/zenodo.3936022, CC BY 4.0), PRGdb 4.0 and PRGdb 5.0 reference R genes (prgdb.org), Pfam 39.0, the Arabidopsis reference proteome UP000006548, and the released PRGminer v0.2.0 model (GitHub usubioinfo/PRGminer, commit 15322bf, GPL-3.0, not redistributed). The audit of 16 Frontiers in Plant Science predictor papers, with per-item scores, is in the Supplementary Material.
 
 ## Ethics Statement
 
