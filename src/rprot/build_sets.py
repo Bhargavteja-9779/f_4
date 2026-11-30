@@ -66,14 +66,16 @@ def tmhmm_like(seq):
     w = np.convolve(v, np.ones(19) / 19, mode="valid")
     return bool((w[40:] >= 1.6).any())
 
-def architecture(doms, seq):
+def architecture(doms, seq, tm=None, force=None):
+    """Receptor architecture from Pfam domains; tm = curated transmembrane flag (UniProt) if known, else hydropathy heuristic."""
+    if force: return force
     d = doms or set()
     has = lambda *ids: any(i in d for i in ids)
     nb, kin = has("PF00931"), has("PF00069", "PF07714")
     lrr = has("PF00560", "PF12799", "PF13855", "PF08263", "PF13516")
     lys, lec = has("PF01476"), has("PF01453", "PF00139", "PF00954", "PF08276")
     wak, mal, crk = has("PF13947", "PF14380", "PF07645"), has("PF11721", "PF12819"), has("PF01657")
-    tm = tmhmm_like(seq)
+    tm = tmhmm_like(seq) if tm is None else tm
     if nb: return "NLR"
     if kin and tm and lrr: return "LRR-RLK"
     if kin and tm and lys: return "LysM-RLK"
@@ -82,39 +84,49 @@ def architecture(doms, seq):
     if (not kin) and tm and lrr: return "LRR-RLP"
     if (not kin) and lys: return "LysM-RLP"
     if has("PF01582", "PF13676"): return "TIR-only"
+    if kin and not tm: return "cytoplasmic-kinase"
     return "none"
 
+RECEPTOR = {"NLR", "LRR-RLK", "LysM-RLK", "Lectin-RLK", "other-ectodomain-RLK", "LRR-RLP", "LysM-RLP", "TIR-only"}
+
+def _quickgo(f):
+    """Experimental annotations without NOT qualifier and without expression-pattern evidence (IEP)."""
+    q = pd.read_csv(os.path.join(RAW, "uniprot", f), sep="\t")
+    q = q[~q.QUALIFIER.astype(str).str.startswith("NOT") & (q["GO EVIDENCE CODE"] != "IEP")]
+    return set(q["GENE PRODUCT ID"])
+
 def build():
-    # ---- Swiss-Prot plants
+    """Benchmark v2 (PREREGISTRATION amendment A1)."""
     sp = pd.read_csv(os.path.join(RAW, "uniprot", "sprot_viridiplantae.tsv.gz"), sep="\t").fillna("")
     sp["seq"] = sp.Sequence.map(clean)
-    q = lambda f: set(pd.read_csv(os.path.join(RAW, "uniprot", f), sep="\t")["GENE PRODUCT ID"])
-    imm_exp, dev_exp = q("quickgo_GO_0098542_exp.tsv"), q("quickgo_GO_0032502_exp.tsv")
+    imm_exp, dev_exp = _quickgo("quickgo_GO_0006952_exp.tsv"), _quickgo("quickgo_GO_0032502_exp.tsv")
     gop = sp["Gene Ontology (biological process)"]
     any_def = gop.str.contains(r"defense|immun|resistance to|response to (?:bacteri|fung|virus|oomycete|insect|nematode)", case=False) | sp.Keywords.str.contains("Plant defense")
     fam = sp["Taxonomic lineage"].map(lambda s: (re.findall(r"([A-Za-z]+) \(family\)", s) or [""])[0])
-    # ---- RefPlantNLR
     rp = read_fasta(os.path.join(RAW, "refplantnlr", "RefPlantNLR_AA.fasta"))
     meta = pd.read_excel(os.path.join(RAW, "refplantnlr", "Table_S1.xlsx"))
     rp_df = pd.DataFrame({"id": ["RefPlantNLR|" + h.split()[0] for h, _ in rp], "seq": [clean(s) for _, s in rp]})
     rp_df["rp_id"] = [h.split()[0] for h, _ in rp]
     rp_df = rp_df.merge(meta[["ID", "Order", "Host", "Subclass"]], left_on="rp_id", right_on="ID", how="left")
-    # ---- all sequences for domain annotation
     allfa = os.path.join(INT, "all_labelled_candidates.fasta")
     with open(allfa, "w") as f:
-        for a, s in zip(sp.Entry, sp.seq): f.write(f">{a}\n{s}\n")
-        for a, s in zip(rp_df.id, rp_df.seq): f.write(f">{a}\n{s}\n")
+        for a, s_ in zip(sp.Entry, sp.seq): f.write(f">{a}\n{s_}\n")
+        for a, s_ in zip(rp_df.id, rp_df.seq): f.write(f">{a}\n{s_}\n")
     hits = hmmsearch(allfa, "labelled")
-    sp["domains"] = sp.Entry.map(lambda a: ";".join(sorted(hits.get(a, []))))
-    sp["arch"] = [architecture(hits.get(a), s) for a, s in zip(sp.Entry, sp.seq)]
+    xref = {a: set(x.strip() for x in p.split(";") if x.strip()) for a, p in zip(sp.Entry, sp.Pfam)}
+    tm_cur = dict(zip(sp.Entry, sp.Keywords.str.contains("Transmembrane")))
+    dom = {a: (hits.get(a, set()) | xref.get(a, set())) for a in sp.Entry}
+    sp["domains"] = sp.Entry.map(lambda a: ";".join(sorted(d for d in dom[a] if d in HMMS)))
+    sp["arch"] = [architecture(dom[a], s_, tm=tm_cur[a]) for a, s_ in zip(sp.Entry, sp.seq)]
     rp_df["domains"] = rp_df.id.map(lambda a: ";".join(sorted(hits.get(a, []))))
-    rp_df["arch"] = [architecture(hits.get(a), s) for a, s in zip(rp_df.id, rp_df.seq)]
+    rp_df["arch"] = "NLR"
     rows = []
     for i, r in sp.iterrows():
-        receptor = r.arch not in ("none",)
-        if r.Entry in imm_exp and receptor: lab = "P_imm_exp"
-        elif receptor and (r.Entry in dev_exp) and not any_def[i]: lab = "N_dev"
-        elif (not receptor) and not any_def[i]: lab = "N_gen_pool"
+        receptor = r.arch in RECEPTOR; imm = r.Entry in imm_exp; dev = r.Entry in dev_exp
+        if receptor and imm and dev: lab = "D_dual"
+        elif receptor and imm: lab = "P_imm_exp"
+        elif receptor and dev and not any_def[i]: lab = "N_dev"
+        elif (not receptor) and not any_def[i] and not imm: lab = "N_gen_pool"
         elif receptor: lab = "U_receptor_unlabelled"
         else: lab = "U_defense_nonreceptor"
         rows.append(dict(id=r.Entry, source="SwissProt_2026_04", organism=r["Organism"], taxon_id=r["Organism (ID)"], family=fam[i],
@@ -123,15 +135,21 @@ def build():
         rows.append(dict(id=r.id, source="RefPlantNLR_v20200528", organism=r.Host, taxon_id="", family="", order=r.Order,
                          length=len(r.seq), arch=r.arch, domains=r.domains, label="P_refplantnlr", created="", seq=r.seq))
     df = pd.DataFrame(rows)
-    # generic negatives: fixed random sample of 10,000 from the pool (pre-registered size and seed)
+    v1 = pd.read_csv(os.path.join(PROC, "v1", "rprot_proteins.tsv"), sep="\t")
+    v1gen = set(v1.id[v1.label == "N_gen"])                       # keep the v1 generic sample where still eligible
     pool = df.index[df.label == "N_gen_pool"]
-    rng = np.random.default_rng(SEED); pick = rng.choice(pool, size=min(10000, len(pool)), replace=False)
+    keep = [i for i in pool if df.id[i] in v1gen]
+    rng = np.random.default_rng(SEED)
+    extra = [i for i in pool if df.id[i] not in v1gen]
+    need = max(0, 10000 - len(keep))
+    pick = keep + list(rng.choice(extra, size=min(need, len(extra)), replace=False))
     df.loc[pick, "label"] = "N_gen"
-    df = df[df.label.isin(["P_imm_exp", "P_refplantnlr", "N_dev", "N_gen", "U_receptor_unlabelled"])].copy()
-    # exact-duplicate sequences across sources: keep first (Swiss-Prot), record duplicates
-    df["seq_sha1"] = df.seq.map(lambda s: hashlib.sha1(s.encode()).hexdigest())
-    dup = df.duplicated("seq_sha1", keep="first"); df["exact_dup_of_other"] = dup
-    return df
+    df = df[df.label.isin(["P_imm_exp", "P_refplantnlr", "N_dev", "N_gen", "D_dual", "U_receptor_unlabelled"])].copy()
+    df["seq_sha1"] = df.seq.map(lambda s_: hashlib.sha1(s_.encode()).hexdigest())
+    pri = {"P_refplantnlr": 0, "P_imm_exp": 1, "D_dual": 2, "N_dev": 3, "N_gen": 4, "U_receptor_unlabelled": 5}
+    df = df.assign(_p=df.label.map(pri)).sort_values(["_p", "id"]).drop(columns="_p")   # positives win exact-duplicate ties
+    df["exact_dup_of_other"] = df.duplicated("seq_sha1", keep="first")
+    return df.reset_index(drop=True)
 
 def cluster(df, ids=(0.3, 0.4, 0.6, 0.9)):
     fa = os.path.join(INT, "bench.fasta")

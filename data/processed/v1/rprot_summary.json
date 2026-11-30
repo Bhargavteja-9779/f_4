@@ -1,0 +1,72 @@
+{
+ "label_counts": {
+  "N_gen": 10000,
+  "U_receptor_unlabelled": 492,
+  "P_refplantnlr": 415,
+  "N_dev": 68,
+  "P_imm_exp": 54
+ },
+ "arch_by_label": {
+  "N_dev": {
+   "LRR-RLK": 52,
+   "LRR-RLP": 6,
+   "Lectin-RLK": 1,
+   "LysM-RLK": 0,
+   "LysM-RLP": 0,
+   "NLR": 0,
+   "TIR-only": 0,
+   "none": 0,
+   "other-ectodomain-RLK": 9
+  },
+  "N_gen": {
+   "LRR-RLK": 0,
+   "LRR-RLP": 0,
+   "Lectin-RLK": 0,
+   "LysM-RLK": 0,
+   "LysM-RLP": 0,
+   "NLR": 0,
+   "TIR-only": 0,
+   "none": 10000,
+   "other-ectodomain-RLK": 0
+  },
+  "P_imm_exp": {
+   "LRR-RLK": 12,
+   "LRR-RLP": 9,
+   "Lectin-RLK": 6,
+   "LysM-RLK": 4,
+   "LysM-RLP": 0,
+   "NLR": 20,
+   "TIR-only": 2,
+   "none": 0,
+   "other-ectodomain-RLK": 1
+  },
+  "P_refplantnlr": {
+   "LRR-RLK": 0,
+   "LRR-RLP": 0,
+   "Lectin-RLK": 0,
+   "LysM-RLK": 0,
+   "LysM-RLP": 0,
+   "NLR": 411,
+   "TIR-only": 3,
+   "none": 1,
+   "other-ectodomain-RLK": 0
+  },
+  "U_receptor_unlabelled": {
+   "LRR-RLK": 142,
+   "LRR-RLP": 50,
+   "Lectin-RLK": 86,
+   "LysM-RLK": 3,
+   "LysM-RLP": 7,
+   "NLR": 116,
+   "TIR-only": 9,
+   "none": 0,
+   "other-ectodomain-RLK": 79
+  }
+ },
+ "clusters": {
+  "clu30": 3325,
+  "clu40": 4201,
+  "clu60": 5945,
+  "clu90": 8645
+ }
+}

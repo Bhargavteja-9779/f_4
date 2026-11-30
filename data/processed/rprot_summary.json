@@ -1,20 +1,34 @@
 {
  "label_counts": {
   "N_gen": 10000,
-  "U_receptor_unlabelled": 492,
+  "U_receptor_unlabelled": 431,
   "P_refplantnlr": 415,
-  "N_dev": 68,
-  "P_imm_exp": 54
+  "P_imm_exp": 101,
+  "N_dev": 69,
+  "D_dual": 17
  },
  "arch_by_label": {
+  "D_dual": {
+   "LRR-RLK": 12,
+   "LRR-RLP": 1,
+   "Lectin-RLK": 2,
+   "LysM-RLK": 0,
+   "LysM-RLP": 0,
+   "NLR": 0,
+   "TIR-only": 0,
+   "cytoplasmic-kinase": 0,
+   "none": 0,
+   "other-ectodomain-RLK": 2
+  },
   "N_dev": {
    "LRR-RLK": 52,
-   "LRR-RLP": 6,
+   "LRR-RLP": 7,
    "Lectin-RLK": 1,
    "LysM-RLK": 0,
    "LysM-RLP": 0,
    "NLR": 0,
    "TIR-only": 0,
+   "cytoplasmic-kinase": 0,
    "none": 0,
    "other-ectodomain-RLK": 9
   },
@@ -26,19 +40,21 @@
    "LysM-RLP": 0,
    "NLR": 0,
    "TIR-only": 0,
-   "none": 10000,
+   "cytoplasmic-kinase": 122,
+   "none": 9878,
    "other-ectodomain-RLK": 0
   },
   "P_imm_exp": {
-   "LRR-RLK": 12,
-   "LRR-RLP": 9,
-   "Lectin-RLK": 6,
+   "LRR-RLK": 11,
+   "LRR-RLP": 16,
+   "Lectin-RLK": 22,
    "LysM-RLK": 4,
    "LysM-RLP": 0,
-   "NLR": 20,
+   "NLR": 42,
    "TIR-only": 2,
+   "cytoplasmic-kinase": 0,
    "none": 0,
-   "other-ectodomain-RLK": 1
+   "other-ectodomain-RLK": 4
   },
   "P_refplantnlr": {
    "LRR-RLK": 0,
@@ -46,27 +62,29 @@
    "Lectin-RLK": 0,
    "LysM-RLK": 0,
    "LysM-RLP": 0,
-   "NLR": 411,
-   "TIR-only": 3,
-   "none": 1,
+   "NLR": 415,
+   "TIR-only": 0,
+   "cytoplasmic-kinase": 0,
+   "none": 0,
    "other-ectodomain-RLK": 0
   },
   "U_receptor_unlabelled": {
-   "LRR-RLK": 142,
-   "LRR-RLP": 50,
-   "Lectin-RLK": 86,
+   "LRR-RLK": 131,
+   "LRR-RLP": 44,
+   "Lectin-RLK": 68,
    "LysM-RLK": 3,
    "LysM-RLP": 7,
-   "NLR": 116,
-   "TIR-only": 9,
+   "NLR": 96,
+   "TIR-only": 7,
+   "cytoplasmic-kinase": 0,
    "none": 0,
-   "other-ectodomain-RLK": 79
+   "other-ectodomain-RLK": 75
   }
  },
  "clusters": {
-  "clu30": 3325,
-  "clu40": 4201,
-  "clu60": 5945,
-  "clu90": 8645
+  "clu30": 3318,
+  "clu40": 4199,
+  "clu60": 5947,
+  "clu90": 8648
  }
 }
