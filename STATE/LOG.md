@@ -8,3 +8,4 @@
 - 2026-11-29T22:28Z [E.6.1] benchmark reference set rebuilt for R1 (16 FPS sequence-predictor Original Research papers) and scored from full text by a subagent.
 - 2026-11-29T22:49Z [J.2b] REVIEW/real_reviewer_patterns.md: 30 real peer-review reports (eLife 17, PLOS 6, Nat Commun 7), 35-item checklist.
 - 2026-11-30T03:57Z [G] all development runs complete (E1 dev, E2 8 methods, E3 6 methods).
+- 2026-11-30T09:52Z [J] responses R00-R04 written; manuscript reframed for v2.
