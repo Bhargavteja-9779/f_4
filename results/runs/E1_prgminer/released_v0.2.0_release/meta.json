@@ -1,0 +1,24 @@
+{
+ "prgminer_commit": "15322bf61fc08bc8efcc534a60fc4f134f00981b",
+ "sets": [
+  [
+   "benchmark_locked",
+   2021,
+   1.492765621051288
+  ],
+  [
+   "prgdb",
+   152,
+   1.8740264992964895
+  ],
+  [
+   "arabidopsis",
+   28880,
+   0.7638828576106445
+  ]
+ ],
+ "threshold": 0.5,
+ "python": "3.13.18",
+ "cpu": "x86_64",
+ "n_cpu": 4
+}
