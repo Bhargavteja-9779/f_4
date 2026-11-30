@@ -12318,5 +12318,160 @@
 "issue": "8",
 "page": "19248-19290",
 "article-number": null
+},
+"10.1186/s12864-016-3197-x": {
+"author": [
+{
+"given": "Pingchuan",
+"family": "Li",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Xiande",
+"family": "Quan",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Gaofeng",
+"family": "Jia",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jin",
+"family": "Xiao",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Sylvie",
+"family": "Cloutier",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Frank M.",
+"family": "You",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"RGAugury: a pipeline for genome-wide prediction of resistance gene analogs (RGAs) in plants"
+],
+"container-title": [
+"BMC Genomics"
+],
+"issued": {
+"date-parts": [
+[
+2016,
+11,
+2
+]
+]
+},
+"volume": "17",
+"issue": "1",
+"page": null,
+"article-number": "852"
+},
+"10.1016/j.jgeb.2026.100700": {
+"author": [
+{
+"given": "Bharati",
+"family": "Pandey",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Manbir",
+"family": "Singh",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3312-3264",
+"authenticated-orcid": false,
+"given": "Awdhesh Kumar",
+"family": "Mishra",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"WheatRPred: deep learning framework for predicting disease resistance protein in wheat and its wild relatives"
+],
+"container-title": [
+"Journal of Genetic Engineering and Biotechnology"
+],
+"issued": {
+"date-parts": [
+[
+2026,
+6
+]
+]
+},
+"volume": "24",
+"issue": "2",
+"page": "100700",
+"article-number": "100700"
 }
 }

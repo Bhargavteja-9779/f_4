@@ -50,6 +50,8 @@ Kourelis J, Sakai T, Adachi H, Kamoun S (2021). RefPlantNLR is a comprehensive c
 
 Li J, Chory J (1997). A Putative Leucine-Rich Repeat Receptor Kinase Involved in Brassinosteroid Signal Transduction. *Cell* 90, 929-938. doi: 10.1016/S0092-8674(00)80357-8
 
+Li P, Quan X, Jia G, Xiao J, Cloutier S, You FM (2016). RGAugury: a pipeline for genome-wide prediction of resistance gene analogs (RGAs) in plants. *BMC Genomics* 17, 852. doi: 10.1186/s12864-016-3197-x
+
 Li X, Ma L, Wang Y, Ye C, Guo C, Li Y, et al. (2023). PlantNLRatlas: a comprehensive dataset of full- and partial-length NLR resistance genes across 100 chromosome-level plant genomes. *Frontiers in Plant Science* 14, 1178069. doi: 10.3389/fpls.2023.1178069
 
 Lin Z, Akin H, Rao R, Hie B, Zhu Z, Lu W, et al. (2023). Evolutionary-scale prediction of atomic-level protein structure with a language model. *Science* 379, 1123-1130. doi: 10.1126/science.ade2574
@@ -61,6 +63,8 @@ Liu Z, Wang X, Cao S, Lei T, Chen Z, Zhang M, et al. (2026). Machine learning em
 Martin EC, Ion CF, Ifrimescu F, Spiridon L, Bakker J, Goverse A, et al. (2022). NLRscape: an atlas of plant NLR proteins. *Nucleic Acids Research* 51, D1470-D1482. doi: 10.1093/nar/gkac1014
 
 Monteiro F, Nishimura MT (2018). Structural, Functional, and Genomic Diversity of Plant NLR Proteins: An Evolved Resource for Rational Engineering of Plant Immunity. *Annual Review of Phytopathology* 56, 243-267. doi: 10.1146/annurev-phyto-080417-045817
+
+Pandey B, Singh M, Mishra AK (2026). WheatRPred: deep learning framework for predicting disease resistance protein in wheat and its wild relatives. *Journal of Genetic Engineering and Biotechnology* 24, 100700. doi: 10.1016/j.jgeb.2026.100700
 
 Paszke A, Gross S, Massa F, Lerer A, Bradbury J, Chanan G, et al. (2019). PyTorch: An Imperative Style, High-Performance Deep Learning Library. *arXiv*. doi: 10.48550/arXiv.1912.01703
 
