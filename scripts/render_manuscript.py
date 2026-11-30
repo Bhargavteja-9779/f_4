@@ -26,6 +26,7 @@ def sub(m):
     try: return fmt(get(path.strip()), f.strip())
     except Exception as e: missing.append(path); return f"[[MISSING {path}]]"
 out = re.sub(r"\{\{([^}]+)\}\}", sub, src)
+out = out.replace("REFERENCES_PLACEHOLDER", open("manuscript/references/references.md").read().strip())
 open("manuscript/manuscript.md", "w").write(out)
 print(f"rendered; {len(re.findall(r'{{', src))} placeholders; missing: {missing}")
 sys.exit(1 if missing else 0)

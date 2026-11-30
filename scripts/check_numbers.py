@@ -5,7 +5,7 @@ absent from the placeholder-free source are placeholder-derived; numbers literal
 or be in the whitelist file manuscript/number_whitelist.txt (each with a provenance note)."""
 import re, glob, sys
 src = open("manuscript/manuscript_src.md").read()
-src_np = re.sub(r"\{\{[^}]+\}\}", " ", src).split("## References")[0]
+src_np = re.sub(r"\{\{[^}]+\}\}", " ", src); src_np = re.sub(r"## References.*?(?=## Figure legends|$)", " ", src_np, flags=re.S)
 src_np = re.sub(r"\[[^\]]*\]\([^)]*\)", " ", src_np)               # links
 src_np = re.sub(r"10\.\d{4,9}/\S+", " ", src_np)                    # DOIs
 src_np = re.sub(r"\([^()]*[A-Z][^()]*\b(?:19|20)\d{2}[a-z]?\b[^()]*\)", " ", src_np)  # author-year citations

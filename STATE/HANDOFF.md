@@ -1,20 +1,16 @@
 # HANDOFF (updated 2026-11-30)
 ## Done
-- Journal: Frontiers in Plant Science (journal_selection/). Topic R1 (literature/candidates.md): re-evaluation of plant R-protein predictors (topic-frozen; C1 abandoned for sibling overlap).
-- Pre-registration experiments/PREREGISTRATION.md (+ dated deviations). Benchmark data/processed/rprot_*; locked test data/splits/locked_test_clusters.txt.
-- E1 dev: released PRGminer calls 57/57 developmental receptors R (N_gen 3.9%).
-- E2 dev (10 seeds x random/cluster30) DONE for pfam_rule, length_lr, rf_aacdpc, svm_cksaap, esm8m_lr, blast_nn. E3 dev DONE for length_lr, rf, svm, esm8m, blast.
-- Key dev findings: P vs N_gen AUROC ~0.99-1.0 everywhere (Pfam rule = 1 by construction; length alone 0.96). SVM-CKSAAP vs N_dev: 0.66 random -> 0.52 cluster. Architecture-matched immune vs developmental receptors: all models <=0.51 (E2 decomposition) and E3 best = length 0.67 / BLAST 0.66, ESM8m 0.50.
-- REVIEW/real_reviewer_patterns.md (30 real reviews). benchmark gate v1 passed (planned).
-## Running / pending
-- scripts/compute_embeddings.py (ESM2-35M) -> data/interim/features/esm35m.npz (NOT in git; recompute ~40 min).
-- Then: `PYTHONPATH=src python3 -m rprot.e2_cv esm35m_lr dpccnn`; `PYTHONPATH=src python3 -m rprot.e3 esm35m_lr`.
+- Journal Frontiers in Plant Science; topic R1 (R-protein predictor re-evaluation); preregistration + deviations; all development runs (E1-E3); single logged release run (E1 locked/PRGdb, E2 locked, E3 locked, E4 Arabidopsis) — results/test_access_log.csv (2 accesses).
+- results/statistics.json (scripts/compute_statistics.py), tables/ (make_tables.py), figures/ (make_figures.py), supplementary/.
+- Manuscript: manuscript/manuscript_src.md (placeholders) -> scripts/render_manuscript.py -> manuscript.md -> scripts/build_docx.py -> Final_Manuscript.docx (+PDF via soffice). check_numbers PASS, style_lint PASS. 50 verified references (scripts/build_references.py).
+## Key results
+- PRGminer calls 67/68 developmental receptors R (4.4% generic); PRGdb external 38/64; Arabidopsis 1,855/28,880 calls, 705/729 receptor-architecture proteins called, 62% of calls non-receptor.
+- Architecture-matched immune vs developmental: all methods <=0.53 AUROC (E2, cluster30); E3 trained: best ~0.67 (length/ESM2-35M/BLAST), only BLAST CI excludes 0.5.
 ## Next three actions
-1. Finish esm35m + dpccnn (dpccnn est. 2-4 h CPU; if too slow record deviation: 5 seeds).
-2. `python run_all.py --mode full --release --reason "pre-registered release after all development runs"` (logs access).
-3. scripts/make_tables.py / make_figures.py / results/statistics.json (cluster bootstrap, Holm), then manuscript (Part H/I) and review rounds (Part J).
+1. Review rounds R0-R13 (Part J) with fresh subagents; write REVIEW/review_Rnn.md + REVIEW/issues.csv.
+2. Author fixes (tables with human-readable labels; Table 1 width), response_Rnn.md; verifier subagent closes issues.
+3. Benchmark gate v2 with fresh-subagent scoring of the manuscript.
 ## Known problems
-- Tag push 403 -> STATE/milestones.md. github.com web 403; git clone works.
-- Tools must be reinstalled each session: bash scripts/setup_env.sh; data: python scripts/get_data_rprot.py; PYTHONPATH=src python -m rprot.build_sets (deterministic; outputs committed).
+- Tag push 403 (milestones in STATE/milestones.md). Background jobs die on worker restart; rerun with DONE markers.
 ## HUMAN BLOCKERS
 - none
