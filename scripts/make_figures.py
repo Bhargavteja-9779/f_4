@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""All manuscript figures from results/ -> figures/ (TIFF 300 dpi + PNG preview). Okabe-Ito colour-blind-safe palette."""
+import sys, json, os, glob; sys.path.insert(0, "src")
+import numpy as np, pandas as pd, matplotlib
+matplotlib.use("Agg"); import matplotlib.pyplot as plt
+from rprot import sets, e2_cv
+os.makedirs("figures", exist_ok=True)
+plt.rcParams.update({"font.size": 8, "font.family": "DejaVu Sans", "axes.spines.top": False, "axes.spines.right": False})
+OI = ["#0072B2", "#E69F00", "#009E73", "#D55E00", "#CC79A7", "#56B4E9", "#F0E442", "#000000"]
+S = json.load(open("results/statistics.json"))
+def save(fig, name):
+    fig.savefig(f"figures/{name}.tiff", dpi=300, pil_kwargs={"compression": "tiff_lzw"}); fig.savefig(f"figures/{name}.png", dpi=150); plt.close(fig)
+# Fig 1: design overview (schematic)
+fig, ax = plt.subplots(figsize=(7.1, 2.6)); ax.axis("off")
+boxes = [(0.01, "Positives\nRefPlantNLR (validated NLRs)\n+ Swiss-Prot receptors with\nexperimental immunity GO"),
+         (0.26, "Negative tiers\nN_gen: generic plant proteins\nN_gen_len: length-matched\nN_dev: developmental receptors\n(same architecture)"),
+         (0.51, "Protocols\nrandom 5-fold vs\ncluster-disjoint (30% identity)\n10 seeds; locked test clusters;\nPRGdb external"),
+         (0.76, "Predictors\nreleased PRGminer; DPC-CNN;\nCKSAAP-SVM; AAC/DPC-RF;\nESM2 + LR; BLAST-NN;\nPfam rule; length")]
+for x, t in boxes:
+    ax.add_patch(plt.Rectangle((x, 0.1), 0.23, 0.8, fill=False, lw=1)); ax.text(x + 0.115, 0.5, t, ha="center", va="center", fontsize=7)
+for x in (0.24, 0.49, 0.74): ax.annotate("", (x + 0.02, 0.5), (x, 0.5), arrowprops=dict(arrowstyle="->"))
+save(fig, "fig1_design")
+# Fig 2: released PRGminer call rate by set (dev; release sets appended if present)
+e1 = S["E1_dev"]; keys = [k for k in ["P", "N_dev", "N_gen", "N_gen_len"] if k in e1]
+lab = {"P": "Immune receptors\n(positives)", "N_dev": "Developmental\nreceptors", "N_gen": "Generic\nproteins", "N_gen_len": "Length-matched\ngeneric"}
+fig, ax = plt.subplots(figsize=(3.4, 2.6)); r = [e1[k]["rate"] for k in keys]; lo = [max(0, e1[k]["rate"] - e1[k]["ci"][0]) for k in keys]; hi = [max(0, e1[k]["ci"][1] - e1[k]["rate"]) for k in keys]
+ax.bar(range(len(keys)), r, yerr=[lo, hi], color=[OI[2], OI[3], OI[0], OI[5]], capsize=3)
+for i, k in enumerate(keys): ax.text(i, r[i] + 0.04, f"{e1[k]['called_R']}/{e1[k]['n']}", ha="center", fontsize=7)
+ax.set_xticks(range(len(keys))); ax.set_xticklabels([lab[k] for k in keys], fontsize=7); ax.set_ylabel("Fraction called R gene by PRGminer"); ax.set_ylim(0, 1.15)
+save(fig, "fig2_prgminer")
+# Fig 3: E2 AUROC by tier, random vs cluster30
+E2 = S["E2_dev"]; methods = [m for m in ["length_lr", "pfam_rule", "rf_aacdpc", "svm_cksaap", "dpccnn", "blast_nn", "esm8m_lr", "esm35m_lr"] if m in E2]
+short = {"length_lr": "Length", "pfam_rule": "Pfam rule", "rf_aacdpc": "AAC/DPC-RF", "svm_cksaap": "CKSAAP-SVM", "dpccnn": "DPC-CNN*", "blast_nn": "BLAST-NN", "esm8m_lr": "ESM2-8M", "esm35m_lr": "ESM2-35M"}
+tiers = [("auroc_N_gen", "vs generic"), ("auroc_N_gen_len", "vs length-matched"), ("auroc_N_dev", "vs developmental receptors"), ("auroc_matched_nonNLR_vs_Ndev", "architecture-matched immune vs developmental")]
+fig, axs = plt.subplots(1, 4, figsize=(7.1, 2.8), sharey=True)
+for ax, (k, t) in zip(axs, tiers):
+    for j, (p, c, off) in enumerate([("random", OI[0], -0.18), ("cluster30", OI[3], 0.18)]):
+        y = [E2[m][p][k]["mean"] if p in E2[m] else np.nan for m in methods]; e = [E2[m][p][k]["sd"] if p in E2[m] and E2[m][p][k]["n_seeds"] > 1 else 0 for m in methods]
+        ax.barh(np.arange(len(methods)) + off, y, height=0.34, xerr=e, color=c, label="random CV" if p == "random" else "cluster-disjoint CV (30%)")
+    ax.axvline(0.5, ls=":", c="k", lw=0.8); ax.set_xlim(0, 1.02); ax.set_title(t, fontsize=7); ax.set_xlabel("AUROC")
+axs[0].set_yticks(range(len(methods))); axs[0].set_yticklabels([short[m] for m in methods]); axs[0].legend(fontsize=6, loc="lower left", frameon=False)
+save(fig, "fig3_e2_auroc")
+# Fig 4: length distributions
+b = sets.load_benchmark(); fig, ax = plt.subplots(figsize=(3.4, 2.4))
+for g, c, l in [("P", OI[2], "Immune receptors"), ("N_dev", OI[3], "Developmental receptors"), ("N_gen", OI[0], "Generic proteins")]:
+    ax.hist(np.log10(b.length[b.grp == g]), bins=40, density=True, histtype="step", color=c, label=l, lw=1.2)
+ax.set_xlabel("Protein length (log10 aa)"); ax.set_ylabel("Density"); ax.legend(fontsize=6, frameon=False); save(fig, "fig4_length")
+# Fig 5: E3 immune vs developmental receptors (pooled AUROC with cluster-bootstrap CI)
+E3 = S["E3_dev"]["auroc"]; ms = list(E3)
+fig, ax = plt.subplots(figsize=(3.4, 2.4))
+for i, m in enumerate(ms):
+    v = E3[m]; ax.errorbar(v["pooled"], i, xerr=[[v["pooled"] - v["ci"][0]], [v["ci"][1] - v["pooled"]]], fmt="o", color=OI[i % 8], capsize=3)
+ax.axvline(0.5, ls=":", c="k"); ax.set_yticks(range(len(ms))); ax.set_yticklabels([short.get(m, m) for m in ms]); ax.set_xlabel("AUROC (95% cluster-bootstrap CI)"); ax.set_xlim(0, 1)
+ax.set_title(f"Immune ({S['E3_dev']['n_pos']}) vs developmental ({S['E3_dev']['n_neg']}) receptors", fontsize=7); save(fig, "fig5_e3")
+# Fig 6: Arabidopsis proteome (release only)
+p = "results/runs/E1_prgminer/released_v0.2.0_release/predictions_arabidopsis.csv.gz"
+if os.path.exists(p) and "E4" in S:
+    a = S["E4"]; fig, ax = plt.subplots(figsize=(3.4, 2.4)); cats = list(a["calls_by_arch"]); vals = [a["calls_by_arch"][c] for c in cats]
+    ax.barh(range(len(cats)), vals, color=OI[0]); ax.set_yticks(range(len(cats))); ax.set_yticklabels(cats, fontsize=6); ax.set_xlabel("Arabidopsis proteins called R by PRGminer"); save(fig, "fig6_arabidopsis")
+print(sorted(os.listdir("figures")))
