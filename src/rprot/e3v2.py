@@ -71,7 +71,7 @@ def run(methods=METHODS, n_perm=2000):
             sc0 = preds[0]; cl = s.clu30.values; y = s.y.values
             def fw(mask):
                 num = den = 0.0
-                ff = folds(s[mask].reset_index(drop=True), protocol, 0)
+                dfm=s[mask].reset_index(drop=True); ff = folds(dfm, protocol, 0, k=max(2, min(5, dfm.clu30.nunique())))
                 yy = y[mask]; ss = sc0[mask]
                 for k in np.unique(ff):
                     mk = ff == k
@@ -89,7 +89,7 @@ def run(methods=METHODS, n_perm=2000):
             ucl = np.unique(cl); rngb = np.random.default_rng(11); bss = []
             for _ in range(2000):
                 pick = rngb.choice(ucl, len(ucl)); idx = np.concatenate([np.where(cl == c)[0] for c in pick])
-                ff = folds(s.iloc[idx].reset_index(drop=True), protocol, 0); yy = y[idx]; ss = sc0[idx]
+                dfb=s.iloc[idx].reset_index(drop=True); ff = folds(dfb, protocol, 0, k=max(2, min(5, dfb.clu30.nunique()))); yy = y[idx]; ss = sc0[idx]
                 num = den = 0.0
                 for k in np.unique(ff):
                     mk = ff == k
