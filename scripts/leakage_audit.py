@@ -20,11 +20,11 @@ if os.path.exists(m8):
     t = t[t.q.isin(fold) & t.s.isin(fold)]
     t["same_fold"] = t.q.map(fold) == t.s.map(fold)
     cross = t[~t.same_fold]
-    for thr in (0.3, 0.5):
+    for thr in (30, 50):
         pos_ids = set(b.id[b.grp == "P"]); dev_ids = set(b.id[b.grp == "N_dev"])
         q_cross_hi = cross[cross.pid >= thr].q.unique()
-        info[f"frac_pos_cross_fold_ge_{int(thr*100)}"] = round(float(len(set(q_cross_hi) & pos_ids) / max(1, len(pos_ids))), 3)
-        info[f"frac_dev_cross_fold_ge_{int(thr*100)}"] = round(float(len(set(q_cross_hi) & dev_ids) / max(1, len(dev_ids))), 3)
+        info[f"frac_pos_cross_fold_ge_{thr}"] = round(float(len(set(q_cross_hi) & pos_ids) / max(1, len(pos_ids))), 3)
+        info[f"frac_dev_cross_fold_ge_{thr}"] = round(float(len(set(q_cross_hi) & dev_ids) / max(1, len(dev_ids))), 3)
     info["note"] = "MMseqs2 clusters at 30% identity are not a guarantee that every cross-fold pair is <30% identical; this reports the residual."
 json.dump(info, open("results/audit/cross_partition_identity.json", "w"), indent=1)
 L.append(f"- Residual cross-fold identity (seed-0 cluster-disjoint folds): {json.dumps(info)}. MMseqs2 30% clustering controls, but does not eliminate, pairwise identity across folds; this is the honest residual and is why we also report random-CV as an upper bound.")

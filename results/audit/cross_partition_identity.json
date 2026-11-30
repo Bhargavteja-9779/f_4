@@ -1,0 +1,7 @@
+{
+ "frac_pos_cross_fold_ge_30": 1.0,
+ "frac_dev_cross_fold_ge_30": 1.0,
+ "frac_pos_cross_fold_ge_50": 0.55,
+ "frac_dev_cross_fold_ge_50": 0.478,
+ "note": "MMseqs2 clusters at 30% identity are not a guarantee that every cross-fold pair is <30% identical; this reports the residual."
+}
