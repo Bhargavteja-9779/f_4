@@ -24,3 +24,6 @@ KEY REJECTION RISKS:
   3. Novelty perception: "conformal prediction is a known statistical tool" -> contribution must include a breeding-specific mechanism and decision analysis.
   4. Frontiers' high-volume reputation -> rigour and reproducibility must be visibly above section median.
 UNVERIFIABLE ITEMS: exact JCR category rank (Clarivate login required); Plant Science reference style confirmed by inspection of a published article, not by the help-centre table (JS-rendered); peer-review questionnaire items; acceptance statistics for rejected manuscripts (invisible).
+
+## Section for this topic (updated 2026-11-30)
+The topic is a bioinformatics re-evaluation of sequence predictors, not a genomic-selection/breeding study. Target specialty section: **Plant Bioinformatics** (alternative: Plant Pathogen Interactions). The earlier "Plant Breeding" rationale in journal_comparison.md pertains to the abandoned C1 topic (see literature/abandoned_C1/) and does not apply here.
