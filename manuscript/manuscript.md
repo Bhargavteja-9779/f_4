@@ -143,3 +143,29 @@ The authors declare that the research was conducted in the absence of any commer
 ## References
 
 REFERENCES_PLACEHOLDER
+
+## Figure legends
+
+**Figure 1.** Study design. Positives (experimentally validated NLRs and plant receptors with experimental immune annotation) are contrasted with three negative tiers that remove, in turn, the domain-architecture and length differences between classes. Predictors are evaluated under random and 30%-identity cluster-disjoint cross-validation (ten seeds) on development data, and once on a locked test set, an external set of PRGdb reference R genes and the Arabidopsis proteome.
+
+**Figure 2.** Fraction of proteins called R proteins by the released PRGminer model (default threshold) in each benchmark set, pooled over development and locked-test partitions. Bars show proportions; error bars are 95% Wilson intervals; numbers above bars give called/total. Developmental receptors: 67/68.
+
+**Figure 3.** AUROC of retrained predictors under random (blue) and 30%-identity cluster-disjoint (orange) cross-validation on development data. (A) Positives versus generic proteins. (B) Positives versus length-matched generic proteins. (C) Positives versus developmental receptors. (D) Non-NLR immune receptors versus developmental receptors (exploratory, architecture-matched). Bars are means over ten seeds and error bars standard deviations (DPC-CNN*: one seed). The dotted line marks chance (0.5). The Pfam rule is untrained.
+
+**Figure 4.** Length distributions (log10 residues) of immune positives, developmental receptors and generic proteins. The length difference between positives and generic proteins is a shortcut that length-matched negatives remove.
+
+**Figure 5.** Immune versus developmental receptors of non-NLR architecture when predictors are trained on this contrast (development data; 28 immune, 57 developmental receptors in 15 identity clusters). Points are pooled out-of-fold AUROCs over ten seeds of cluster-disjoint cross-validation; error bars are 95% intervals from 2,000 bootstrap resamples of identity clusters. The dotted line marks chance.
+
+**Figure 6.** Released PRGminer applied to the Arabidopsis thaliana proteome (28,880 genes, longest isoform). (A) Fraction of proteins called R in each architecture class, with called/total. (B) Number of R calls per class; proteins without receptor architecture make up 62% of all calls.
+
+## Tables
+
+**Table 1.** Benchmark composition: number of proteins, median length, number of 30%-identity clusters, number in the locked test set, and receptor-architecture classes per set (tables/table1_benchmark.csv).
+
+**Table 2.** Released PRGminer calls by set and partition with 95% Wilson intervals, including the external PRGdb set (tables/table2_prgminer.csv).
+
+**Table 3.** Development AUROCs (mean ± SD over ten seeds) of all predictors by protocol and negative tier, including the exploratory architecture-matched comparison (tables/table3_e2.csv).
+
+**Table 4.** Immune versus developmental receptors trained on that contrast: seed mean ± SD, pooled AUROC and 95% cluster-bootstrap interval (tables/table4_e3.csv).
+
+**Table 5.** Locked-test AUROCs by negative tier and external PRGdb sensitivity at 95% specificity on locked generic proteins for each retrained predictor (tables/table5_release.csv).
