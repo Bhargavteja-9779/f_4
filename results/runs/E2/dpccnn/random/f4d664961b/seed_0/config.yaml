@@ -1,0 +1,4 @@
+method: dpccnn
+protocol: random
+seed: 0
+config: {"lr": 0.001, "dropout": 0.5}
