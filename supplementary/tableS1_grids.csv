@@ -1,0 +1,6 @@
+method,grid
+AAC+DPC random forest,"[{""n_estimators"": 500, ""max_features"": ""sqrt"", ""min_samples_leaf"": 1}, {""n_estimators"": 500, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}, {""n_estimators"": 500, ""max_features"": 0.1, ""min_samples_leaf"": 1}, {""n_estimators"": 500, ""max_features"": 0.1, ""min_samples_leaf"": 5}]"
+CKSAAP SVM (prPred-style),"[{""C"": 1, ""gamma"": ""scale""}, {""C"": 1, ""gamma"": 0.0001}, {""C"": 10, ""gamma"": ""scale""}, {""C"": 10, ""gamma"": 0.0001}]"
+ESM2-8M + LR,"[{""C"": 0.001}, {""C"": 0.01}, {""C"": 0.1}, {""C"": 1}]"
+ESM2-35M + LR,"[{""C"": 0.001}, {""C"": 0.01}, {""C"": 0.1}, {""C"": 1}]"
+Length only (LR),"[{""C"": 1.0}]"

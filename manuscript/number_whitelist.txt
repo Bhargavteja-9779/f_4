@@ -20,3 +20,7 @@
 0098542 GO:0098542
 20261129 random seed
 3.13 Python version
+3.0 GPL-3.0 licence of PRGminer
+5.0 PRGdb 5.0 database version / DeepLoc 2.0
+50 MMseqs2 coverage 50% (PREREGISTRATION); 500-tree random forest
+0006952 GO:0006952 defense response

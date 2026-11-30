@@ -13,7 +13,7 @@ t1 = b.groupby("label").agg(n=("id", "size"), median_length=("length", "median")
 arch = pd.crosstab(b.label, b.arch); t1 = t1.merge(arch, left_on="label", right_index=True)
 t1.to_csv("tables/table1_benchmark.csv", index=False); open("tables/table1_benchmark.md", "w").write(t1.to_markdown(index=False))
 # Table 2
-rows = [dict(set=k, called_R=v["called_R"], n=v["n"], rate=round(v["rate"], 3), ci95=f"{v['ci'][0]:.3f}-{v['ci'][1]:.3f}") for k, v in S["E1"].items() if isinstance(v, dict) and "n" in v]
+rows = [dict(set=k, called_R=v["called_R"], n=v["n"], rate=round(v["rate"], 3), ci95=f"{v['ci'][0]:.3f}-{v['ci'][1]:.3f}") for k, v in S["E1"].items() if isinstance(v, dict) and "rate" in v]
 if "external" in S: v = S["external"]["prgminer"]["keep40"]; rows.append(dict(set="PRGdb5 new (<40% id)", called_R=v["called_R"], n=v["n"], rate=round(v["rate"], 3), ci95=f"{v['ci'][0]:.3f}-{v['ci'][1]:.3f}"))
 pd.DataFrame(rows).to_csv("tables/table2_prgminer.csv", index=False); open("tables/table2_prgminer.md", "w").write(pd.DataFrame(rows).to_markdown(index=False))
 # Table 3
