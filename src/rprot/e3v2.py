@@ -1,6 +1,6 @@
 """E3 v2 (amendment A1 item 4): subclass-matched immune (P_imm_exp) vs developmental (N_dev) receptors within LRR-RLK and LRR-RLP.
 Trained on this contrast; cluster-disjoint (clu30, primary) and random 5-fold CV x 10 seeds; nested tuning; AUROC within folds,
-fold-weighted. Label-permutation null: labels permuted within subclass (LRR-RLK / LRR-RLP), model refitted, 500 permutations, seed 0
+fold-weighted. Label-permutation null: labels permuted within subclass (LRR-RLK / LRR-RLP), model refitted, 2000 permutations, seed 0
 fold split; p = (1 + #null >= observed) / (1 + n); minimum detectable AUROC = 95th percentile of the null."""
 import os, json, numpy as np, pandas as pd
 from sklearn.metrics import roc_auc_score
@@ -39,7 +39,7 @@ def cv_scores(method, s, X, y, protocol, seed, tune=True):
                 if a > best: best, cfg = a, c
         sc[te] = e2_cv.fit_score(method, cfg, None if X is None else X[tr], y[tr], None if X is None else X[te], seed, dtr, s[te])
     return sc, f
-def run(methods=METHODS, n_perm=200):
+def run(methods=METHODS, n_perm=2000):
     s = subset(); os.makedirs(OUT, exist_ok=True)
     meta = dict(n_pos=int(s.y.sum()), n_neg=int((1 - s.y).sum()), n_clusters=int(s.clu30.nunique()), by_arch=pd.crosstab(s.arch, s.label).to_dict())
     json.dump(meta, open(os.path.join(OUT, "subset.json"), "w"), indent=1)
@@ -55,7 +55,7 @@ def run(methods=METHODS, n_perm=200):
             aucs, preds = [], []
             for seed in range(10):
                 sc, f = cv_scores(method, s, X, s.y.values, protocol, seed); aucs.append(fold_auc(s.y.values, sc, f)); preds.append(sc)
-            R[protocol] = dict(fold_auroc_mean=float(np.nanmean(aucs)), fold_auroc_sd=float(np.nanstd(aucs, ddof=1)), per_seed=[float(a) for a in aucs])
+            R[protocol] = dict(fold_auroc_mean=float(np.nanmean(aucs)), fold_auroc_sd=float(np.nanstd(aucs, ddof=1)), obs_seed0=float(aucs[0]), per_seed=[float(a) for a in aucs])
             pd.DataFrame({"id": s.id, "y": s.y, **{f"seed{i}": p for i, p in enumerate(preds)}}).to_csv(os.path.join(od, f"predictions_{protocol}.csv.gz"), index=False)
             # permutation null (seed-0 split, labels permuted within subclass, no inner tuning for speed: first grid config)
             null = []

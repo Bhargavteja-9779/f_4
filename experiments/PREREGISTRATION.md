@@ -97,3 +97,6 @@ External metric procedure (v2 has no locked generic negatives): 20% of N_gen clu
 ## Amendment A5 — 2026-11-30 (compute; before svm_cksaap v2 and E3 svm/blast were scored)
 1. The RBF-SVM on CKSAAP features (O(n^2) in training size) trains on a fixed random subsample of 2,000 generic negatives (seed 20261129) together with all positives; all negatives are still scored. This affects only the SVM and only its N_gen training set; the random forest trains on all generic negatives. Documented because it is a per-method deviation, not "equal for all".
 2. E3 label-permutation nulls use 200 permutations (from 500); the null quantiles are stable at 200 for the reported precision.
+
+## Amendment A6 — 2026-11-30 (after review cycle 2; before re-running E3 permutations)
+Reviewers noted the E3 permutation p-values were single-seed and used mixed permutation counts (200 vs 500), so the smallest achievable p differed across methods and the Holm family mixed resolutions. All E3 label-permutation nulls are re-run with 2,000 permutations for every method on the fixed seed-0 fold split; the observed statistic compared to the null is the seed-0 fold-weighted AUROC (obs_seed0), reported alongside the 10-seed mean as a stability check. This only changes p-value resolution, not the design.
