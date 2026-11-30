@@ -1,0 +1,4 @@
+method: esm35m_lr
+protocol: cluster30
+seed: 9
+config: {"C": 0.03}

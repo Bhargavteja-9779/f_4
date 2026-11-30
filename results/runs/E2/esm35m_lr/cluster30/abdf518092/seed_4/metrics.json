@@ -1,0 +1,13 @@
+{
+ "auroc_N_gen": 0.999665563194975,
+ "auroc_N_gen_len": 0.9998965178248047,
+ "auroc_N_dev": 0.9383686488949646,
+ "auprc_N_gen": 0.9935381713783924,
+ "seconds": 2.998486280441284,
+ "method": "esm35m_lr",
+ "protocol": "cluster30",
+ "seed": 4,
+ "config": {
+  "C": 0.03
+ }
+}
