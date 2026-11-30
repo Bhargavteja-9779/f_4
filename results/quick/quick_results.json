@@ -1,0 +1,83 @@
+{
+ "prgminer_fpr_N_dev": 1.0,
+ "pfam_rule": {
+  "auroc_N_gen": 0.9975,
+  "n_folds_N_gen": 3,
+  "auroc_N_gen_len": 0.95,
+  "n_folds_N_gen_len": 3,
+  "auroc_N_dev": 0.5,
+  "n_folds_N_dev": 3,
+  "auroc_D_dual": 0.5,
+  "n_folds_D_dual": 3,
+  "auroc_matched": 0.5,
+  "n_folds_matched": 1,
+  "auprc_N_gen": 0.975609756097561
+ },
+ "length_lr": {
+  "auroc_N_gen": 0.9632142857142857,
+  "n_folds_N_gen": 3,
+  "auroc_N_gen_len": 0.6192307692307694,
+  "n_folds_N_gen_len": 3,
+  "auroc_N_dev": 0.7567765567765569,
+  "n_folds_N_dev": 3,
+  "auroc_D_dual": 0.867445054945055,
+  "n_folds_D_dual": 3,
+  "auroc_matched": 0.3,
+  "n_folds_matched": 1,
+  "auprc_N_gen": 0.7486070925018501
+ },
+ "rf_aacdpc": {
+  "auroc_N_gen": 0.9747939560439559,
+  "n_folds_N_gen": 3,
+  "auroc_N_gen_len": 0.9406593406593406,
+  "n_folds_N_gen_len": 3,
+  "auroc_N_dev": 0.865934065934066,
+  "n_folds_N_dev": 3,
+  "auroc_D_dual": 0.8671016483516483,
+  "n_folds_D_dual": 3,
+  "auroc_matched": 0.17499999999999996,
+  "n_folds_matched": 1,
+  "auprc_N_gen": 0.9199692238050013
+ },
+ "svm_cksaap": {
+  "auroc_N_gen": 0.974423076923077,
+  "n_folds_N_gen": 3,
+  "auroc_N_gen_len": 0.910989010989011,
+  "n_folds_N_gen_len": 3,
+  "auroc_N_dev": 0.8538461538461538,
+  "n_folds_N_dev": 3,
+  "auroc_D_dual": 0.7287087912087913,
+  "n_folds_D_dual": 3,
+  "auroc_matched": 0.04999999999999999,
+  "n_folds_matched": 1,
+  "auprc_N_gen": 0.9252025034844258
+ },
+ "esm8m_lr": {
+  "auroc_N_gen": 0.9884065934065934,
+  "n_folds_N_gen": 3,
+  "auroc_N_gen_len": 1.0,
+  "n_folds_N_gen_len": 3,
+  "auroc_N_dev": 0.8743589743589745,
+  "n_folds_N_dev": 3,
+  "auroc_D_dual": 0.7967032967032968,
+  "n_folds_D_dual": 3,
+  "auroc_matched": 0.8,
+  "n_folds_matched": 1,
+  "auprc_N_gen": 0.9521647807500944
+ },
+ "blast_nn": {
+  "auroc_N_gen": 0.9888461538461538,
+  "n_folds_N_gen": 3,
+  "auroc_N_gen_len": 0.9846153846153847,
+  "n_folds_N_gen_len": 3,
+  "auroc_N_dev": 0.7278388278388278,
+  "n_folds_N_dev": 3,
+  "auroc_D_dual": 0.5467032967032968,
+  "n_folds_D_dual": 3,
+  "auroc_matched": 0.0,
+  "n_folds_matched": 1,
+  "auprc_N_gen": 0.973643662286888
+ },
+ "e3_smoke": {},
+ "seconds": 8.684772968292236
+}
