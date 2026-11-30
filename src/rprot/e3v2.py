@@ -39,7 +39,7 @@ def cv_scores(method, s, X, y, protocol, seed, tune=True):
                 if a > best: best, cfg = a, c
         sc[te] = e2_cv.fit_score(method, cfg, None if X is None else X[tr], y[tr], None if X is None else X[te], seed, dtr, s[te])
     return sc, f
-def run(methods=METHODS, n_perm=500):
+def run(methods=METHODS, n_perm=200):
     s = subset(); os.makedirs(OUT, exist_ok=True)
     meta = dict(n_pos=int(s.y.sum()), n_neg=int((1 - s.y).sum()), n_clusters=int(s.clu30.nunique()), by_arch=pd.crosstab(s.arch, s.label).to_dict())
     json.dump(meta, open(os.path.join(OUT, "subset.json"), "w"), indent=1)

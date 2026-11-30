@@ -57,9 +57,15 @@ def run(method, protocols=("cluster30", "random"), seeds=range(10)):
             od = os.path.join(OUT, method, protocol, f"seed_{seed}")
             if os.path.exists(os.path.join(od, "DONE")): continue
             os.makedirs(od, exist_ok=True); t0 = time.time(); f = folds(d, protocol, seed); s = np.zeros(len(d)); cfgs = []
+            rng = np.random.default_rng(sets.SEED)
             for k in range(5):
                 te = f == k; tr = (~te) & d.grp.isin(["P", "N_gen"]).values
-                dtr = d[tr].reset_index(drop=True); Xtr = None if X is None else X[tr]
+                tri = np.where(tr)[0]
+                if method == "svm_cksaap":                       # amendment A5: cap N_gen training at 2000
+                    gen = tri[(d.grp.values[tri] == "N_gen")]; pos = tri[(d.grp.values[tri] == "P")]
+                    if len(gen) > 2000: gen = rng.choice(gen, 2000, replace=False)
+                    tri = np.sort(np.concatenate([pos, gen]))
+                dtr = d.iloc[tri].reset_index(drop=True); Xtr = None if X is None else X[tri]
                 cfg = inner_tune(method, dtr, Xtr, protocol, seed) if X is not None else {}
                 cfgs.append(cfg)
                 s[te] = e2_cv.fit_score(method, cfg, Xtr, dtr.y.values, None if X is None else X[te], seed, dtr, d[te])

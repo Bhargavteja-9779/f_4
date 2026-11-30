@@ -93,3 +93,7 @@ Applying A1 item 2 to the re-clustered v2 benchmark moved 56 of 69 developmental
 
 ## Amendment A4 — 2026-11-30 (before the v2 external evaluation)
 External metric procedure (v2 has no locked generic negatives): 20% of N_gen clu30 clusters (seed 20261129) are set aside as calibration negatives; every retrained method is refitted (nested-tuned configuration chosen by inner 3-fold cluster-disjoint CV) on all positives plus the remaining N_gen, the decision threshold is set at 95% specificity on the calibration negatives, and sensitivity is reported on the PRGdb 5.0 new reference proteins (<40% identity primary; <90% sensitivity) with Wilson intervals. The released PRGminer model is scored with its default threshold. One access, logged.
+
+## Amendment A5 — 2026-11-30 (compute; before svm_cksaap v2 and E3 svm/blast were scored)
+1. The RBF-SVM on CKSAAP features (O(n^2) in training size) trains on a fixed random subsample of 2,000 generic negatives (seed 20261129) together with all positives; all negatives are still scored. This affects only the SVM and only its N_gen training set; the random forest trains on all generic negatives. Documented because it is a per-method deviation, not "equal for all".
+2. E3 label-permutation nulls use 200 permutations (from 500); the null quantiles are stable at 200 for the reported precision.

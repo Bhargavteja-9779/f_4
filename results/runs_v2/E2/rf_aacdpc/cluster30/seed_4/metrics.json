@@ -1,0 +1,44 @@
+{
+ "auroc_N_gen": 0.9904481753077342,
+ "n_folds_N_gen": 5,
+ "auroc_N_gen_len": 0.9678940711312092,
+ "n_folds_N_gen_len": 5,
+ "auroc_N_dev": 0.8325194345716279,
+ "n_folds_N_dev": 5,
+ "auroc_D_dual": 0.8269843883802122,
+ "n_folds_D_dual": 5,
+ "auroc_matched": 0.4551282051282052,
+ "n_folds_matched": 4,
+ "auprc_N_gen": 0.9227334456484465,
+ "method": "rf_aacdpc",
+ "protocol": "cluster30",
+ "seed": 4,
+ "seconds": 317.08485555648804,
+ "configs": [
+  {
+   "n_estimators": 500,
+   "max_features": "sqrt",
+   "min_samples_leaf": 5
+  },
+  {
+   "n_estimators": 500,
+   "max_features": "sqrt",
+   "min_samples_leaf": 1
+  },
+  {
+   "n_estimators": 500,
+   "max_features": "sqrt",
+   "min_samples_leaf": 5
+  },
+  {
+   "n_estimators": 500,
+   "max_features": "sqrt",
+   "min_samples_leaf": 5
+  },
+  {
+   "n_estimators": 500,
+   "max_features": "sqrt",
+   "min_samples_leaf": 5
+  }
+ ]
+}
