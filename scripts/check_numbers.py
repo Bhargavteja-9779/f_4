@@ -8,7 +8,8 @@ src = open("manuscript/manuscript_src.md").read()
 src_np = re.sub(r"\{\{[^}]+\}\}", " ", src).split("## References")[0]
 src_np = re.sub(r"\[[^\]]*\]\([^)]*\)", " ", src_np)               # links
 src_np = re.sub(r"10\.\d{4,9}/\S+", " ", src_np)                    # DOIs
-src_np = re.sub(r"\((?:[A-Z][^()]*?,\s*)?(?:19|20)\d{2}[a-z]?(?:;[^()]*)?\)", " ", src_np)  # author-year citations
+src_np = re.sub(r"\([^()]*[A-Z][^()]*\b(?:19|20)\d{2}[a-z]?\b[^()]*\)", " ", src_np)  # author-year citations
+src_np = re.sub(r"[A-Z][\w\-]+(?: et al\.| and [A-Z][\w\-]+)?,? (?:19|20)\d{2}[a-z]?", " ", src_np)
 typed = set(re.findall(r"(?<![\w.])\d+(?:\.\d+)?(?![\w.])", src_np))
 corpus = " ".join(open(f).read() for f in glob.glob("results/**/*.json", recursive=True) + glob.glob("results/*.csv") + glob.glob("data/processed/*.json") + glob.glob("tables/*.csv"))
 wl = {l.split()[0] for l in open("manuscript/number_whitelist.txt") if l.strip() and not l.startswith("#")} if glob.glob("manuscript/number_whitelist.txt") else set()

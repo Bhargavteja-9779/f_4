@@ -88,9 +88,22 @@ if os.path.exists("results/release/E4_arabidopsis.csv.gz"):
     a4 = pd.read_csv("results/release/E4_arabidopsis.csv.gz")
     R["E4"] = dict(n_genes=int(len(a4)), n_called=int(a4.prg_call_R.sum()), calls_by_arch=a4[a4.prg_call_R].arch.value_counts().to_dict(),
                    arch_counts=a4.arch.value_counts().to_dict(), sensitivity_NLR=float(a4[a4.arch == "NLR"].prg_call_R.mean()),
-                   frac_calls_non_receptor=float((a4[a4.prg_call_R].arch == "none").mean()))
+                   frac_calls_non_receptor=float((a4[a4.prg_call_R].arch == "none").mean()),
+                   called_frac_by_arch=a4.groupby("arch").prg_call_R.mean().round(4).to_dict(),
+                   n_receptor=int((a4.arch != "none").sum()), n_receptor_called=int(((a4.arch != "none") & a4.prg_call_R).sum()),
+                   frac_non_receptor_called=float(a4[a4.arch == "none"].prg_call_R.mean()))
+if os.path.exists("results/release/E3_locked_metrics.csv"):
+    b_ = sets.load_benchmark(); sl = e3.subset(b_[b_.locked].reset_index(drop=True)).set_index("id")
+    sc = {m: pd.read_csv(f"results/release/E3_{m}_locked.csv.gz").set_index("id").score.reindex(sl.index).values for m in e3.METHODS}
+    pt, ci, _ = stats.cluster_boot_auc(sl.y.values, sc, sl.clu30.values, B=B, seed=3)
+    R["E3_locked"] = dict(n_pos=int(sl.y.sum()), n_neg=int((1 - sl.y).sum()), n_clusters=int(sl.clu30.nunique()), auroc={m: [pt[m], *ci[m]] for m in sc})
 # ---- derived scalars used in the manuscript
 R["n_nonNLR_pos_dev"] = int(nnP.sum())
+lm = [m for m in R["E2_dev"] if m not in ("length_lr", "pfam_rule")]
+R["min_learned_auroc_N_gen_cluster30"] = min(R["E2_dev"][m]["cluster30"]["auroc_N_gen"]["mean"] for m in lm)
+R["max_matched_auroc_cluster30"] = max(R["E2_dev"][m]["cluster30"]["auroc_matched_nonNLR_vs_Ndev"]["mean"] for m in R["E2_dev"] if m != "pfam_rule")
+R["min_matched_auroc_cluster30"] = min(R["E2_dev"][m]["cluster30"]["auroc_matched_nonNLR_vs_Ndev"]["mean"] for m in R["E2_dev"] if m != "pfam_rule")
+R["max_E3_dev_pooled"] = max(v["pooled"] for v in R["E3_dev"]["auroc"].values())
 R["prgdb_kept"] = int(sets.prgdb_external(sets.load_benchmark()).keep.sum())
 R["n_test_access"] = int(len(pd.read_csv("results/test_access_log.csv"))) if os.path.exists("results/test_access_log.csv") else 0
 if "release_E2_locked" in R:

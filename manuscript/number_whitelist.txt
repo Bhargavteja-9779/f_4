@@ -1,0 +1,22 @@
+# number  provenance (design constants fixed in experiments/PREREGISTRATION.md or the code; not results)
+000 thousands separator inside 10,000 / 2,000 / 1,022 (comma-split tokens)
+022 part of 1,022 (ESM2 maximum residues per window; src/rprot/features.py)
+0.10 pre-registered H2 threshold (PREREGISTRATION.md)
+0.02 pre-registered H3 threshold
+0.95 reported accuracy range of published tools (Gahlot et al., 2024; Duhan et al., 2025)
+0.99 reported accuracy range of published tools
+2.0 Python/version-like token check (none expected)
+4.0 PRGdb 4.0 database version
+7.5 MMseqs2 sensitivity parameter (src/rprot/build_sets.py)
+39.0 Pfam release 39.0
+39 Pfam release / 39 of 68 developmental receptors in first locked draw (PREREGISTRATION.md deviation)
+50.6 DPC-CNN parameter count in millions (computed from the architecture; PREREGISTRATION.md deviation)
+100 percent (accuracy "close to 100%")
+128 conv filters (PRGminer released graph)
+256 conv filters / dense units (PRGminer released graph)
+512 dense units (PRGminer released graph)
+0000269 ECO:0000269 evidence code
+0032502 GO:0032502
+0098542 GO:0098542
+20261129 random seed
+3.13 Python version

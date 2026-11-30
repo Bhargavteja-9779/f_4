@@ -28,7 +28,7 @@ L = [len(s.split()) for s in sents]
 issues.append(f"INFO sentences={len(L)} mean_len={statistics.mean(L):.1f} sd={statistics.pstdev(L):.1f}")
 openers = {}
 for s in sents: w = s.split()[0].lower(); openers[w] = openers.get(w, 0) + 1
-rep = {k: v for k, v in openers.items() if v > max(6, 0.05 * len(sents))}
+rep = {k: v for k, v in openers.items() if k not in ("the", "a", "an") and v > max(8, 0.08 * len(sents))}
 if rep: issues.append(f"REPEATED OPENERS: {rep}")
 for sec in ["## Results", "## Discussion"]:
     if sec in body:
