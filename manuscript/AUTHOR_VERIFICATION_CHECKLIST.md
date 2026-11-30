@@ -14,3 +14,4 @@ The human authors are fully accountable for this manuscript. Each item must be c
 12. Check patents/prior art not searchable by script (e.g. Google Patents) for R-gene prediction benchmarks.
 13. Suggested reviewers in the cover letter must be filled by the authors with no conflicts of interest.
 14. Read the 200-word scope statement and the cover letter for accuracy.
+15. Optional: request DREM model weights from its corresponding author (Ercolano MR) so the second recent tool can be audited.
