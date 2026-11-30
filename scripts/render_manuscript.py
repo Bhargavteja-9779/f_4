@@ -2,7 +2,7 @@
 """Fill {{path.to.value|fmt}} placeholders in manuscript/manuscript_src.md from results/statistics.json -> manuscript/manuscript.md.
 fmt: f2,f3 (decimals), pct0/pct1 (percent), int, ci3 (for [lo,hi] or [pt,lo,hi] lists -> 'lo–hi'), pt3 (first element of list)."""
 import json, re, sys
-S = json.load(open("results/statistics.json"))
+S = json.load(open("results/statistics_v2.json")); S["v1"] = json.load(open("results/statistics_v1.json"))
 def get(path):
     cur = S
     for part in re.split(r"\.(?![^\[]*\])", path):
