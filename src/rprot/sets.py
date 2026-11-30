@@ -4,7 +4,8 @@ import numpy as np, pandas as pd
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 PROC, INT, RAW = (os.path.join(ROOT, "data", d) for d in ("processed", "interim", "raw"))
 SEED = 20261129
-GRP = {"P_refplantnlr": "P", "P_imm_exp": "P", "N_dev": "N_dev", "N_gen": "N_gen"}
+GRP = {"P_refplantnlr": "P", "P_imm_exp": "P", "N_dev": "N_dev", "N_gen": "N_gen", "D_dual": "D_dual"}
+VERSION = "v2"
 
 def read_fasta(path):
     op = gzip.open if path.endswith(".gz") else open
@@ -20,39 +21,45 @@ def read_fasta(path):
     return out
 
 def load_benchmark():
+    """Benchmark v2 (amendments A1/A2): no locked partition; D_dual scored but never trained; N_gen_len = exactly one
+    length-decile-matched generic negative per positive (without replacement; neighbouring deciles if a decile is exhausted)."""
     d = pd.read_csv(os.path.join(PROC, "rprot_proteins.tsv"), sep="\t")
     seqs = read_fasta(os.path.join(PROC, "rprot_seqs.fasta"))
     d = d[~d.exact_dup_of_other & d.label.isin(GRP)].copy()
     d["seq"] = d.id.map(seqs); d["grp"] = d.label.map(GRP); d["y"] = (d.grp == "P").astype(int)
-    locked = set(open(os.path.join(ROOT, "data", "splits", "locked_test_clusters.txt")).read().split())
-    d["locked"] = d.clu30.isin(locked)
-    # N_gen_len: one length-decile-matched generic negative per positive (pre-registered), drawn from N_gen within the same partition
+    d["locked"] = False
+    d["matched_sub"] = d.arch.isin(["LRR-RLK", "LRR-RLP"]) & d.label.isin(["P_imm_exp", "N_dev"])
+    d = d.sort_values("id").reset_index(drop=True)
     d["N_gen_len"] = False
     rng = np.random.default_rng(SEED)
     edges = np.quantile(d.loc[d.y == 1, "length"], np.linspace(0, 1, 11)); edges[0], edges[-1] = 0, np.inf
-    for part in (False, True):
-        pos = d[(d.y == 1) & (d.locked == part)]; neg = d[(d.grp == "N_gen") & (d.locked == part)]
-        pb = np.clip(np.searchsorted(edges, pos.length, side="right") - 1, 0, 9); nb = np.clip(np.searchsorted(edges, neg.length, side="right") - 1, 0, 9)
-        for b in range(10):
-            k = int((pb == b).sum()); cand = neg.index[nb == b]
-            if k and len(cand): d.loc[rng.choice(cand, size=min(k, len(cand)), replace=False), "N_gen_len"] = True
-    return d.reset_index(drop=True)
+    pos = d[d.y == 1]; neg = d[d.grp == "N_gen"]
+    pb = np.clip(np.searchsorted(edges, pos.length, side="right") - 1, 0, 9); nb = np.clip(np.searchsorted(edges, neg.length, side="right") - 1, 0, 9)
+    avail = {b: list(rng.permutation(neg.index[nb == b])) for b in range(10)}
+    for b in pb:
+        for off in [0, -1, 1, -2, 2, -3, 3, -4, 4, -5, 5, -6, 6, -7, 7, -8, 8, -9, 9]:
+            bb = b + off
+            if 0 <= bb <= 9 and avail[bb]: d.loc[avail[bb].pop(), "N_gen_len"] = True; break
+    return d
 
-def prgdb_external(bench):
-    """PRGdb reference R genes with <90% identity (cov 0.5) to any benchmark sequence."""
-    fa = os.path.join(RAW, "prgdb", "ReferenceResistanceGenes.fasta.gz"); seqs = read_fasta(fa)
-    q = os.path.join(INT, "prgdb.fasta"); t = os.path.join(INT, "bench_all.fasta"); out = os.path.join(INT, "prgdb_vs_bench.m8")
-    AA = set("ACDEFGHIKLMNPQRSTVWY")
-    seqs = {k: "".join(c for c in v.upper() if c in AA) for k, v in seqs.items()}
+def prgdb_external(bench, version=5, max_id=0.40):
+    """PRGdb reference R genes. v5 (A2): only entries absent from PRGdb 4.0 (by sequence), identity = best hit without coverage filter."""
+    AA = set("ACDEFGHIKLMNPQRSTVWY"); cl = lambda v: "".join(c for c in v.upper() if c in AA)
+    s5 = {k: cl(v) for k, v in read_fasta(os.path.join(RAW, "prgdb", "PRGdb5_ReferenceResistanceGenes.fasta.gz")).items()}
+    s4 = {cl(v) for v in read_fasta(os.path.join(RAW, "prgdb", "ReferenceResistanceGenes.fasta.gz")).values()}
+    seqs = s5 if version == 5 else {k: v for k, v in s5.items() if v in s4}
+    q = os.path.join(INT, f"prgdb{version}.fasta"); t = os.path.join(INT, "bench_all_v2.fasta"); out = os.path.join(INT, f"prgdb{version}_vs_bench_v2.m8")
     if not os.path.exists(out):
         with open(q, "w") as f: [f.write(f">{k}\n{v}\n") for k, v in seqs.items()]
-        with open(t, "w") as f: [f.write(f">{a}\n{s}\n") for a, s in zip(bench.id, bench.seq)]
-        subprocess.run(["mmseqs", "easy-search", q, t, out, os.path.join(INT, "tmp_s"), "--min-seq-id", "0.0", "-c", "0.5", "-s", "7.5", "--threads", "4", "-v", "1"], check=True)
-    m = pd.read_csv(out, sep="\t", header=None) if os.path.getsize(out) else pd.DataFrame(columns=range(12))
+        with open(t, "w") as f: [f.write(f">{a}\n{s_}\n") for a, s_ in zip(bench.id, bench.seq)]
+        subprocess.run(["mmseqs", "easy-search", q, t, out, os.path.join(INT, "tmp_s2"), "-s", "7.5", "--threads", "4", "-v", "1"], check=True)
+    m = pd.read_csv(out, sep="\t", header=None, dtype={0: str, 1: str}) if os.path.getsize(out) else pd.DataFrame(columns=range(12))
     maxid = m.groupby(0)[2].max() if len(m) else pd.Series(dtype=float)
     ext = pd.DataFrame({"id": list(seqs), "seq": list(seqs.values())})
+    ext["in_prgdb4"] = ext.seq.isin(s4)
     ext["max_id_to_bench"] = ext.id.map(maxid).fillna(0.0)
-    ext["keep"] = ext.max_id_to_bench < 0.90
+    ext["keep"] = (~ext.in_prgdb4) & (ext.max_id_to_bench < max_id) & (ext.seq.str.len() >= 50)
+    ext["keep90"] = (~ext.in_prgdb4) & (ext.max_id_to_bench < 0.90) & (ext.seq.str.len() >= 50)
     return ext
 
 def arabidopsis_proteome():

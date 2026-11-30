@@ -85,3 +85,8 @@ Applying A1 item 2 to the re-clustered v2 benchmark moved 56 of 69 developmental
 1. v2 has no locked partition. All v2 estimates come from cluster-disjoint cross-validation (clu30, 5 folds x 10 seeds) with nested tuning over all labelled proteins; this is the primary analysis. The v1 locked partition was evaluated once (v1 release, logged) and its results are reported as v1 history only.
 2. The untouched external set for v2 is the set of PRGdb 5.0 reference proteins that were not part of PRGdb 4.0 (never evaluated in v1) and have <40% identity (coverage-free best hit, MMseqs2) to any benchmark protein; it is evaluated once after all v2 development runs, with access logged.
 3. The v1 locked-test proteins have been seen only through aggregate v1 metrics; no protein-level v1 locked result is used in any v2 decision.
+
+## Amendment A3 — 2026-11-30 (before any v2 model run; compute)
+1. Nested tuning (A1 item 6) uses 4 configurations per learned method (RF: max_features in {sqrt, 0.1} x min_samples_leaf in {1, 5}; SVM: C in {1, 10} x gamma in {scale, 1e-4}; ESM2-LR: C in {1e-3, 1e-2, 1e-1, 1}), inner 3-fold of the same split type inside every outer training fold, selection by AUROC of P vs N_gen.
+2. The retrained DPC-CNN is dropped from v2: the code audit (R04-5) showed it does not reproduce the released PRGminer graph (batch normalisation, pooling, encoding), and the released PRGminer model is evaluated directly (E1). v1 DPC-CNN results remain in results/runs/E2 as history.
+3. Protocols: cluster-disjoint (clu30) is primary; random CV is reported for comparison; 10 seeds each.
