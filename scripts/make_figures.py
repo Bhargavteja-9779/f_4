@@ -9,7 +9,7 @@ plt.rcParams.update({"font.size": 8, "font.family": "DejaVu Sans", "axes.spines.
 OI = ["#0072B2", "#E69F00", "#009E73", "#D55E00", "#CC79A7", "#56B4E9", "#F0E442", "#000000"]
 S = json.load(open("results/statistics.json"))
 def save(fig, name):
-    fig.savefig(f"figures/{name}.tiff", dpi=300, pil_kwargs={"compression": "tiff_lzw"}); fig.savefig(f"figures/{name}.png", dpi=150); plt.close(fig)
+    fig.savefig(f"figures/{name}.tiff", dpi=300, bbox_inches="tight", pil_kwargs={"compression": "tiff_lzw"}); fig.savefig(f"figures/{name}.png", dpi=150, bbox_inches="tight"); plt.close(fig)
 # Fig 1: design overview (schematic)
 fig, ax = plt.subplots(figsize=(7.1, 2.6)); ax.axis("off")
 boxes = [(0.01, "Positives\nRefPlantNLR (validated NLRs)\n+ Swiss-Prot receptors with\nexperimental immunity GO"),
@@ -31,14 +31,14 @@ save(fig, "fig2_prgminer")
 # Fig 3: E2 AUROC by tier, random vs cluster30
 E2 = S["E2_dev"]; methods = [m for m in ["length_lr", "pfam_rule", "rf_aacdpc", "svm_cksaap", "dpccnn", "blast_nn", "esm8m_lr", "esm35m_lr"] if m in E2]
 short = {"length_lr": "Length", "pfam_rule": "Pfam rule", "rf_aacdpc": "AAC/DPC-RF", "svm_cksaap": "CKSAAP-SVM", "dpccnn": "DPC-CNN*", "blast_nn": "BLAST-NN", "esm8m_lr": "ESM2-8M", "esm35m_lr": "ESM2-35M"}
-tiers = [("auroc_N_gen", "vs generic"), ("auroc_N_gen_len", "vs length-matched"), ("auroc_N_dev", "vs developmental receptors"), ("auroc_matched_nonNLR_vs_Ndev", "architecture-matched immune vs developmental")]
-fig, axs = plt.subplots(1, 4, figsize=(7.1, 2.8), sharey=True)
+tiers = [("auroc_N_gen", "(A) Positives vs\ngeneric proteins"), ("auroc_N_gen_len", "(B) Positives vs\nlength-matched generic"), ("auroc_N_dev", "(C) Positives vs\ndevelopmental receptors"), ("auroc_matched_nonNLR_vs_Ndev", "(D) Non-NLR immune vs\ndevelopmental receptors")]
+fig, axs = plt.subplots(1, 4, figsize=(7.1, 3.0), sharey=True)
 for ax, (k, t) in zip(axs, tiers):
     for j, (p, c, off) in enumerate([("random", OI[0], -0.18), ("cluster30", OI[3], 0.18)]):
         y = [E2[m][p][k]["mean"] if p in E2[m] else np.nan for m in methods]; e = [E2[m][p][k]["sd"] if p in E2[m] and E2[m][p][k]["n_seeds"] > 1 else 0 for m in methods]
         ax.barh(np.arange(len(methods)) + off, y, height=0.34, xerr=e, color=c, label="random CV" if p == "random" else "cluster-disjoint CV (30%)")
     ax.axvline(0.5, ls=":", c="k", lw=0.8); ax.set_xlim(0, 1.02); ax.set_title(t, fontsize=7); ax.set_xlabel("AUROC")
-axs[0].set_yticks(range(len(methods))); axs[0].set_yticklabels([short[m] for m in methods]); axs[0].legend(fontsize=6, loc="lower left", frameon=False)
+axs[0].set_yticks(range(len(methods))); axs[0].set_yticklabels([short[m] for m in methods]); h, l = axs[0].get_legend_handles_labels(); fig.legend(h, l, loc="lower center", ncol=2, fontsize=7, frameon=False, bbox_to_anchor=(0.5, -0.06)); fig.tight_layout()
 save(fig, "fig3_e2_auroc")
 # Fig 4: length distributions
 b = sets.load_benchmark(); fig, ax = plt.subplots(figsize=(3.4, 2.4))
