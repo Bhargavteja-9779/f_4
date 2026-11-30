@@ -11790,5 +11790,143 @@
 "issue": null,
 "page": null,
 "article-number": "645520"
+},
+"10.1146/annurev-phyto-080614-120106": {
+"author": [
+{
+"given": "Freddy",
+"family": "Boutrot",
+"sequence": "first",
+"affiliation": [
+{
+"name": "The Sainsbury Laboratory, Norwich Research Park, Norwich, NR4 7UH, United Kingdom;"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Cyril",
+"family": "Zipfel",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Sainsbury Laboratory, Norwich Research Park, Norwich, NR4 7UH, United Kingdom;"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Function, Discovery, and Exploitation of Plant Pattern Recognition Receptors for Broad-Spectrum Disease Resistance"
+],
+"container-title": [
+"Annual Review of Phytopathology"
+],
+"issued": {
+"date-parts": [
+[
+2017,
+8,
+4
+]
+]
+},
+"volume": "55",
+"issue": "1",
+"page": "257-286",
+"article-number": null
+},
+"10.1186/s12915-016-0228-7": {
+"author": [
+{
+"given": "Panagiotis F.",
+"family": "Sarris",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Volkan",
+"family": "Cevik",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Gulay",
+"family": "Dagdas",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jonathan D. G.",
+"family": "Jones",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Ksenia V.",
+"family": "Krasileva",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Comparative analysis of plant immune receptor architectures uncovers host proteins likely targeted by pathogens"
+],
+"container-title": [
+"BMC Biology"
+],
+"issued": {
+"date-parts": [
+[
+2016,
+2,
+19
+]
+]
+},
+"volume": "14",
+"issue": "1",
+"page": null,
+"article-number": "8"
 }
 }

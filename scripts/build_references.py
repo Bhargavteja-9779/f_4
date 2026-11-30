@@ -55,6 +55,6 @@ open("manuscript/references/references.md", "w").write("\n\n".join(t[2] for t in
 cites = set(re.findall(r"([A-Z][A-Za-zÀ-ÿ'\-]+)(?: et al\.| and [A-Z][A-Za-zÀ-ÿ'\-]+)?,? (\d{4})[a-z]?", src))
 have = {(unicodedata.normalize("NFKD", t[2].split()[0].rstrip(",")).encode("ascii","ignore").decode(), str(t[1])) for t in refs}
 have |= {(t[2].split()[0].rstrip(","), str(t[1])) for t in refs}
-have |= {("Consortium", str(t[1])) for t in refs if t[2].startswith("UniProt")} | {("García", str(t[1])) for t in refs if t[2].startswith("Calle")}
+have |= {("Consortium", str(t[1])) for t in refs if "Consortium" in t[2].split("(")[0]} | {("García", str(t[1])) for t in refs if t[2].startswith("Calle")}
 unmatched = sorted(c for c in cites if (unicodedata.normalize("NFKD", c[0]).encode("ascii","ignore").decode(), c[1]) not in have and (c[0], c[1]) not in have and c[0] not in ("Section", "Figure", "Table", "PREREGISTRATION", "November"))
 print(f"{len(refs)} references written; in-text citations without a reference entry: {unmatched}")
