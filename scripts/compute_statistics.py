@@ -73,5 +73,21 @@ R["E3_dev"]["auroc"] = {m: dict(seed_mean=float(r3[r3.method == m].auroc.mean())
 if os.path.exists("results/release/E2_locked_metrics.csv"):
     R["release_E2_locked"] = pd.read_csv("results/release/E2_locked_metrics.csv").to_dict(orient="records")
     R["release_E3_locked"] = pd.read_csv("results/release/E3_locked_metrics.csv").to_dict(orient="records")
+rel = "results/runs/E1_prgminer/released_v0.2.0_release"
+if os.path.exists(os.path.join(rel, "DONE")):
+    lk = pd.read_csv(os.path.join(rel, "predictions_benchmark_locked.csv.gz")); R["E1_locked"] = {}
+    for tier, mask in [("P", lk.grp == "P"), ("N_dev", lk.grp == "N_dev"), ("N_gen", lk.grp == "N_gen"), ("N_gen_len", lk.N_gen_len)]:
+        k, n = int(lk.prg_call_R[mask].sum()), int(mask.sum()); lo, hi = stats.wilson(k, n); R["E1_locked"][tier] = dict(called_R=k, n=n, rate=k / n, ci=[lo, hi])
+    allb = pd.concat([e1g, lk]); R["E1_all"] = {}
+    for tier, mask in [("P", allb.grp == "P"), ("N_dev", allb.grp == "N_dev"), ("N_gen", allb.grp == "N_gen"), ("N_gen_len", allb.N_gen_len)]:
+        k, n = int(allb.prg_call_R[mask].sum()), int(mask.sum()); lo, hi = stats.wilson(k, n); R["E1_all"][tier] = dict(called_R=k, n=n, rate=k / n, ci=[lo, hi])
+    a_ = R["E1_all"]; R["E1_all"]["fisher_Ndev_vs_Ngen_p"] = float(fisher_exact([[a_["N_dev"]["called_R"], a_["N_dev"]["n"] - a_["N_dev"]["called_R"]], [a_["N_gen"]["called_R"], a_["N_gen"]["n"] - a_["N_gen"]["called_R"]]])[1])
+    pg = pd.read_csv(os.path.join(rel, "predictions_prgdb.csv.gz")); pk = pg[pg.keep]
+    k, n = int(pk.prg_call_R.sum()), len(pk); R["E1_prgdb"] = dict(called_R=k, n=n, rate=k / n, ci=list(stats.wilson(k, n)))
+if os.path.exists("results/release/E4_arabidopsis.csv.gz"):
+    a4 = pd.read_csv("results/release/E4_arabidopsis.csv.gz")
+    R["E4"] = dict(n_genes=int(len(a4)), n_called=int(a4.prg_call_R.sum()), calls_by_arch=a4[a4.prg_call_R].arch.value_counts().to_dict(),
+                   arch_counts=a4.arch.value_counts().to_dict(), sensitivity_NLR=float(a4[a4.arch == "NLR"].prg_call_R.mean()),
+                   frac_calls_non_receptor=float((a4[a4.prg_call_R].arch == "none").mean()))
 json.dump(R, open("results/statistics.json", "w"), indent=1, default=float)
 print(json.dumps({k: (v if k.startswith("E1") or k.startswith("E3") else "...") for k, v in R.items()}, indent=1, default=float)[:3000])

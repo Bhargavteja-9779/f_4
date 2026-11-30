@@ -58,3 +58,15 @@ def run(reason, methods):
         pd.DataFrame({"id": s_lock.id, "y": s_lock.y, "score": sc}).to_csv(os.path.join(OUT, f"E3_{method}_locked.csv.gz"), index=False)
         r3.append(dict(method=method, n_pos=int(s_lock.y.sum()), n_neg=int((1 - s_lock.y).sum()), auroc=float(roc_auc_score(s_lock.y, sc)) if s_lock.y.nunique() == 2 else None))
     pd.DataFrame(r3).to_csv(os.path.join(OUT, "E3_locked_metrics.csv"), index=False); print(r3)
+    e4_arabidopsis()
+
+def e4_arabidopsis():
+    """Architecture of every Arabidopsis protein (same HMM subset/rules as the benchmark) joined to released-PRGminer calls."""
+    from rprot import build_sets
+    ara = sets.arabidopsis_proteome(); fa = os.path.join(sets.INT, "arabidopsis.fasta")
+    with open(fa, "w") as f: [f.write(f">{a}\n{s}\n") for a, s in zip(ara.acc, ara.seq)]
+    hits = build_sets.hmmsearch(fa, "arabidopsis")
+    ara["arch"] = [build_sets.architecture(hits.get(a), s) for a, s in zip(ara.acc, ara.seq)]
+    pr = pd.read_csv(os.path.join(sets.ROOT, "results", "runs", "E1_prgminer", "released_v0.2.0_release", "predictions_arabidopsis.csv.gz"))
+    ara = ara.drop(columns=["seq"]).merge(pr[["id", "prg_p_R", "prg_call_R"]], left_on="acc", right_on="id")
+    ara.to_csv(os.path.join(OUT, "E4_arabidopsis.csv.gz"), index=False); return ara
