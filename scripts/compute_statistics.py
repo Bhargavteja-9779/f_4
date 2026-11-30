@@ -89,5 +89,13 @@ if os.path.exists("results/release/E4_arabidopsis.csv.gz"):
     R["E4"] = dict(n_genes=int(len(a4)), n_called=int(a4.prg_call_R.sum()), calls_by_arch=a4[a4.prg_call_R].arch.value_counts().to_dict(),
                    arch_counts=a4.arch.value_counts().to_dict(), sensitivity_NLR=float(a4[a4.arch == "NLR"].prg_call_R.mean()),
                    frac_calls_non_receptor=float((a4[a4.prg_call_R].arch == "none").mean()))
+# ---- derived scalars used in the manuscript
+R["n_nonNLR_pos_dev"] = int(nnP.sum())
+R["prgdb_kept"] = int(sets.prgdb_external(sets.load_benchmark()).keep.sum())
+R["n_test_access"] = int(len(pd.read_csv("results/test_access_log.csv"))) if os.path.exists("results/test_access_log.csv") else 0
+if "release_E2_locked" in R:
+    rl = pd.DataFrame(R["release_E2_locked"]); learned = rl[~rl.method.isin(["pfam_rule"])]
+    R["release_min_auroc_N_gen"] = float(learned.auroc_N_gen.min()); R["release_min_auroc_N_dev"] = float(learned.auroc_N_dev.min()); R["release_max_auroc_N_dev"] = float(learned.auroc_N_dev.max())
+    R["release_min_prgdb_sens"] = float(learned.prgdb_sens_at_spec95_Ngen.min()); R["release_max_prgdb_sens"] = float(learned.prgdb_sens_at_spec95_Ngen.max())
 json.dump(R, open("results/statistics.json", "w"), indent=1, default=float)
 print(json.dumps({k: (v if k.startswith("E1") or k.startswith("E3") else "...") for k, v in R.items()}, indent=1, default=float)[:3000])
