@@ -2,10 +2,10 @@
 """v2 statistics (amendments A1-A3) -> results/statistics_v2.json; v1 history kept in results/statistics_v1.json."""
 import sys, os, glob, json; sys.path.insert(0, "src")
 import numpy as np, pandas as pd
-from scipy.stats import fisher_exact
+from scipy.stats import fisher_exact, rankdata
 from sklearn.metrics import roc_auc_score
 from rprot import sets, stats
-B = 2000; R = {"version": "v2"}
+B = 1000; R = {"version": "v2"}
 d = sets.load_benchmark(); d = d.set_index("id")
 grp = d.grp; arch = d.arch; clu = d.clu30
 # ---------------- E1 v2
@@ -27,14 +27,16 @@ def tier_masks():
          "matched": (d.matched_sub & P, d.matched_sub & (grp == "N_dev"))}
     return {t: (p.values, n.values) for t, (p, n) in T.items()}
 TM = tier_masks()
-def fw_auc(pos, neg, s, f, idx=None):
-    if idx is None: idx = np.arange(len(s))
+def _auc(sp, sn):
+    np_, nn = len(sp), len(sn)
+    if np_ == 0 or nn == 0: return np.nan, 0
+    rr = rankdata(np.concatenate([sp, sn]))
+    return (rr[:np_].sum() - np_ * (np_ + 1) / 2) / (np_ * nn), nn
+def fw_auc_pre(scores_by_fold):
     num = den = 0.0
-    pi, ni, fi, si = pos[idx], neg[idx], f[idx], s[idx]
-    for k in np.unique(fi):
-        mm = fi == k; pp, nn = pi & mm, ni & mm
-        if pp.any() and nn.any():
-            num += roc_auc_score(np.r_[np.ones(pp.sum()), np.zeros(nn.sum())], np.r_[si[pp], si[nn]]) * nn.sum(); den += nn.sum()
+    for sp, sn in scores_by_fold:
+        a, w = _auc(sp, sn)
+        if not np.isnan(a): num += a * w; den += w
     return num / den if den else np.nan
 rows = []; preds = {}
 for fjs in glob.glob("results/runs_v2/E2/*/*/seed_*/metrics.json"):
@@ -51,11 +53,23 @@ R["E2_tier_sizes"] = {t: dict(n_pos=int(TM[t][0].sum()), n_neg=int(TM[t][1].sum(
 cl_codes, cl_inv = np.unique(clu.values, return_inverse=True); members = [np.where(cl_inv == i)[0] for i in range(len(cl_codes))]
 rng = np.random.default_rng(7); BOOT = [np.concatenate([members[i] for i in rng.integers(0, len(members), len(members))]) for _ in range(B)]
 R["E2_boot"] = {}
+clu_arr = clu.values
 for t in T:
-    pos, neg = TM[t]; res = {}
-    vals = {}
+    pos, neg = TM[t]; res = {}; vals = {}
     for key, (s, f) in preds.items():
-        pt = fw_auc(pos, neg, s, f); bs = np.array([fw_auc(pos, neg, s, f, ix) for ix in BOOT]); vals[key] = bs
+        # point estimate: fold-weighted
+        sbf = [(s[pos & (f == k)], s[neg & (f == k)]) for k in np.unique(f)]
+        pt = fw_auc_pre([(sp, sn) for sp, sn in sbf if len(sp) and len(sn)])
+        # bootstrap: resample clusters; within each resample recompute fold-weighted using member scores
+        bs = np.empty(B)
+        for bi, ix in enumerate(BOOT):
+            fi = f[ix]; pi = pos[ix]; ni = neg[ix]; si = s[ix]
+            sbf2 = []
+            for k in np.unique(fi):
+                mk = fi == k; sp = si[mk & pi]; sn = si[mk & ni]
+                if len(sp) and len(sn): sbf2.append((sp, sn))
+            bs[bi] = fw_auc_pre(sbf2)
+        vals[key] = bs
         res[f"{key[0]}__{key[1]}"] = dict(auroc=float(pt), ci=[float(np.nanpercentile(bs, 2.5)), float(np.nanpercentile(bs, 97.5))], n_dropped=int(np.isnan(bs).sum()))
     prot_d = {}
     for meth in {k[0] for k in preds}:
