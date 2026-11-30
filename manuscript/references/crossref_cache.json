@@ -1,0 +1,11794 @@
+{
+"10.3389/fpls.2025.1411525": {
+"author": [
+{
+"given": "Naveen",
+"family": "Duhan",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Rakesh",
+"family": "Kaundal",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"PRGminer: harnessing deep learning for the prediction of resistance genes involved in plant defense mechanisms"
+],
+"container-title": [
+"Frontiers in Plant Science"
+],
+"issued": {
+"date-parts": [
+[
+2025,
+6,
+3
+]
+]
+},
+"volume": "16",
+"issue": null,
+"page": null,
+"article-number": "1411525"
+},
+"10.1002/pmic.202100161": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0003-1274-4958",
+"authenticated-orcid": false,
+"given": "Yansu",
+"family": "Wang",
+"sequence": "first",
+"affiliation": [
+{
+"name": "School of Electronic and Communication Engineering Shenzhen Polytechnic  Shenzhen China"
+},
+{
+"name": "Institute of Fundamental and Frontier Sciences University of Electronic Science and Technology of China  Chengdu China"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Lei",
+"family": "Xu",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "School of Electronic and Communication Engineering Shenzhen Polytechnic  Shenzhen China"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6406-1142",
+"authenticated-orcid": false,
+"given": "Quan",
+"family": "Zou",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Institute of Fundamental and Frontier Sciences University of Electronic Science and Technology of China  Chengdu China"
+},
+{
+"name": "Yangtze Delta Region Institute (Quzhou) University of Electronic Science and Technology of China  Quzhou Zhejiang China"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-2275-997X",
+"authenticated-orcid": false,
+"given": "Chen",
+"family": "Lin",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "School of Informatics Xiamen University  Xiamen China"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"prPred\u2010DRLF: Plant R protein predictor using deep representation learning features"
+],
+"container-title": [
+"PROTEOMICS"
+],
+"issued": {
+"date-parts": [
+[
+2021,
+10,
+14
+]
+]
+},
+"volume": "22",
+"issue": "1-2",
+"page": null,
+"article-number": "2100161"
+},
+"10.3389/fpls.2022.912599": {
+"author": [
+{
+"given": "Yifan",
+"family": "Chen",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Zejun",
+"family": "Li",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Zhiyong",
+"family": "Li",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Prediction of Plant Resistance Proteins Based on Pairwise Energy Content and Stacking Framework"
+],
+"container-title": [
+"Frontiers in Plant Science"
+],
+"issued": {
+"date-parts": [
+[
+2022,
+5,
+31
+]
+]
+},
+"volume": "13",
+"issue": null,
+"page": null,
+"article-number": "912599"
+},
+"10.1002/pmic.202400261": {
+"author": [
+{
+"ORCID": "https://orcid.org/0009-0004-9868-358X",
+"authenticated-orcid": false,
+"given": "Pushpendra Singh",
+"family": "Gahlot",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Department of Computational Biology Indraprastha Institute of Information Technology  New Delhi India"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4509-4683",
+"authenticated-orcid": false,
+"given": "Shubham",
+"family": "Choudhury",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Computational Biology Indraprastha Institute of Information Technology  New Delhi India"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5075-5386",
+"authenticated-orcid": false,
+"given": "Nisha",
+"family": "Bajiya",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Computational Biology Indraprastha Institute of Information Technology  New Delhi India"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7781-9602",
+"authenticated-orcid": false,
+"given": "Nishant",
+"family": "Kumar",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Computational Biology Indraprastha Institute of Information Technology  New Delhi India"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8902-2876",
+"authenticated-orcid": false,
+"given": "Gajendra P. S.",
+"family": "Raghava",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Computational Biology Indraprastha Institute of Information Technology  New Delhi India"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Prediction of Plant Resistance Proteins Using Alignment\u2010Based and Alignment\u2010Free Approaches"
+],
+"container-title": [
+"PROTEOMICS"
+],
+"issued": {
+"date-parts": [
+[
+2024,
+11,
+24
+]
+]
+},
+"volume": "25",
+"issue": "5-6",
+"page": null,
+"article-number": "e202400261"
+},
+"10.1111/tpj.15756": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0003-0272-8700",
+"authenticated-orcid": false,
+"given": "Giuseppe",
+"family": "Andolfo",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Department of Agricultural Sciences University of Naples \u2018Federico II\u2019  Via Universit\u00e0 100 80055 Portici (Naples) Italy"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5970-4457",
+"authenticated-orcid": false,
+"given": "Juliane C.",
+"family": "Dohm",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Institute of Computational Biology, Department of Biotechnology University of Natural Resources and Life Sciences Vienna Muthgasse 18 1190 Vienna Austria"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8897-2928",
+"authenticated-orcid": false,
+"given": "Heinz",
+"family": "Himmelbauer",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Institute of Computational Biology, Department of Biotechnology University of Natural Resources and Life Sciences Vienna Muthgasse 18 1190 Vienna Austria"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Prediction of <scp>NB\u2010LRR</scp> resistance genes based on full\u2010length sequence homology"
+],
+"container-title": [
+"The Plant Journal"
+],
+"issued": {
+"date-parts": [
+[
+2022,
+4,
+18
+]
+]
+},
+"volume": "110",
+"issue": "6",
+"page": "1592-1602",
+"article-number": null
+},
+"10.1104/pp.19.01273": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0002-8284-7728",
+"authenticated-orcid": false,
+"given": "Burkhard",
+"family": "Steuernagel",
+"sequence": "first",
+"affiliation": [
+{
+"name": "John Innes Centre, Norwich Research Park, Norwich, NR4 7UH, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0659-5562",
+"authenticated-orcid": false,
+"given": "Kamil",
+"family": "Witek",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Sainsbury Laboratory, Norwich Research Park, Norwich, NR4 7UH, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6912-7411",
+"authenticated-orcid": false,
+"given": "Simon G.",
+"family": "Krattinger",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Plant and Microbial Biology, University of Zurich, 8008 Zurich, Switzerland"
+},
+{
+"name": "King Abdullah University of Science and Technology, Biological and Environmental Science and Engineering Division, Thuwal 23955-6900, Kingdom of Saudi Arabia"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5745-7085",
+"authenticated-orcid": false,
+"given": "Ricardo H.",
+"family": "Ramirez-Gonzalez",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "John Innes Centre, Norwich Research Park, Norwich, NR4 7UH, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1087-2553",
+"authenticated-orcid": false,
+"given": "Henk-jan",
+"family": "Schoonbeek",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "John Innes Centre, Norwich Research Park, Norwich, NR4 7UH, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Guotai",
+"family": "Yu",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "John Innes Centre, Norwich Research Park, Norwich, NR4 7UH, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3076-9489",
+"authenticated-orcid": false,
+"given": "Erin",
+"family": "Baggs",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Earlham Institute, Norwich Research Park, Norwich, NR4 7UZ, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7395-687X",
+"authenticated-orcid": false,
+"given": "Agnieszka I.",
+"family": "Witek",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Sainsbury Laboratory, Norwich Research Park, Norwich, NR4 7UH, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Inderjit",
+"family": "Yadav",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "School of Agricultural Biotechnology, Dr. G.S. Khush Laboratories, Punjab Agricultural University, Ludhiana-141 004, Punjab, India"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1679-0700",
+"authenticated-orcid": false,
+"given": "Ksenia V.",
+"family": "Krasileva",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Sainsbury Laboratory, Norwich Research Park, Norwich, NR4 7UH, United Kingdom"
+},
+{
+"name": "Earlham Institute, Norwich Research Park, Norwich, NR4 7UZ, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4953-261X",
+"authenticated-orcid": false,
+"given": "Jonathan D.G.",
+"family": "Jones",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Sainsbury Laboratory, Norwich Research Park, Norwich, NR4 7UH, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9814-1770",
+"authenticated-orcid": false,
+"given": "Cristobal",
+"family": "Uauy",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "John Innes Centre, Norwich Research Park, Norwich, NR4 7UH, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2379-9225",
+"authenticated-orcid": false,
+"given": "Beat",
+"family": "Keller",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Plant and Microbial Biology, University of Zurich, 8008 Zurich, Switzerland"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9287-938X",
+"authenticated-orcid": false,
+"given": "Christopher J.",
+"family": "Ridout",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "John Innes Centre, Norwich Research Park, Norwich, NR4 7UH, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4044-4346",
+"authenticated-orcid": false,
+"given": "Brande B.H.",
+"family": "Wulff",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "John Innes Centre, Norwich Research Park, Norwich, NR4 7UH, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"The NLR-Annotator Tool Enables Annotation of the Intracellular Immune Receptor Repertoire"
+],
+"container-title": [
+"Plant Physiology"
+],
+"issued": {
+"date-parts": [
+[
+2020,
+3,
+17
+]
+]
+},
+"volume": "183",
+"issue": "2",
+"page": "468-482",
+"article-number": null
+},
+"10.1371/journal.pbio.3001124": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0002-9007-1333",
+"authenticated-orcid": true,
+"given": "Jiorgos",
+"family": "Kourelis",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2737-3299",
+"authenticated-orcid": true,
+"given": "Toshiyuki",
+"family": "Sakai",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-7184-744X",
+"authenticated-orcid": true,
+"given": "Hiroaki",
+"family": "Adachi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0290-0315",
+"authenticated-orcid": true,
+"given": "Sophien",
+"family": "Kamoun",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"RefPlantNLR is a comprehensive collection of experimentally validated plant disease resistance proteins from the NLR family"
+],
+"container-title": [
+"PLOS Biology"
+],
+"issued": {
+"date-parts": [
+[
+2021,
+10,
+20
+]
+]
+},
+"volume": "19",
+"issue": "10",
+"page": "e3001124",
+"article-number": null
+},
+"10.1177/11779322241308944": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0001-9363-3170",
+"authenticated-orcid": false,
+"given": "Moray",
+"family": "Smith",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Cell and Molecular Sciences Department, The James Hutton Institute, Dundee, UK"
+},
+{
+"name": "School of Biology, University of St Andrews, St Andrews, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2074-0551",
+"authenticated-orcid": false,
+"given": "John T",
+"family": "Jones",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Cell and Molecular Sciences Department, The James Hutton Institute, Dundee, UK"
+},
+{
+"name": "School of Biology, University of St Andrews, St Andrews, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Ingo",
+"family": "Hein",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Cell and Molecular Sciences Department, The James Hutton Institute, Dundee, UK"
+},
+{
+"name": "School of Life Sciences, University of Dundee, Dundee, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Resistify: A Novel NLR Classifier That Reveals Helitron-Associated NLR Expansion in Solanaceae"
+],
+"container-title": [
+"Bioinformatics and Biology Insights"
+],
+"issued": {
+"date-parts": [
+[
+2025,
+1
+]
+]
+},
+"volume": "19",
+"issue": null,
+"page": null,
+"article-number": "11779322241308944"
+},
+"10.3389/fpls.2023.1178069": {
+"author": [
+{
+"given": "Xiang",
+"family": "Li",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Linna",
+"family": "Ma",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Yingmin",
+"family": "Wang",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Chen",
+"family": "Ye",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Cunwu",
+"family": "Guo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Yingbin",
+"family": "Li",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Xinyue",
+"family": "Mei",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Fei",
+"family": "Du",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Huichuan",
+"family": "Huang",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"PlantNLRatlas: a comprehensive dataset of full- and partial-length NLR resistance genes across 100 chromosome-level plant genomes"
+],
+"container-title": [
+"Frontiers in Plant Science"
+],
+"issued": {
+"date-parts": [
+[
+2023,
+4,
+14
+]
+]
+},
+"volume": "14",
+"issue": null,
+"page": null,
+"article-number": "1178069"
+},
+"10.1093/nar/gkac1014": {
+"author": [
+{
+"given": "Eliza C",
+"family": "Martin",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Department of Bioinformatics and Structural Biochemistry, Institute of Biochemistry of the Romanian Academy , Bucharest 060031, Romania"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Catalin F",
+"family": "Ion",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Bioinformatics and Structural Biochemistry, Institute of Biochemistry of the Romanian Academy , Bucharest 060031, Romania"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Florin",
+"family": "Ifrimescu",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Bioinformatics and Structural Biochemistry, Institute of Biochemistry of the Romanian Academy , Bucharest 060031, Romania"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Laurentiu",
+"family": "Spiridon",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Bioinformatics and Structural Biochemistry, Institute of Biochemistry of the Romanian Academy , Bucharest 060031, Romania"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jaap",
+"family": "Bakker",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Laboratory of Nematology, Wageningen University and Research , Wageningen 6700ES, The Netherlands"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-7399-8743",
+"authenticated-orcid": false,
+"given": "Aska",
+"family": "Goverse",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Laboratory of Nematology, Wageningen University and Research , Wageningen 6700ES, The Netherlands"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4478-3946",
+"authenticated-orcid": false,
+"given": "Andrei-J",
+"family": "Petrescu",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Bioinformatics and Structural Biochemistry, Institute of Biochemistry of the Romanian Academy , Bucharest 060031, Romania"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"NLRscape: an atlas of plant NLR proteins"
+],
+"container-title": [
+"Nucleic Acids Research"
+],
+"issued": {
+"date-parts": [
+[
+2022,
+11,
+9
+]
+]
+},
+"volume": "51",
+"issue": "D1",
+"page": "D1470-D1482",
+"article-number": null
+},
+"10.1093/plphys/kiag276": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0002-3487-5070",
+"authenticated-orcid": false,
+"given": "Zhenya",
+"family": "Liu",
+"sequence": "first",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences , Dapeng New District, Shenzhen ,",
+"place": [
+"China"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5582-7724",
+"authenticated-orcid": false,
+"given": "Xu",
+"family": "Wang",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences , Dapeng New District, Shenzhen ,",
+"place": [
+"China"
+]
+},
+{
+"name": "School of Agriculture and Food Science, University College Dublin , Belfield, Dublin ,",
+"place": [
+"Ireland"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0009-0006-5754-7332",
+"authenticated-orcid": false,
+"given": "Shuo",
+"family": "Cao",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences , Dapeng New District, Shenzhen ,",
+"place": [
+"China"
+]
+},
+{
+"name": "Department of Genetics, Genomics, and Informatics, University of Tennessee Health Science Center , Memphis, TN ,",
+"place": [
+"United States"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0009-0002-9908-7005",
+"authenticated-orcid": false,
+"given": "Tingyue",
+"family": "Lei",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences , Dapeng New District, Shenzhen ,",
+"place": [
+"China"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-2653-9747",
+"authenticated-orcid": false,
+"given": "Zhuyifu",
+"family": "Chen",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences , Dapeng New District, Shenzhen ,",
+"place": [
+"China"
+]
+},
+{
+"name": "School of Agriculture and Food Science, University College Dublin , Belfield, Dublin ,",
+"place": [
+"Ireland"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0009-0006-1938-2821",
+"authenticated-orcid": false,
+"given": "Mengyan",
+"family": "Zhang",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences , Dapeng New District, Shenzhen ,",
+"place": [
+"China"
+]
+},
+{
+"name": "School of Agriculture and Food Science, University College Dublin , Belfield, Dublin ,",
+"place": [
+"Ireland"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0009-0008-2962-987X",
+"authenticated-orcid": false,
+"given": "Zhongqi",
+"family": "Liu",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences , Dapeng New District, Shenzhen ,",
+"place": [
+"China"
+]
+},
+{
+"name": "College of Plant Protection, Hunan Agricultural University , Hunan ,",
+"place": [
+"China"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0009-0001-1359-3509",
+"authenticated-orcid": false,
+"given": "Jiacui",
+"family": "Li",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences , Dapeng New District, Shenzhen ,",
+"place": [
+"China"
+]
+},
+{
+"name": "College of Horticulture and Forestry Sciences, Huazhong Agricultural University , Wuhan ,",
+"place": [
+"China"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0009-0004-2482-9320",
+"authenticated-orcid": false,
+"given": "Jianzhong",
+"family": "Lu",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences , Dapeng New District, Shenzhen ,",
+"place": [
+"China"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Wenqi",
+"family": "Ma",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences , Dapeng New District, Shenzhen ,",
+"place": [
+"China"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0009-0006-0648-0326",
+"authenticated-orcid": false,
+"given": "Binxiong",
+"family": "Su",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences , Dapeng New District, Shenzhen ,",
+"place": [
+"China"
+]
+},
+{
+"name": "College of Plant Protection, Hunan Agricultural University , Hunan ,",
+"place": [
+"China"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3172-3722",
+"authenticated-orcid": false,
+"given": "Yanling",
+"family": "Peng",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences , Dapeng New District, Shenzhen ,",
+"place": [
+"China"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0009-0003-8063-8230",
+"authenticated-orcid": false,
+"given": "Yanshuai",
+"family": "Xu",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences , Dapeng New District, Shenzhen ,",
+"place": [
+"China"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Xiaodong",
+"family": "Xu",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Tropical Crops Genetic Resources Institute, Chinese Academy of Tropical Agricultural Sciences , Xueyuan Road, Longhua District, Haikou ,",
+"place": [
+"China"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0009-0002-0014-9182",
+"authenticated-orcid": false,
+"given": "Wei",
+"family": "Zhang",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Tropical Crops Genetic Resources Institute, Chinese Academy of Tropical Agricultural Sciences , Xueyuan Road, Longhua District, Haikou ,",
+"place": [
+"China"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0158-4442",
+"authenticated-orcid": false,
+"given": "Cong",
+"family": "Tan",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "BGI Research , Shenzhen ,",
+"place": [
+"China"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5964-604X",
+"authenticated-orcid": false,
+"given": "Chengjie",
+"family": "Chen",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Tropical Crops Genetic Resources Institute, Chinese Academy of Tropical Agricultural Sciences , Xueyuan Road, Longhua District, Haikou ,",
+"place": [
+"China"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-7067-9093",
+"authenticated-orcid": false,
+"given": "Yiwen",
+"family": "Wang",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Melbourne Integrative Genomics, School of Mathematics and Statistics, the University of Melbourne , Melbourne, VIC ,",
+"place": [
+"Australia"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0780-2973",
+"authenticated-orcid": false,
+"given": "Yongfeng",
+"family": "Zhou",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Shenzhen Branch, Guangdong Laboratory of Lingnan Modern Agriculture, Key Laboratory of Synthetic Biology, Ministry of Agriculture and Rural Affairs, Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences , Dapeng New District, Shenzhen ,",
+"place": [
+"China"
+]
+},
+{
+"name": "National Key Laboratory of Tropical Crop Breeding, Tropical Crops Genetic Resources Institute, Chinese Academy of Tropical Agricultural Sciences , Xueyuan Road, Longhua District, Haikou ,",
+"place": [
+"China"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Machine learning empowers precise discovery of disease-resistance genes in plants"
+],
+"container-title": [
+"Plant Physiology"
+],
+"issued": {
+"date-parts": [
+[
+2026,
+5,
+12
+]
+]
+},
+"volume": "201",
+"issue": "3",
+"page": null,
+"article-number": "kiag276"
+},
+"10.15252/embr.202357495": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0001-6002-0730",
+"authenticated-orcid": false,
+"given": "Mauricio P",
+"family": "Contreras",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Daniel",
+"family": "L\u00fcdke",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-7284-6131",
+"authenticated-orcid": false,
+"given": "Hsuan",
+"family": "Pai",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0644-699X",
+"authenticated-orcid": false,
+"given": "AmirAli",
+"family": "Toghani",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0290-0315",
+"authenticated-orcid": false,
+"given": "Sophien",
+"family": "Kamoun",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"NLR receptors in plant immunity: making sense of the alphabet soup"
+],
+"container-title": [
+"The EMBO Reports"
+],
+"issued": {
+"date-parts": [
+[
+2023,
+8,
+21
+]
+]
+},
+"volume": "24",
+"issue": "10",
+"page": null,
+"article-number": "EMBR202357495"
+},
+"10.1038/s41586-021-03316-6": {
+"author": [
+{
+"given": "Minhang",
+"family": "Yuan",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Zeyu",
+"family": "Jiang",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Guozhi",
+"family": "Bi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Kinya",
+"family": "Nomura",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Menghui",
+"family": "Liu",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Yiping",
+"family": "Wang",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Boying",
+"family": "Cai",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9943-2975",
+"authenticated-orcid": false,
+"given": "Jian-Min",
+"family": "Zhou",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Sheng Yang",
+"family": "He",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4037-3528",
+"authenticated-orcid": false,
+"given": "Xiu-Fang",
+"family": "Xin",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Pattern-recognition receptors are required for NLR-mediated plant immunity"
+],
+"container-title": [
+"Nature"
+],
+"issued": {
+"date-parts": [
+[
+2021,
+3,
+10
+]
+]
+},
+"volume": "592",
+"issue": "7852",
+"page": "105-109",
+"article-number": null
+},
+"10.1105/tpc.16.00891": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0001-8850-8754",
+"authenticated-orcid": false,
+"given": "Dingzhong",
+"family": "Tang",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Key Laboratory of Ministry of Education for Genetics, Breeding and Multiple Utilization of Crops, Plant Immunity Center, Fujian Agriculture and Forestry University, Fuzhou 350002, China"
+},
+{
+"name": "State Key Laboratory of Ecological Control of Fujian-Taiwan Crop Pests, Fujian Agriculture and Forestry University, Fuzhou 350002, China"
+},
+{
+"name": "State Key Laboratory of Plant Cell and Chromosome Engineering, Institute of Genetics and Developmental Biology, Chinese Academy of Sciences, Beijing 100101, China"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8033-5980",
+"authenticated-orcid": false,
+"given": "Guoxun",
+"family": "Wang",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The State Key Laboratory of Plant Genomics, Institute of Genetics and Developmental Biology, Chinese Academy of Sciences, Beijing 100101, China"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9943-2975",
+"authenticated-orcid": false,
+"given": "Jian-Min",
+"family": "Zhou",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The State Key Laboratory of Plant Genomics, Institute of Genetics and Developmental Biology, Chinese Academy of Sciences, Beijing 100101, China"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Receptor Kinases in Plant-Pathogen Interactions: More Than Pattern Recognition"
+],
+"container-title": [
+"The Plant Cell"
+],
+"issued": {
+"date-parts": [
+[
+2017,
+3,
+16
+]
+]
+},
+"volume": "29",
+"issue": "4",
+"page": "618-637",
+"article-number": null
+},
+"10.1016/j.it.2014.05.004": {
+"author": [
+{
+"given": "Cyril",
+"family": "Zipfel",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Plant pattern-recognition receptors"
+],
+"container-title": [
+"Trends in Immunology"
+],
+"issued": {
+"date-parts": [
+[
+2014,
+7
+]
+]
+},
+"volume": "35",
+"issue": "7",
+"page": "345-351",
+"article-number": null
+},
+"10.1186/s12862-017-0891-5": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0002-4085-3820",
+"authenticated-orcid": false,
+"given": "Ping-Li",
+"family": "Liu",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Liang",
+"family": "Du",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Yuan",
+"family": "Huang",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Shu-Min",
+"family": "Gao",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Meng",
+"family": "Yu",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Origin and diversification of leucine-rich repeat receptor-like protein kinase (LRR-RLK) genes in plants"
+],
+"container-title": [
+"BMC Evolutionary Biology"
+],
+"issued": {
+"date-parts": [
+[
+2017,
+2,
+7
+]
+]
+},
+"volume": "17",
+"issue": "1",
+"page": null,
+"article-number": "47"
+},
+"10.1111/jipb.12108": {
+"author": [
+{
+"given": "Elena D.",
+"family": "Shpak",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Department of Biochemistry, Cellular and Molecular Biology University of Tennessee Knoxville Tennessee 37996 USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Diverse Roles of <scp><i>ERECTA</i></scp> Family Genes in Plant Development"
+],
+"container-title": [
+"Journal of Integrative Plant Biology"
+],
+"issued": {
+"date-parts": [
+[
+2013,
+10,
+30
+]
+]
+},
+"volume": "55",
+"issue": "12",
+"page": "1238-1250",
+"article-number": null
+},
+"10.3389/fpls.2014.00606": {
+"author": [
+{
+"given": "Stella",
+"family": "Cesari",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Maud",
+"family": "Bernoux",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Philippe",
+"family": "Moncuquet",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Thomas",
+"family": "Kroj",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Peter N.",
+"family": "Dodds",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"A novel conserved mechanism for plant NLR protein pairs: the \u00e2\u20ac\u0153integrated decoy\u00e2\u20ac\u009d hypothesis"
+],
+"container-title": [
+"Frontiers in Plant Science"
+],
+"issued": {
+"date-parts": [
+[
+2014,
+11,
+25
+]
+]
+},
+"volume": "5",
+"issue": null,
+"page": null,
+"article-number": null
+},
+"10.1104/pp.18.01134": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0001-5581-3162",
+"authenticated-orcid": false,
+"given": "Elisabeth",
+"family": "Grund",
+"sequence": "first",
+"affiliation": [
+{
+"name": "LIPM, Universit\u00e9 de Toulouse, INRA, CNRS, 31320 Castanet-Tolosan, France"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3992-4924",
+"authenticated-orcid": false,
+"given": "Dominique",
+"family": "Tremousaygue",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "LIPM, Universit\u00e9 de Toulouse, INRA, CNRS, 31320 Castanet-Tolosan, France"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1974-5144",
+"authenticated-orcid": false,
+"given": "Laurent",
+"family": "Deslandes",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "LIPM, Universit\u00e9 de Toulouse, INRA, CNRS, 31320 Castanet-Tolosan, France"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Plant NLRs with Integrated Domains: Unity Makes Strength"
+],
+"container-title": [
+"Plant Physiology"
+],
+"issued": {
+"date-parts": [
+[
+2018,
+12,
+10
+]
+]
+},
+"volume": "179",
+"issue": "4",
+"page": "1227-1235",
+"article-number": null
+},
+"10.1111/tpj.12307": {
+"author": [
+{
+"given": "Florian",
+"family": "Jupe",
+"sequence": "first",
+"affiliation": [
+{
+"name": "The Sainsbury Laboratory Norwich Research Park NR4 7UH Norwich UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Kamil",
+"family": "Witek",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Sainsbury Laboratory Norwich Research Park NR4 7UH Norwich UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Walter",
+"family": "Verweij",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Sainsbury Laboratory Norwich Research Park NR4 7UH Norwich UK"
+},
+{
+"name": "The Genome Analysis Centre Norwich Research Park NR4 7UH Norwich UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jadwiga",
+"family": "\u015aliwka",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Plant Breeding and Acclimatization Institute Research Center M\u0142och\u00f3w Platanowa 19 05\u2010831 M\u0142och\u00f3w Poland"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Leighton",
+"family": "Pritchard",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Information and Computational Sciences James Hutton Institute DD2 5DA Dundee UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Graham J.",
+"family": "Etherington",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Sainsbury Laboratory Norwich Research Park NR4 7UH Norwich UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Dan",
+"family": "Maclean",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Sainsbury Laboratory Norwich Research Park NR4 7UH Norwich UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Peter J.",
+"family": "Cock",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Information and Computational Sciences James Hutton Institute DD2 5DA Dundee UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Richard M.",
+"family": "Leggett",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Genome Analysis Centre Norwich Research Park NR4 7UH Norwich UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Glenn J.",
+"family": "Bryan",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Cell and Molecular Sciences James Hutton Institute DD2 5DA Dundee UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Linda",
+"family": "Cardle",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Information and Computational Sciences James Hutton Institute DD2 5DA Dundee UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Ingo",
+"family": "Hein",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Cell and Molecular Sciences James Hutton Institute DD2 5DA Dundee UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jonathan D.G.",
+"family": "Jones",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Sainsbury Laboratory Norwich Research Park NR4 7UH Norwich UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Resistance gene enrichment sequencing (<scp>R</scp>en<scp>S</scp>eq) enables reannotation of the <scp>NB</scp>\u2010<scp>LRR</scp> gene family from sequenced plant genomes and rapid mapping of resistance loci in segregating populations"
+],
+"container-title": [
+"The Plant Journal"
+],
+"issued": {
+"date-parts": [
+[
+2013,
+10,
+8
+]
+]
+},
+"volume": "76",
+"issue": "3",
+"page": "530-544",
+"article-number": null
+},
+"10.1038/nbt.3540": {
+"author": [
+{
+"given": "Kamil",
+"family": "Witek",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Florian",
+"family": "Jupe",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Agnieszka I",
+"family": "Witek",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "David",
+"family": "Baker",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Matthew D",
+"family": "Clark",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jonathan D G",
+"family": "Jones",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Accelerated cloning of a potato late blight\u2013resistance gene using RenSeq and SMRT sequencing"
+],
+"container-title": [
+"Nature Biotechnology"
+],
+"issued": {
+"date-parts": [
+[
+2016,
+4,
+25
+]
+]
+},
+"volume": "34",
+"issue": "6",
+"page": "656-660",
+"article-number": null
+},
+"10.1038/s41477-025-02110-w": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0001-7132-5011",
+"authenticated-orcid": false,
+"given": "Helen J.",
+"family": "Brabham",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Inmaculada",
+"family": "Hern\u00e1ndez-Pinz\u00f3n",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Chizu",
+"family": "Yanagihara",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Noriko",
+"family": "Ishikawa",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Toshiyuki",
+"family": "Komori",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8447-2886",
+"authenticated-orcid": false,
+"given": "Oadi N.",
+"family": "Matny",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Amelia",
+"family": "Hubbard",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0659-5562",
+"authenticated-orcid": false,
+"given": "Kamil",
+"family": "Witek",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Alexis",
+"family": "Feist",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Hironobu",
+"family": "Numazawa",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1968-0574",
+"authenticated-orcid": false,
+"given": "Phon",
+"family": "Green",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9137-3210",
+"authenticated-orcid": false,
+"given": "Anton\u00edn",
+"family": "Dreiseitl",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Naoki",
+"family": "Takemori",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Toshihiko",
+"family": "Komari",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Roger P.",
+"family": "Freedman",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7961-5363",
+"authenticated-orcid": false,
+"given": "Brian",
+"family": "Steffenson",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "H. Peter",
+"family": "van Esse",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2098-6818",
+"authenticated-orcid": false,
+"given": "Matthew J.",
+"family": "Moscou",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Discovery of functional NLRs using expression level, high-throughput transformation and large-scale phenotyping"
+],
+"container-title": [
+"Nature Plants"
+],
+"issued": {
+"date-parts": [
+[
+2025,
+9,
+23
+]
+]
+},
+"volume": "11",
+"issue": "10",
+"page": "2100-2114",
+"article-number": null
+},
+"10.1146/annurev-phyto-080417-045817": {
+"author": [
+{
+"given": "Freddy",
+"family": "Monteiro",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Center for Research in Agricultural Genomics (CRAG), CSIC-IRTA-UAB-UB, 08193 Barcelona, Spain"
+},
+{
+"name": "Department of Biology, University of North Carolina, Chapel Hill, North Carolina 27599-3280, USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Marc T.",
+"family": "Nishimura",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Biochemistry and Molecular Biology, Colorado State University, Fort Collins, Colorado 80523-1870;"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Structural, Functional, and Genomic Diversity of Plant NLR Proteins: An Evolved Resource for Rational Engineering of Plant Immunity"
+],
+"container-title": [
+"Annual Review of Phytopathology"
+],
+"issued": {
+"date-parts": [
+[
+2018,
+8,
+25
+]
+]
+},
+"volume": "56",
+"issue": "1",
+"page": "243-267",
+"article-number": null
+},
+"10.1038/nbt.3988": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0001-8781-9753",
+"authenticated-orcid": false,
+"given": "Martin",
+"family": "Steinegger",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9642-8244",
+"authenticated-orcid": false,
+"given": "Johannes",
+"family": "S\u00f6ding",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets"
+],
+"container-title": [
+"Nature Biotechnology"
+],
+"issued": {
+"date-parts": [
+[
+2017,
+10,
+16
+]
+]
+},
+"volume": "35",
+"issue": "11",
+"page": "1026-1028",
+"article-number": null
+},
+"10.1126/science.ade2574": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0002-0883-1373",
+"authenticated-orcid": true,
+"given": "Zeming",
+"family": "Lin",
+"sequence": "first",
+"affiliation": [
+{
+"name": "FAIR, Meta AI, New York, NY, USA."
+},
+{
+"name": "New York University, New York, NY, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1666-3223",
+"authenticated-orcid": true,
+"given": "Halil",
+"family": "Akin",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "FAIR, Meta AI, New York, NY, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4412-3742",
+"authenticated-orcid": true,
+"given": "Roshan",
+"family": "Rao",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "FAIR, Meta AI, New York, NY, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3224-8142",
+"authenticated-orcid": true,
+"given": "Brian",
+"family": "Hie",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "FAIR, Meta AI, New York, NY, USA."
+},
+{
+"name": "Stanford University, Palo Alto, CA, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Zhongkai",
+"family": "Zhu",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "FAIR, Meta AI, New York, NY, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Wenting",
+"family": "Lu",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "FAIR, Meta AI, New York, NY, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Nikita",
+"family": "Smetanin",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "FAIR, Meta AI, New York, NY, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9533-7623",
+"authenticated-orcid": true,
+"given": "Robert",
+"family": "Verkuil",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "FAIR, Meta AI, New York, NY, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4153-2463",
+"authenticated-orcid": true,
+"given": "Ori",
+"family": "Kabeli",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "FAIR, Meta AI, New York, NY, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3581-2485",
+"authenticated-orcid": true,
+"given": "Yaniv",
+"family": "Shmueli",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "FAIR, Meta AI, New York, NY, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8061-339X",
+"authenticated-orcid": true,
+"given": "Allan",
+"family": "dos Santos Costa",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Massachusetts Institute of Technology, Cambridge, MA, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Maryam",
+"family": "Fazel-Zarandi",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "FAIR, Meta AI, New York, NY, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2947-6064",
+"authenticated-orcid": true,
+"given": "Tom",
+"family": "Sercu",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "FAIR, Meta AI, New York, NY, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5847-0617",
+"authenticated-orcid": true,
+"given": "Salvatore",
+"family": "Candido",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "FAIR, Meta AI, New York, NY, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2208-0796",
+"authenticated-orcid": true,
+"given": "Alexander",
+"family": "Rives",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "FAIR, Meta AI, New York, NY, USA."
+},
+{
+"name": "New York University, New York, NY, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Evolutionary-scale prediction of atomic-level protein structure with a language model"
+],
+"container-title": [
+"Science"
+],
+"issued": {
+"date-parts": [
+[
+2023,
+3,
+17
+]
+]
+},
+"volume": "379",
+"issue": "6637",
+"page": "1123-1130",
+"article-number": null
+},
+"10.1093/nar/25.17.3389": {
+"author": [
+{
+"given": "S.",
+"family": "Altschul",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs"
+],
+"container-title": [
+"Nucleic Acids Research"
+],
+"issued": {
+"date-parts": [
+[
+1997,
+9,
+1
+]
+]
+},
+"volume": "25",
+"issue": "17",
+"page": "3389-3402",
+"article-number": null
+},
+"10.1093/nar/gkaa913": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0003-2479-5322",
+"authenticated-orcid": false,
+"given": "Jaina",
+"family": "Mistry",
+"sequence": "first",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0520-0736",
+"authenticated-orcid": false,
+"given": "Sara",
+"family": "Chuguransky",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5551-8526",
+"authenticated-orcid": false,
+"given": "Lowri",
+"family": "Williams",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2208-4236",
+"authenticated-orcid": false,
+"given": "Matloob",
+"family": "Qureshi",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Gustavo\u00a0A",
+"family": "Salazar",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Erik L L",
+"family": "Sonnhammer",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Biochemistry and Biophysics, Science for Life Laboratory, Stockholm University, Box 1031, 17121 Solna, Sweden"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4525-7793",
+"authenticated-orcid": false,
+"given": "Silvio C E",
+"family": "Tosatto",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Biomedical Sciences, University of Padua, 35131 Padova, Italy"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0011-9397",
+"authenticated-orcid": false,
+"given": "Lisanna",
+"family": "Paladin",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Biomedical Sciences, University of Padua, 35131 Padova, Italy"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1973-6347",
+"authenticated-orcid": false,
+"given": "Shriya",
+"family": "Raj",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3655-5660",
+"authenticated-orcid": false,
+"given": "Lorna J",
+"family": "Richardson",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6982-4660",
+"authenticated-orcid": false,
+"given": "Robert D",
+"family": "Finn",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8626-2148",
+"authenticated-orcid": false,
+"given": "Alex",
+"family": "Bateman",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, Hinxton CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Pfam: The protein families database in 2021"
+],
+"container-title": [
+"Nucleic Acids Research"
+],
+"issued": {
+"date-parts": [
+[
+2020,
+10,
+30
+]
+]
+},
+"volume": "49",
+"issue": "D1",
+"page": "D412-D419",
+"article-number": null
+},
+"10.1093/nar/gkae997": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0001-5663-0894",
+"authenticated-orcid": false,
+"given": "Typhaine",
+"family": "Paysan-Lafosse",
+"sequence": "first",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus , Hinxton\u00a0 CB10 1SD ,",
+"place": [
+"UK"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0450-0091",
+"authenticated-orcid": false,
+"given": "Antonina",
+"family": "Andreeva",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus , Hinxton\u00a0 CB10 1SD ,",
+"place": [
+"UK"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5773-4724",
+"authenticated-orcid": false,
+"given": "Matthias",
+"family": "Blum",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus , Hinxton\u00a0 CB10 1SD ,",
+"place": [
+"UK"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0520-0736",
+"authenticated-orcid": false,
+"given": "Sara\u00a0Rocio",
+"family": "Chuguransky",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus , Hinxton\u00a0 CB10 1SD ,",
+"place": [
+"UK"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Tiago",
+"family": "Grego",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus , Hinxton\u00a0 CB10 1SD ,",
+"place": [
+"UK"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Beatriz\u00a0Lazaro",
+"family": "Pinto",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus , Hinxton\u00a0 CB10 1SD ,",
+"place": [
+"UK"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9208-4966",
+"authenticated-orcid": false,
+"given": "Gustavo\u00a0A",
+"family": "Salazar",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus , Hinxton\u00a0 CB10 1SD ,",
+"place": [
+"UK"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Maxwell\u00a0L",
+"family": "Bileschi",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Google DeepMind,\u00a0355 Main Street , Cambridge , MA 02142 ,",
+"place": [
+"USA"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Felipe",
+"family": "Llinares-L\u00f3pez",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Google DeepMind,\u00a0Brandschenkestr. 110 , Zurich\u00a0 8002 ,",
+"place": [
+"Switzerland"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0521-621X",
+"authenticated-orcid": false,
+"given": "Laetitia",
+"family": "Meng-Papaxanthos",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Google DeepMind,\u00a0Brandschenkestr. 110 , Zurich\u00a0 8002 ,",
+"place": [
+"Switzerland"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Lucy\u00a0J",
+"family": "Colwell",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Google DeepMind,\u00a0355 Main Street , Cambridge , MA 02142 ,",
+"place": [
+"USA"
+]
+},
+{
+"name": "Department of Chemistry, University of Cambridge , Lansfield road, Cambridge CB2 1EW ,",
+"place": [
+"UK"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Nick\u00a0V",
+"family": "Grishin",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Biophysics, University of Texas Southwestern Medical Center,\u00a05323 Harry Hines Blvd. , Dallas , TX 75390,",
+"place": [
+"USA"
+]
+},
+{
+"name": "Department of Biochemistry, University of Texas Southwestern Medical Center,\u00a05323 Harry Hines Blvd. , Dallas , TX 75390,",
+"place": [
+"USA"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6502-1425",
+"authenticated-orcid": false,
+"given": "R Dustin",
+"family": "Schaeffer",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Biophysics, University of Texas Southwestern Medical Center,\u00a05323 Harry Hines Blvd. , Dallas , TX 75390,",
+"place": [
+"USA"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Damiano",
+"family": "Clementel",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Biomedical Sciences, University of Padova,\u00a0Via 8 Febbraio , 2, 35122\u00a0Padova,",
+"place": [
+"Italy"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4525-7793",
+"authenticated-orcid": false,
+"given": "Silvio\u00a0C E",
+"family": "Tosatto",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Biomedical Sciences, University of Padova ,\u00a0 Via 8 Febbraio, 2, 35122\u00a0Padova ,",
+"place": [
+"Italy"
+]
+},
+{
+"name": "Institute of Biomembranes, Bioenergetics and Molecular Biotechnologies, National Research Council (CNR-IBIOM),\u00a0Via Giovanni Amendola, 122/O , 70126\u00a0 Bari ,",
+"place": [
+"Italy"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Erik",
+"family": "Sonnhammer",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Biochemistry and Biophysics, Stockholm University, Science for Life Laboratory , Tomtebodav\u00e4gen 23A, 17165 Solna ,",
+"place": [
+"Sweden"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6330-7526",
+"authenticated-orcid": false,
+"given": "Valerie",
+"family": "Wood",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Biochemistry, University of Cambridge, Hopkins Building Downing Site, Tennis Court Road , Cambridge CB2 1QW ,",
+"place": [
+"UK"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6982-4660",
+"authenticated-orcid": false,
+"given": "Alex",
+"family": "Bateman",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus , Hinxton\u00a0 CB10 1SD ,",
+"place": [
+"UK"
+]
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"The Pfam protein families database: embracing AI/ML"
+],
+"container-title": [
+"Nucleic Acids Research"
+],
+"issued": {
+"date-parts": [
+[
+2024,
+11,
+14
+]
+]
+},
+"volume": "53",
+"issue": "D1",
+"page": "D523-D534",
+"article-number": null
+},
+"10.1371/journal.pcbi.1002195": {
+"author": [
+{
+"given": "Sean R.",
+"family": "Eddy",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Accelerated Profile HMM Searches"
+],
+"container-title": [
+"PLoS Computational Biology"
+],
+"issued": {
+"date-parts": [
+[
+2011,
+10,
+20
+]
+]
+},
+"volume": "7",
+"issue": "10",
+"page": "e1002195",
+"article-number": null
+},
+"10.1038/s41467-025-58606-8": {
+"author": [
+{
+"ORCID": "https://orcid.org/0009-0000-2952-9395",
+"authenticated-orcid": false,
+"given": "Roman",
+"family": "Joeres",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8651-750X",
+"authenticated-orcid": false,
+"given": "David B.",
+"family": "Blumenthal",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9445-477X",
+"authenticated-orcid": false,
+"given": "Olga V.",
+"family": "Kalinina",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Data splitting to avoid information leakage with DataSAIL"
+],
+"container-title": [
+"Nature Communications"
+],
+"issued": {
+"date-parts": [
+[
+2025,
+4,
+8
+]
+]
+},
+"volume": "16",
+"issue": "1",
+"page": null,
+"article-number": "3337"
+},
+"10.64898/2026.11.04.764373": {
+"author": [
+{
+"ORCID": "https://orcid.org/0009-0002-2988-7533",
+"authenticated-orcid": false,
+"given": "Nikolaos",
+"family": "Rafailidis",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Center for Bioinformatics and Computational Biology, University of Delaware, Newark, DE, USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0426-3508",
+"authenticated-orcid": false,
+"given": "Logan",
+"family": "Hallee",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Center for Bioinformatics and Computational Biology, University of Delaware, Newark, DE, USA"
+},
+{
+"name": "Synthyra, PBLLC, USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Tamar",
+"family": "Peleg",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Medical and Molecular Sciences, University of Delaware, Newark, DE, USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Colin",
+"family": "Horger",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Biomedical Engineering, University of Delaware, Newark, DE, USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Luck",
+"family": "Haviland",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Synthyra, PBLLC, USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1283-2966",
+"authenticated-orcid": false,
+"given": "Jason P.",
+"family": "Gleghorn",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Center for Bioinformatics and Computational Biology, University of Delaware, Newark, DE, USA"
+},
+{
+"name": "Synthyra, PBLLC, USA"
+},
+{
+"name": "Department of Biomedical Engineering, University of Delaware, Newark, DE, USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Protify: A Benchmarking Platform Revealing Task Dependence and Homology Leakage in Protein Language Model Evaluation"
+],
+"container-title": [],
+"issued": {
+"date-parts": [
+[
+2026,
+11,
+5
+]
+]
+},
+"volume": null,
+"issue": null,
+"page": null,
+"article-number": null
+},
+"10.1038/s41592-021-01205-4": {
+"author": [
+{
+"given": "Ian",
+"family": "Walsh",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Dmytro",
+"family": "Fishman",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6732-5641",
+"authenticated-orcid": false,
+"given": "Dario",
+"family": "Garcia-Gasulla",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4935-8914",
+"authenticated-orcid": false,
+"given": "Tiina",
+"family": "Titma",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5825-4949",
+"authenticated-orcid": false,
+"given": "Gianluca",
+"family": "Pollastri",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"name": "ELIXIR Machine Learning Focus Group",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Emidio",
+"family": "Capriotti",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Rita",
+"family": "Casadio",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Salvador",
+"family": "Capella-Gutierrez",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Davide",
+"family": "Cirillo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Alessio",
+"family": "Del Conte",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Alexandros C.",
+"family": "Dimopoulos",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Victoria Dominguez",
+"family": "Del Angel",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Joaquin",
+"family": "Dopazo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Piero",
+"family": "Fariselli",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jos\u00e9 Maria",
+"family": "Fern\u00e1ndez",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Florian",
+"family": "Huber",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Anna",
+"family": "Kreshuk",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Tom",
+"family": "Lenaerts",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Pier Luigi",
+"family": "Martelli",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Arcadi",
+"family": "Navarro",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Pilib \u00d3",
+"family": "Broin",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Janet",
+"family": "Pi\u00f1ero",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Damiano",
+"family": "Piovesan",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Martin",
+"family": "Reczko",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Francesco",
+"family": "Ronzano",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Venkata",
+"family": "Satagopam",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Castrense",
+"family": "Savojardo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Vojtech",
+"family": "Spiwok",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Marco Antonio",
+"family": "Tangaro",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Giacomo",
+"family": "Tartari",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "David",
+"family": "Salgado",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Alfonso",
+"family": "Valencia",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Federico",
+"family": "Zambelli",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0338-3070",
+"authenticated-orcid": false,
+"given": "Jennifer",
+"family": "Harrow",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0222-4273",
+"authenticated-orcid": false,
+"given": "Fotis E.",
+"family": "Psomopoulos",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4525-7793",
+"authenticated-orcid": false,
+"given": "Silvio C. E.",
+"family": "Tosatto",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"DOME: recommendations for supervised machine learning validation in biology"
+],
+"container-title": [
+"Nature Methods"
+],
+"issued": {
+"date-parts": [
+[
+2021,
+7,
+27
+]
+]
+},
+"volume": "18",
+"issue": "10",
+"page": "1122-1127",
+"article-number": null
+},
+"10.1016/j.patter.2023.100804": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0001-5695-280X",
+"authenticated-orcid": false,
+"given": "Sayash",
+"family": "Kapoor",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Arvind",
+"family": "Narayanan",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Leakage and the reproducibility crisis in machine-learning-based science"
+],
+"container-title": [
+"Patterns"
+],
+"issued": {
+"date-parts": [
+[
+2023,
+9
+]
+]
+},
+"volume": "4",
+"issue": "9",
+"page": "100804",
+"article-number": "100804"
+},
+"10.1038/s42256-020-00257-z": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0001-7698-3187",
+"authenticated-orcid": false,
+"given": "Robert",
+"family": "Geirhos",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "J\u00f6rn-Henrik",
+"family": "Jacobsen",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9812-317X",
+"authenticated-orcid": false,
+"given": "Claudio",
+"family": "Michaelis",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Richard",
+"family": "Zemel",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Wieland",
+"family": "Brendel",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Matthias",
+"family": "Bethge",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-2592-634X",
+"authenticated-orcid": false,
+"given": "Felix A.",
+"family": "Wichmann",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Shortcut learning in deep neural networks"
+],
+"container-title": [
+"Nature Machine Intelligence"
+],
+"issued": {
+"date-parts": [
+[
+2020,
+11,
+10
+]
+]
+},
+"volume": "2",
+"issue": "11",
+"page": "665-673",
+"article-number": null
+},
+"10.1093/nar/gkae1010": {
+"author": [
+{
+"name": "The UniProt Consortium",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Alex",
+"family": "Bateman",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Maria-Jesus",
+"family": "Martin",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8878-3972",
+"authenticated-orcid": false,
+"given": "Sandra",
+"family": "Orchard",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Michele",
+"family": "Magrane",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Aduragbemi",
+"family": "Adesina",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Shadab",
+"family": "Ahmad",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Emily H",
+"family": "Bowler-Barnett",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Hema",
+"family": "Bye-A-Jee",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "David",
+"family": "Carpentier",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Paul",
+"family": "Denny",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jun",
+"family": "Fan",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Penelope",
+"family": "Garmiri",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Leonardo Jose da Costa",
+"family": "Gonzales",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Abdulrahman",
+"family": "Hussein",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Alexandr",
+"family": "Ignatchenko",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Giuseppe",
+"family": "Insana",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Rizwan",
+"family": "Ishtiaq",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Vishal",
+"family": "Joshi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Dushyanth",
+"family": "Jyothi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Swaathi",
+"family": "Kandasaamy",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Antonia",
+"family": "Lock",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Aurelien",
+"family": "Luciani",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jie",
+"family": "Luo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Yvonne",
+"family": "Lussi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Juan Sebastian Martinez",
+"family": "Marin",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Pedro",
+"family": "Raposo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Daniel L",
+"family": "Rice",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Rafael",
+"family": "Santos",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Elena",
+"family": "Speretta",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "James",
+"family": "Stephenson",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Prabhat",
+"family": "Totoo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Nidhi",
+"family": "Tyagi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Nadya",
+"family": "Urakova",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Preethi",
+"family": "Vasudev",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Kate",
+"family": "Warner",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Supun",
+"family": "Wijerathne",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Conny Wing-Heng",
+"family": "Yu",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Rossana",
+"family": "Zaru",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Alan J",
+"family": "Bridge",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Lucila",
+"family": "Aimo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Ghislaine",
+"family": "Argoud-Puy",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Andrea H",
+"family": "Auchincloss",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Kristian B",
+"family": "Axelsen",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Parit",
+"family": "Bansal",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Delphine",
+"family": "Baratin",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Teresa M",
+"family": "Batista Neto",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Marie-Claude",
+"family": "Blatter",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jerven T",
+"family": "Bolleman",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Emmanuel",
+"family": "Boutet",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Lionel",
+"family": "Breuza",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Blanca Cabrera",
+"family": "Gil",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Cristina",
+"family": "Casals-Casas",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Kamal Chikh",
+"family": "Echioukh",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Elisabeth",
+"family": "Coudert",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Beatrice",
+"family": "Cuche",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Edouard",
+"family": "de Castro",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Anne",
+"family": "Estreicher",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Maria L",
+"family": "Famiglietti",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Marc",
+"family": "Feuermann",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Elisabeth",
+"family": "Gasteiger",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Pascale",
+"family": "Gaudet",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Sebastien",
+"family": "Gehant",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Vivienne",
+"family": "Gerritsen",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Arnaud",
+"family": "Gos",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Nadine",
+"family": "Gruaz",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Chantal",
+"family": "Hulo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Nevila",
+"family": "Hyka-Nouspikel",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Florence",
+"family": "Jungo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Arnaud",
+"family": "Kerhornou",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Philippe Le",
+"family": "Mercier",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Damien",
+"family": "Lieberherr",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Patrick",
+"family": "Masson",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Anne",
+"family": "Morgat",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Salvo",
+"family": "Paesano",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Ivo",
+"family": "Pedruzzi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Sandrine",
+"family": "Pilbout",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Lucille",
+"family": "Pourcel",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Sylvain",
+"family": "Poux",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Monica",
+"family": "Pozzato",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Manuela",
+"family": "Pruess",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Nicole",
+"family": "Redaschi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Catherine",
+"family": "Rivoire",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Christian J A",
+"family": "Sigrist",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Karin",
+"family": "Sonesson",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Shyamala",
+"family": "Sundaram",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Anastasia",
+"family": "Sveshnikova",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Cathy H",
+"family": "Wu",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Cecilia N",
+"family": "Arighi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Chuming",
+"family": "Chen",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Yongxing",
+"family": "Chen",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Hongzhan",
+"family": "Huang",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Kati",
+"family": "Laiho",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Minna",
+"family": "Lehvaslaiho",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Peter",
+"family": "McGarvey",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Darren A",
+"family": "Natale",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Karen",
+"family": "Ross",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "C R",
+"family": "Vinayaka",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Yuqi",
+"family": "Wang",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jian",
+"family": "Zhang",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"UniProt: the Universal Protein Knowledgebase in 2025"
+],
+"container-title": [
+"Nucleic Acids Research"
+],
+"issued": {
+"date-parts": [
+[
+2024,
+11,
+18
+]
+]
+},
+"volume": "53",
+"issue": "D1",
+"page": "D609-D617",
+"article-number": null
+},
+"10.1093/genetics/iyad031": {
+"author": [
+{
+"name": "The Gene Ontology Consortium",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6787-2901",
+"authenticated-orcid": false,
+"given": "Suzi A",
+"family": "Aleksander",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8688-6599",
+"authenticated-orcid": false,
+"given": "James",
+"family": "Balhoff",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8244-1536",
+"authenticated-orcid": false,
+"given": "Seth",
+"family": "Carbon",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9163-5180",
+"authenticated-orcid": false,
+"given": "J Michael",
+"family": "Cherry",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2689-5511",
+"authenticated-orcid": false,
+"given": "Harold J",
+"family": "Drabkin",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6659-0416",
+"authenticated-orcid": false,
+"given": "Dustin",
+"family": "Ebert",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4187-2863",
+"authenticated-orcid": false,
+"given": "Marc",
+"family": "Feuermann",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1813-6857",
+"authenticated-orcid": false,
+"given": "Pascale",
+"family": "Gaudet",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6315-3707",
+"authenticated-orcid": false,
+"given": "Nomi L",
+"family": "Harris",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7476-6306",
+"authenticated-orcid": false,
+"given": "David P",
+"family": "Hill",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8151-7479",
+"authenticated-orcid": false,
+"given": "Raymond",
+"family": "Lee",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8721-202X",
+"authenticated-orcid": false,
+"given": "Huaiyu",
+"family": "Mi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8719-7760",
+"authenticated-orcid": false,
+"given": "Sierra",
+"family": "Moxon",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6601-2165",
+"authenticated-orcid": false,
+"given": "Christopher J",
+"family": "Mungall",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7169-5864",
+"authenticated-orcid": false,
+"given": "Anushya",
+"family": "Muruganugan",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-2874-6934",
+"authenticated-orcid": false,
+"given": "Tremayne",
+"family": "Mushayahama",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-7699-0173",
+"authenticated-orcid": false,
+"given": "Paul W",
+"family": "Sternberg",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9074-3507",
+"authenticated-orcid": false,
+"given": "Paul D",
+"family": "Thomas",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1706-4196",
+"authenticated-orcid": false,
+"given": "Kimberly",
+"family": "Van Auken",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3774-5896",
+"authenticated-orcid": false,
+"given": "Jolene",
+"family": "Ramsey",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8935-0696",
+"authenticated-orcid": false,
+"given": "Deborah A",
+"family": "Siegele",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5638-3990",
+"authenticated-orcid": false,
+"given": "Rex L",
+"family": "Chisholm",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4532-2703",
+"authenticated-orcid": false,
+"given": "Petra",
+"family": "Fey",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4937-6952",
+"authenticated-orcid": false,
+"given": "Maria Cristina",
+"family": "Aspromonte",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8399-7907",
+"authenticated-orcid": false,
+"given": "Maria Victoria",
+"family": "Nugnes",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0341-4888",
+"authenticated-orcid": false,
+"given": "Federica",
+"family": "Quaglia",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4525-7793",
+"authenticated-orcid": false,
+"given": "Silvio",
+"family": "Tosatto",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7628-5565",
+"authenticated-orcid": false,
+"given": "Michelle",
+"family": "Giglio",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3643-281X",
+"authenticated-orcid": false,
+"given": "Suvarna",
+"family": "Nadendla",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0086-5621",
+"authenticated-orcid": false,
+"given": "Giulia",
+"family": "Antonazzo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3212-6364",
+"authenticated-orcid": false,
+"given": "Helen",
+"family": "Attrill",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3507-8273",
+"authenticated-orcid": false,
+"given": "Gil",
+"family": "dos Santos",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2759-266X",
+"authenticated-orcid": false,
+"given": "Steven",
+"family": "Marygold",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6556-9335",
+"authenticated-orcid": false,
+"given": "Victor",
+"family": "Strelets",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8746-0680",
+"authenticated-orcid": false,
+"given": "Christopher J",
+"family": "Tabone",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5142-2583",
+"authenticated-orcid": false,
+"given": "Jim",
+"family": "Thurmond",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3012-1044",
+"authenticated-orcid": false,
+"given": "Pinglei",
+"family": "Zhou",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Saadullah H",
+"family": "Ahmed",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6286-7959",
+"authenticated-orcid": false,
+"given": "Praoparn",
+"family": "Asanitthong",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2010-7174",
+"authenticated-orcid": false,
+"given": "Diana",
+"family": "Luna Buitrago",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6574-5519",
+"authenticated-orcid": false,
+"given": "Meltem N",
+"family": "Erdol",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6668-6573",
+"authenticated-orcid": false,
+"given": "Matthew C",
+"family": "Gage",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Mohamed",
+"family": "Ali Kadhum",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7737-2118",
+"authenticated-orcid": false,
+"given": "Kan Yan Chloe",
+"family": "Li",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Miao",
+"family": "Long",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Aleksandra",
+"family": "Michalak",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4639-2295",
+"authenticated-orcid": false,
+"given": "Angeline",
+"family": "Pesala",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Armalya",
+"family": "Pritazahra",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1191-2681",
+"authenticated-orcid": false,
+"given": "Shirin C C",
+"family": "Saverimuttu",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6819-5356",
+"authenticated-orcid": false,
+"given": "Renzhi",
+"family": "Su",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9985-3684",
+"authenticated-orcid": false,
+"given": "Kate E",
+"family": "Thurlow",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9791-0064",
+"authenticated-orcid": false,
+"given": "Ruth C",
+"family": "Lovering",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8534-6582",
+"authenticated-orcid": false,
+"given": "Colin",
+"family": "Logie",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8138-6851",
+"authenticated-orcid": false,
+"given": "Snezhana",
+"family": "Oliferenko",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8522-334X",
+"authenticated-orcid": false,
+"given": "Judith",
+"family": "Blake",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5501-853X",
+"authenticated-orcid": false,
+"given": "Karen",
+"family": "Christie",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-2366-557X",
+"authenticated-orcid": false,
+"given": "Lori",
+"family": "Corbani",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7732-3295",
+"authenticated-orcid": false,
+"given": "Mary E",
+"family": "Dolan",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2689-5511",
+"authenticated-orcid": false,
+"given": "Harold J",
+"family": "Drabkin",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7476-6306",
+"authenticated-orcid": false,
+"given": "David P",
+"family": "Hill",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9796-7693",
+"authenticated-orcid": false,
+"given": "Li",
+"family": "Ni",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3394-9805",
+"authenticated-orcid": false,
+"given": "Dmitry",
+"family": "Sitnikov",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3691-0324",
+"authenticated-orcid": false,
+"given": "Cynthia",
+"family": "Smith",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8941-3984",
+"authenticated-orcid": false,
+"given": "Alayne",
+"family": "Cuzick",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7487-610X",
+"authenticated-orcid": false,
+"given": "James",
+"family": "Seager",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6379-8932",
+"authenticated-orcid": false,
+"given": "Laurel",
+"family": "Cooper",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0921-1982",
+"authenticated-orcid": false,
+"given": "Justin",
+"family": "Elser",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1005-8383",
+"authenticated-orcid": false,
+"given": "Pankaj",
+"family": "Jaiswal",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0190-8753",
+"authenticated-orcid": false,
+"given": "Parul",
+"family": "Gupta",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1005-8383",
+"authenticated-orcid": false,
+"given": "Pankaj",
+"family": "Jaiswal",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7819-4552",
+"authenticated-orcid": false,
+"given": "Sushma",
+"family": "Naithani",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8666-9746",
+"authenticated-orcid": false,
+"given": "Manuel",
+"family": "Lera-Ramirez",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6277-726X",
+"authenticated-orcid": false,
+"given": "Kim",
+"family": "Rutherford",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6330-7526",
+"authenticated-orcid": false,
+"given": "Valerie",
+"family": "Wood",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jeffrey L",
+"family": "De Pons",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9528-3618",
+"authenticated-orcid": false,
+"given": "Melinda R",
+"family": "Dwinell",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9553-7227",
+"authenticated-orcid": false,
+"given": "G Thomas",
+"family": "Hayman",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3645-6803",
+"authenticated-orcid": false,
+"given": "Mary L",
+"family": "Kaldunski",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1024-4116",
+"authenticated-orcid": false,
+"given": "Anne E",
+"family": "Kwitek",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5356-4174",
+"authenticated-orcid": false,
+"given": "Stanley J F",
+"family": "Laulederkind",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1025-101X",
+"authenticated-orcid": false,
+"given": "Marek A",
+"family": "Tutaj",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5361-6739",
+"authenticated-orcid": false,
+"given": "Mahima",
+"family": "Vedi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5256-8683",
+"authenticated-orcid": false,
+"given": "Shur-Jen",
+"family": "Wang",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5494-626X",
+"authenticated-orcid": false,
+"given": "Peter",
+"family": "D\u2019Eustachio",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0943-6401",
+"authenticated-orcid": false,
+"given": "Lucila",
+"family": "Aimo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3889-2879",
+"authenticated-orcid": false,
+"given": "Kristian",
+"family": "Axelsen",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2148-9135",
+"authenticated-orcid": false,
+"given": "Alan",
+"family": "Bridge",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7855-209X",
+"authenticated-orcid": false,
+"given": "Nevila",
+"family": "Hyka-Nouspikel",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1216-2969",
+"authenticated-orcid": false,
+"given": "Anne",
+"family": "Morgat",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6787-2901",
+"authenticated-orcid": false,
+"given": "Suzi A",
+"family": "Aleksander",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9163-5180",
+"authenticated-orcid": false,
+"given": "J Michael",
+"family": "Cherry",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5472-917X",
+"authenticated-orcid": false,
+"given": "Stacia R",
+"family": "Engel",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6816-2458",
+"authenticated-orcid": false,
+"given": "Kalpana",
+"family": "Karra",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5250-8920",
+"authenticated-orcid": false,
+"given": "Stuart R",
+"family": "Miyasato",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3726-7441",
+"authenticated-orcid": false,
+"given": "Robert S",
+"family": "Nash",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6749-615X",
+"authenticated-orcid": false,
+"given": "Marek S",
+"family": "Skrzypek",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4233-0772",
+"authenticated-orcid": false,
+"given": "Shuai",
+"family": "Weng",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9799-5523",
+"authenticated-orcid": false,
+"given": "Edith D",
+"family": "Wong",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7933-3817",
+"authenticated-orcid": false,
+"given": "Erika",
+"family": "Bakker",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3837-8864",
+"authenticated-orcid": false,
+"given": "Tanya Z",
+"family": "Berardini",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0073-0858",
+"authenticated-orcid": false,
+"given": "Leonore",
+"family": "Reiser",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5297-5390",
+"authenticated-orcid": false,
+"given": "Andrea",
+"family": "Auchincloss",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3889-2879",
+"authenticated-orcid": false,
+"given": "Kristian",
+"family": "Axelsen",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-2979-8613",
+"authenticated-orcid": false,
+"given": "Ghislaine",
+"family": "Argoud-Puy",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-7474-1499",
+"authenticated-orcid": false,
+"given": "Marie-Claude",
+"family": "Blatter",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3743-4203",
+"authenticated-orcid": false,
+"given": "Emmanuel",
+"family": "Boutet",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8075-8625",
+"authenticated-orcid": false,
+"given": "Lionel",
+"family": "Breuza",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2148-9135",
+"authenticated-orcid": false,
+"given": "Alan",
+"family": "Bridge",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8769-177X",
+"authenticated-orcid": false,
+"given": "Cristina",
+"family": "Casals-Casas",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8314-404X",
+"authenticated-orcid": false,
+"given": "Elisabeth",
+"family": "Coudert",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6828-2508",
+"authenticated-orcid": false,
+"given": "Anne",
+"family": "Estreicher",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5283-6593",
+"authenticated-orcid": false,
+"given": "Maria",
+"family": "Livia Famiglietti",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4187-2863",
+"authenticated-orcid": false,
+"given": "Marc",
+"family": "Feuermann",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5018-1378",
+"authenticated-orcid": false,
+"given": "Arnaud",
+"family": "Gos",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4699-4907",
+"authenticated-orcid": false,
+"given": "Nadine",
+"family": "Gruaz-Gumowski",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8176-7999",
+"authenticated-orcid": false,
+"given": "Chantal",
+"family": "Hulo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7855-209X",
+"authenticated-orcid": false,
+"given": "Nevila",
+"family": "Hyka-Nouspikel",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-7456-8390",
+"authenticated-orcid": false,
+"given": "Florence",
+"family": "Jungo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8528-090X",
+"authenticated-orcid": false,
+"given": "Philippe",
+"family": "Le Mercier",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9724-1710",
+"authenticated-orcid": false,
+"given": "Damien",
+"family": "Lieberherr",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7646-0052",
+"authenticated-orcid": false,
+"given": "Patrick",
+"family": "Masson",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1216-2969",
+"authenticated-orcid": false,
+"given": "Anne",
+"family": "Morgat",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8561-7170",
+"authenticated-orcid": false,
+"given": "Ivo",
+"family": "Pedruzzi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1522-9900",
+"authenticated-orcid": false,
+"given": "Lucille",
+"family": "Pourcel",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7299-6685",
+"authenticated-orcid": false,
+"given": "Sylvain",
+"family": "Poux",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5979-8382",
+"authenticated-orcid": false,
+"given": "Catherine",
+"family": "Rivoire",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4209-460X",
+"authenticated-orcid": false,
+"given": "Shyamala",
+"family": "Sundaram",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6982-4660",
+"authenticated-orcid": false,
+"given": "Alex",
+"family": "Bateman",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4785-7231",
+"authenticated-orcid": false,
+"given": "Emily",
+"family": "Bowler-Barnett",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2464-7688",
+"authenticated-orcid": false,
+"given": "Hema",
+"family": "Bye-A-Jee",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4659-6893",
+"authenticated-orcid": false,
+"given": "Paul",
+"family": "Denny",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6083-941X",
+"authenticated-orcid": false,
+"given": "Alexandr",
+"family": "Ignatchenko",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8041-7321",
+"authenticated-orcid": false,
+"given": "Rizwan",
+"family": "Ishtiaq",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1179-5999",
+"authenticated-orcid": false,
+"given": "Antonia",
+"family": "Lock",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5753-0235",
+"authenticated-orcid": false,
+"given": "Yvonne",
+"family": "Lussi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3544-996X",
+"authenticated-orcid": false,
+"given": "Michele",
+"family": "Magrane",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5454-2815",
+"authenticated-orcid": false,
+"given": "Maria J",
+"family": "Martin",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8878-3972",
+"authenticated-orcid": false,
+"given": "Sandra",
+"family": "Orchard",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6149-9456",
+"authenticated-orcid": false,
+"given": "Pedro",
+"family": "Raposo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1506-7438",
+"authenticated-orcid": false,
+"given": "Elena",
+"family": "Speretta",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-2065-9051",
+"authenticated-orcid": false,
+"given": "Nidhi",
+"family": "Tyagi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8705-181X",
+"authenticated-orcid": false,
+"given": "Kate",
+"family": "Warner",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3358-4423",
+"authenticated-orcid": false,
+"given": "Rossana",
+"family": "Zaru",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9990-8331",
+"authenticated-orcid": false,
+"given": "Alexander D",
+"family": "Diehl",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8151-7479",
+"authenticated-orcid": false,
+"given": "Raymond",
+"family": "Lee",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-7259-8107",
+"authenticated-orcid": false,
+"given": "Juancarlos",
+"family": "Chan",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0273-3406",
+"authenticated-orcid": false,
+"given": "Stavros",
+"family": "Diamantakis",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4945-5837",
+"authenticated-orcid": false,
+"given": "Daniela",
+"family": "Raciti",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6102-7731",
+"authenticated-orcid": false,
+"given": "Magdalena",
+"family": "Zarowiecki",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1074-8103",
+"authenticated-orcid": false,
+"given": "Malcolm",
+"family": "Fisher",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5495-4588",
+"authenticated-orcid": false,
+"given": "Christina",
+"family": "James-Zorn",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8590-7183",
+"authenticated-orcid": false,
+"given": "Virgilio",
+"family": "Ponferrada",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3217-3590",
+"authenticated-orcid": false,
+"given": "Aaron",
+"family": "Zorn",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-2246-3722",
+"authenticated-orcid": false,
+"given": "Sridhar",
+"family": "Ramachandran",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1009-339X",
+"authenticated-orcid": false,
+"given": "Leyla",
+"family": "Ruzicka",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1187-7839",
+"authenticated-orcid": false,
+"given": "Monte",
+"family": "Westerfield",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6787-2901",
+"authenticated-orcid": false,
+"given": "Suzi A",
+"family": "Aleksander",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8688-6599",
+"authenticated-orcid": false,
+"given": "James",
+"family": "Balhoff",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8244-1536",
+"authenticated-orcid": false,
+"given": "Seth",
+"family": "Carbon",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9163-5180",
+"authenticated-orcid": false,
+"given": "J Michael",
+"family": "Cherry",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2689-5511",
+"authenticated-orcid": false,
+"given": "Harold J",
+"family": "Drabkin",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6659-0416",
+"authenticated-orcid": false,
+"given": "Dustin",
+"family": "Ebert",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4187-2863",
+"authenticated-orcid": false,
+"given": "Marc",
+"family": "Feuermann",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1813-6857",
+"authenticated-orcid": false,
+"given": "Pascale",
+"family": "Gaudet",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6315-3707",
+"authenticated-orcid": false,
+"given": "Nomi L",
+"family": "Harris",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7476-6306",
+"authenticated-orcid": false,
+"given": "David P",
+"family": "Hill",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8151-7479",
+"authenticated-orcid": false,
+"given": "Raymond",
+"family": "Lee",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8721-202X",
+"authenticated-orcid": false,
+"given": "Huaiyu",
+"family": "Mi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8719-7760",
+"authenticated-orcid": false,
+"given": "Sierra",
+"family": "Moxon",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6601-2165",
+"authenticated-orcid": false,
+"given": "Christopher J",
+"family": "Mungall",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7169-5864",
+"authenticated-orcid": false,
+"given": "Anushya",
+"family": "Muruganugan",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-2874-6934",
+"authenticated-orcid": false,
+"given": "Tremayne",
+"family": "Mushayahama",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-7699-0173",
+"authenticated-orcid": false,
+"given": "Paul W",
+"family": "Sternberg",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9074-3507",
+"authenticated-orcid": false,
+"given": "Paul D",
+"family": "Thomas",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1706-4196",
+"authenticated-orcid": false,
+"given": "Kimberly",
+"family": "Van Auken",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3774-5896",
+"authenticated-orcid": false,
+"given": "Jolene",
+"family": "Ramsey",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8935-0696",
+"authenticated-orcid": false,
+"given": "Deborah A",
+"family": "Siegele",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5638-3990",
+"authenticated-orcid": false,
+"given": "Rex L",
+"family": "Chisholm",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4532-2703",
+"authenticated-orcid": false,
+"given": "Petra",
+"family": "Fey",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4937-6952",
+"authenticated-orcid": false,
+"given": "Maria Cristina",
+"family": "Aspromonte",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8399-7907",
+"authenticated-orcid": false,
+"given": "Maria Victoria",
+"family": "Nugnes",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0341-4888",
+"authenticated-orcid": false,
+"given": "Federica",
+"family": "Quaglia",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4525-7793",
+"authenticated-orcid": false,
+"given": "Silvio",
+"family": "Tosatto",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7628-5565",
+"authenticated-orcid": false,
+"given": "Michelle",
+"family": "Giglio",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3643-281X",
+"authenticated-orcid": false,
+"given": "Suvarna",
+"family": "Nadendla",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0086-5621",
+"authenticated-orcid": false,
+"given": "Giulia",
+"family": "Antonazzo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3212-6364",
+"authenticated-orcid": false,
+"given": "Helen",
+"family": "Attrill",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3507-8273",
+"authenticated-orcid": false,
+"given": "Gil",
+"family": "dos Santos",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2759-266X",
+"authenticated-orcid": false,
+"given": "Steven",
+"family": "Marygold",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6556-9335",
+"authenticated-orcid": false,
+"given": "Victor",
+"family": "Strelets",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8746-0680",
+"authenticated-orcid": false,
+"given": "Christopher J",
+"family": "Tabone",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5142-2583",
+"authenticated-orcid": false,
+"given": "Jim",
+"family": "Thurmond",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3012-1044",
+"authenticated-orcid": false,
+"given": "Pinglei",
+"family": "Zhou",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Saadullah H",
+"family": "Ahmed",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6286-7959",
+"authenticated-orcid": false,
+"given": "Praoparn",
+"family": "Asanitthong",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2010-7174",
+"authenticated-orcid": false,
+"given": "Diana",
+"family": "Luna Buitrago",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6574-5519",
+"authenticated-orcid": false,
+"given": "Meltem N",
+"family": "Erdol",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6668-6573",
+"authenticated-orcid": false,
+"given": "Matthew C",
+"family": "Gage",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Mohamed",
+"family": "Ali Kadhum",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7737-2118",
+"authenticated-orcid": false,
+"given": "Kan Yan Chloe",
+"family": "Li",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Miao",
+"family": "Long",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Aleksandra",
+"family": "Michalak",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4639-2295",
+"authenticated-orcid": false,
+"given": "Angeline",
+"family": "Pesala",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Armalya",
+"family": "Pritazahra",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1191-2681",
+"authenticated-orcid": false,
+"given": "Shirin C C",
+"family": "Saverimuttu",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6819-5356",
+"authenticated-orcid": false,
+"given": "Renzhi",
+"family": "Su",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9985-3684",
+"authenticated-orcid": false,
+"given": "Kate E",
+"family": "Thurlow",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9791-0064",
+"authenticated-orcid": false,
+"given": "Ruth C",
+"family": "Lovering",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8534-6582",
+"authenticated-orcid": false,
+"given": "Colin",
+"family": "Logie",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8138-6851",
+"authenticated-orcid": false,
+"given": "Snezhana",
+"family": "Oliferenko",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8522-334X",
+"authenticated-orcid": false,
+"given": "Judith",
+"family": "Blake",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5501-853X",
+"authenticated-orcid": false,
+"given": "Karen",
+"family": "Christie",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-2366-557X",
+"authenticated-orcid": false,
+"given": "Lori",
+"family": "Corbani",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7732-3295",
+"authenticated-orcid": false,
+"given": "Mary E",
+"family": "Dolan",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2689-5511",
+"authenticated-orcid": false,
+"given": "Harold J",
+"family": "Drabkin",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7476-6306",
+"authenticated-orcid": false,
+"given": "David P",
+"family": "Hill",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9796-7693",
+"authenticated-orcid": false,
+"given": "Li",
+"family": "Ni",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3394-9805",
+"authenticated-orcid": false,
+"given": "Dmitry",
+"family": "Sitnikov",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3691-0324",
+"authenticated-orcid": false,
+"given": "Cynthia",
+"family": "Smith",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8941-3984",
+"authenticated-orcid": false,
+"given": "Alayne",
+"family": "Cuzick",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7487-610X",
+"authenticated-orcid": false,
+"given": "James",
+"family": "Seager",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6379-8932",
+"authenticated-orcid": false,
+"given": "Laurel",
+"family": "Cooper",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0921-1982",
+"authenticated-orcid": false,
+"given": "Justin",
+"family": "Elser",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1005-8383",
+"authenticated-orcid": false,
+"given": "Pankaj",
+"family": "Jaiswal",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0190-8753",
+"authenticated-orcid": false,
+"given": "Parul",
+"family": "Gupta",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1005-8383",
+"authenticated-orcid": false,
+"given": "Pankaj",
+"family": "Jaiswal",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7819-4552",
+"authenticated-orcid": false,
+"given": "Sushma",
+"family": "Naithani",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8666-9746",
+"authenticated-orcid": false,
+"given": "Manuel",
+"family": "Lera-Ramirez",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6277-726X",
+"authenticated-orcid": false,
+"given": "Kim",
+"family": "Rutherford",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6330-7526",
+"authenticated-orcid": false,
+"given": "Valerie",
+"family": "Wood",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jeffrey L",
+"family": "De Pons",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9528-3618",
+"authenticated-orcid": false,
+"given": "Melinda R",
+"family": "Dwinell",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9553-7227",
+"authenticated-orcid": false,
+"given": "G Thomas",
+"family": "Hayman",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3645-6803",
+"authenticated-orcid": false,
+"given": "Mary L",
+"family": "Kaldunski",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1024-4116",
+"authenticated-orcid": false,
+"given": "Anne E",
+"family": "Kwitek",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5356-4174",
+"authenticated-orcid": false,
+"given": "Stanley J F",
+"family": "Laulederkind",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1025-101X",
+"authenticated-orcid": false,
+"given": "Marek A",
+"family": "Tutaj",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5361-6739",
+"authenticated-orcid": false,
+"given": "Mahima",
+"family": "Vedi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5256-8683",
+"authenticated-orcid": false,
+"given": "Shur-Jen",
+"family": "Wang",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5494-626X",
+"authenticated-orcid": false,
+"given": "Peter",
+"family": "D\u2019Eustachio",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0943-6401",
+"authenticated-orcid": false,
+"given": "Lucila",
+"family": "Aimo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3889-2879",
+"authenticated-orcid": false,
+"given": "Kristian",
+"family": "Axelsen",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2148-9135",
+"authenticated-orcid": false,
+"given": "Alan",
+"family": "Bridge",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7855-209X",
+"authenticated-orcid": false,
+"given": "Nevila",
+"family": "Hyka-Nouspikel",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1216-2969",
+"authenticated-orcid": false,
+"given": "Anne",
+"family": "Morgat",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6787-2901",
+"authenticated-orcid": false,
+"given": "Suzi A",
+"family": "Aleksander",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9163-5180",
+"authenticated-orcid": false,
+"given": "J Michael",
+"family": "Cherry",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5472-917X",
+"authenticated-orcid": false,
+"given": "Stacia R",
+"family": "Engel",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6816-2458",
+"authenticated-orcid": false,
+"given": "Kalpana",
+"family": "Karra",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5250-8920",
+"authenticated-orcid": false,
+"given": "Stuart R",
+"family": "Miyasato",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3726-7441",
+"authenticated-orcid": false,
+"given": "Robert S",
+"family": "Nash",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6749-615X",
+"authenticated-orcid": false,
+"given": "Marek S",
+"family": "Skrzypek",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4233-0772",
+"authenticated-orcid": false,
+"given": "Shuai",
+"family": "Weng",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9799-5523",
+"authenticated-orcid": false,
+"given": "Edith D",
+"family": "Wong",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7933-3817",
+"authenticated-orcid": false,
+"given": "Erika",
+"family": "Bakker",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3837-8864",
+"authenticated-orcid": false,
+"given": "Tanya Z",
+"family": "Berardini",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0073-0858",
+"authenticated-orcid": false,
+"given": "Leonore",
+"family": "Reiser",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5297-5390",
+"authenticated-orcid": false,
+"given": "Andrea",
+"family": "Auchincloss",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3889-2879",
+"authenticated-orcid": false,
+"given": "Kristian",
+"family": "Axelsen",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-2979-8613",
+"authenticated-orcid": false,
+"given": "Ghislaine",
+"family": "Argoud-Puy",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-7474-1499",
+"authenticated-orcid": false,
+"given": "Marie-Claude",
+"family": "Blatter",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3743-4203",
+"authenticated-orcid": false,
+"given": "Emmanuel",
+"family": "Boutet",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8075-8625",
+"authenticated-orcid": false,
+"given": "Lionel",
+"family": "Breuza",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2148-9135",
+"authenticated-orcid": false,
+"given": "Alan",
+"family": "Bridge",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8769-177X",
+"authenticated-orcid": false,
+"given": "Cristina",
+"family": "Casals-Casas",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8314-404X",
+"authenticated-orcid": false,
+"given": "Elisabeth",
+"family": "Coudert",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6828-2508",
+"authenticated-orcid": false,
+"given": "Anne",
+"family": "Estreicher",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5283-6593",
+"authenticated-orcid": false,
+"given": "Maria",
+"family": "Livia Famiglietti",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4187-2863",
+"authenticated-orcid": false,
+"given": "Marc",
+"family": "Feuermann",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5018-1378",
+"authenticated-orcid": false,
+"given": "Arnaud",
+"family": "Gos",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4699-4907",
+"authenticated-orcid": false,
+"given": "Nadine",
+"family": "Gruaz-Gumowski",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8176-7999",
+"authenticated-orcid": false,
+"given": "Chantal",
+"family": "Hulo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7855-209X",
+"authenticated-orcid": false,
+"given": "Nevila",
+"family": "Hyka-Nouspikel",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-7456-8390",
+"authenticated-orcid": false,
+"given": "Florence",
+"family": "Jungo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8528-090X",
+"authenticated-orcid": false,
+"given": "Philippe",
+"family": "Le Mercier",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9724-1710",
+"authenticated-orcid": false,
+"given": "Damien",
+"family": "Lieberherr",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7646-0052",
+"authenticated-orcid": false,
+"given": "Patrick",
+"family": "Masson",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1216-2969",
+"authenticated-orcid": false,
+"given": "Anne",
+"family": "Morgat",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8561-7170",
+"authenticated-orcid": false,
+"given": "Ivo",
+"family": "Pedruzzi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1522-9900",
+"authenticated-orcid": false,
+"given": "Lucille",
+"family": "Pourcel",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7299-6685",
+"authenticated-orcid": false,
+"given": "Sylvain",
+"family": "Poux",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5979-8382",
+"authenticated-orcid": false,
+"given": "Catherine",
+"family": "Rivoire",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4209-460X",
+"authenticated-orcid": false,
+"given": "Shyamala",
+"family": "Sundaram",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6982-4660",
+"authenticated-orcid": false,
+"given": "Alex",
+"family": "Bateman",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4785-7231",
+"authenticated-orcid": false,
+"given": "Emily",
+"family": "Bowler-Barnett",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-2464-7688",
+"authenticated-orcid": false,
+"given": "Hema",
+"family": "Bye-A-Jee",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4659-6893",
+"authenticated-orcid": false,
+"given": "Paul",
+"family": "Denny",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6083-941X",
+"authenticated-orcid": false,
+"given": "Alexandr",
+"family": "Ignatchenko",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8041-7321",
+"authenticated-orcid": false,
+"given": "Rizwan",
+"family": "Ishtiaq",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1179-5999",
+"authenticated-orcid": false,
+"given": "Antonia",
+"family": "Lock",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-5753-0235",
+"authenticated-orcid": false,
+"given": "Yvonne",
+"family": "Lussi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3544-996X",
+"authenticated-orcid": false,
+"given": "Michele",
+"family": "Magrane",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5454-2815",
+"authenticated-orcid": false,
+"given": "Maria J",
+"family": "Martin",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8878-3972",
+"authenticated-orcid": false,
+"given": "Sandra",
+"family": "Orchard",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6149-9456",
+"authenticated-orcid": false,
+"given": "Pedro",
+"family": "Raposo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1506-7438",
+"authenticated-orcid": false,
+"given": "Elena",
+"family": "Speretta",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-2065-9051",
+"authenticated-orcid": false,
+"given": "Nidhi",
+"family": "Tyagi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8705-181X",
+"authenticated-orcid": false,
+"given": "Kate",
+"family": "Warner",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3358-4423",
+"authenticated-orcid": false,
+"given": "Rossana",
+"family": "Zaru",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9990-8331",
+"authenticated-orcid": false,
+"given": "Alexander D",
+"family": "Diehl",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8151-7479",
+"authenticated-orcid": false,
+"given": "Raymond",
+"family": "Lee",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-7259-8107",
+"authenticated-orcid": false,
+"given": "Juancarlos",
+"family": "Chan",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-0273-3406",
+"authenticated-orcid": false,
+"given": "Stavros",
+"family": "Diamantakis",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4945-5837",
+"authenticated-orcid": false,
+"given": "Daniela",
+"family": "Raciti",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6102-7731",
+"authenticated-orcid": false,
+"given": "Magdalena",
+"family": "Zarowiecki",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1074-8103",
+"authenticated-orcid": false,
+"given": "Malcolm",
+"family": "Fisher",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5495-4588",
+"authenticated-orcid": false,
+"given": "Christina",
+"family": "James-Zorn",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8590-7183",
+"authenticated-orcid": false,
+"given": "Virgilio",
+"family": "Ponferrada",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3217-3590",
+"authenticated-orcid": false,
+"given": "Aaron",
+"family": "Zorn",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-2246-3722",
+"authenticated-orcid": false,
+"given": "Sridhar",
+"family": "Ramachandran",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1009-339X",
+"authenticated-orcid": false,
+"given": "Leyla",
+"family": "Ruzicka",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-1187-7839",
+"authenticated-orcid": false,
+"given": "Monte",
+"family": "Westerfield",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"The Gene Ontology knowledgebase in 2023"
+],
+"container-title": [
+"GENETICS"
+],
+"issued": {
+"date-parts": [
+[
+2023,
+3,
+3
+]
+]
+},
+"volume": "224",
+"issue": "1",
+"page": null,
+"article-number": "iyad031"
+},
+"10.1093/bioinformatics/btp536": {
+"author": [
+{
+"given": "David",
+"family": "Binns",
+"sequence": "first",
+"affiliation": [
+{
+"name": "European Bioinformatics Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Emily",
+"family": "Dimmer",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Bioinformatics Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Rachael",
+"family": "Huntley",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Bioinformatics Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Daniel",
+"family": "Barrell",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Bioinformatics Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Claire",
+"family": "O'Donovan",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Bioinformatics Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Rolf",
+"family": "Apweiler",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "European Bioinformatics Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge CB10 1SD, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"QuickGO: a web-based tool for Gene Ontology searching"
+],
+"container-title": [
+"Bioinformatics"
+],
+"issued": {
+"date-parts": [
+[
+2009,
+9,
+10
+]
+]
+},
+"volume": "25",
+"issue": "22",
+"page": "3045-3046",
+"article-number": null
+},
+"10.1093/nar/gkac278": {
+"author": [
+{
+"given": "Vineet",
+"family": "Thumuluri",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Indian Institute of Technology Madras , Chennai 600036, India"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jos\u00e9 Juan",
+"family": "Almagro\u00a0Armenteros",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Novo Nordisk Foundation Center for Protein Research, Faculty of Health and Medical Sciences, University of Copenhagen , Copenhagen 2200, Denmark"
+},
+{
+"name": "Department of Genetics, Stanford University School of Medicine , Stanford 94305, CA, USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Alexander\u00a0Rosenberg",
+"family": "Johansen",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Computer Science, Stanford University , Stanford 94305, CA, USA"
+},
+{
+"name": "Department of Genetics, Stanford University School of Medicine , Stanford 94305, CA, USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9412-9643",
+"authenticated-orcid": false,
+"given": "Henrik",
+"family": "Nielsen",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Section\u00a0for Bioinformatics, Department of Health Technology, Technical University of Denmark , Kongens Lyngby 2800, Denmark"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Ole",
+"family": "Winther",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Center for Genomic Medicine, Rigshospitalet (Copenhagen University Hospital) , Copenhagen 2100, Denmark"
+},
+{
+"name": "Department of Biology, Bioinformatics Centre, University of Copenhagen , Copenhagen 2200, Denmark"
+},
+{
+"name": "Section\u00a0for Cognitive Systems, Department of Applied Mathematics and Computer Science, Technical University of Denmark , Kongens Lyngby 2800, Denmark"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"DeepLoc 2.0: multi-label subcellular localization prediction using protein language models"
+],
+"container-title": [
+"Nucleic Acids Research"
+],
+"issued": {
+"date-parts": [
+[
+2022,
+4,
+30
+]
+]
+},
+"volume": "50",
+"issue": "W1",
+"page": "W228-W234",
+"article-number": null
+},
+"10.1093/bioinformatics/btl158": {
+"author": [
+{
+"given": "Weizhong",
+"family": "Li",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Burnham Institute for Medical Research \u00a0 La Jolla, CA 92037, USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Adam",
+"family": "Godzik",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Burnham Institute for Medical Research \u00a0 La Jolla, CA 92037, USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Cd-hit: a fast program for clustering and comparing large sets of protein or nucleotide sequences"
+],
+"container-title": [
+"Bioinformatics"
+],
+"issued": {
+"date-parts": [
+[
+2006,
+5,
+26
+]
+]
+},
+"volume": "22",
+"issue": "13",
+"page": "1658-1659",
+"article-number": null
+},
+"10.1038/nature05286": {
+"author": [
+{
+"given": "Jonathan D. G.",
+"family": "Jones",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jeffery L.",
+"family": "Dangl",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"The plant immune system"
+],
+"container-title": [
+"Nature"
+],
+"issued": {
+"date-parts": [
+[
+2006,
+11
+]
+]
+},
+"volume": "444",
+"issue": "7117",
+"page": "323-329",
+"article-number": null
+},
+"10.1016/S1097-2765(00)80265-8": {
+"author": [
+{
+"given": "Lourdes",
+"family": "G\u00f3mez-G\u00f3mez",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Thomas",
+"family": "Boller",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"FLS2"
+],
+"container-title": [
+"Molecular Cell"
+],
+"issued": {
+"date-parts": [
+[
+2000,
+6
+]
+]
+},
+"volume": "5",
+"issue": "6",
+"page": "1003-1011",
+"article-number": null
+},
+"10.1016/j.cell.2006.03.037": {
+"author": [
+{
+"given": "Cyril",
+"family": "Zipfel",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Gernot",
+"family": "Kunze",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Delphine",
+"family": "Chinchilla",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Anne",
+"family": "Caniard",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jonathan D.G.",
+"family": "Jones",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Thomas",
+"family": "Boller",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Georg",
+"family": "Felix",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Perception of the Bacterial PAMP EF-Tu by the Receptor EFR Restricts Agrobacterium-Mediated Transformation"
+],
+"container-title": [
+"Cell"
+],
+"issued": {
+"date-parts": [
+[
+2006,
+5
+]
+]
+},
+"volume": "125",
+"issue": "4",
+"page": "749-760",
+"article-number": null
+},
+"10.1126/science.270.5243.1804": {
+"author": [
+{
+"given": "Wen-Yuan",
+"family": "Song",
+"sequence": "first",
+"affiliation": [
+{
+"name": "W.-Y. Song, G.-L. Wang, L.-Y. Pi, T. Holsten, B. Wang, P. Ronald, Department of Plant Pathology, University of California, Davis, CA 95616, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Guo-Liang",
+"family": "Wang",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "W.-Y. Song, G.-L. Wang, L.-Y. Pi, T. Holsten, B. Wang, P. Ronald, Department of Plant Pathology, University of California, Davis, CA 95616, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Li-Li",
+"family": "Chen",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "L.-L. Chen and C. Fauquet, International Laboratory for Tropical Agricultural Biotechnology/The Scripps Research Institute-Institut Francais de Recherche Scientifique et Technique pour le Developpement en Cooperation (ORSTOM), Scripps Institute, Plant Division MRC7, 10666 North Torrey Pines Road, La Jolla, CA 92037, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Han-Suk",
+"family": "Kim",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "H.-S. Kim and J. Gardner, Center for Engineering Plants for Resistance Against Pathogens, University of California, Davis, CA 95616, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Li-Ya",
+"family": "Pi",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "W.-Y. Song, G.-L. Wang, L.-Y. Pi, T. Holsten, B. Wang, P. Ronald, Department of Plant Pathology, University of California, Davis, CA 95616, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Tom",
+"family": "Holsten",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "W.-Y. Song, G.-L. Wang, L.-Y. Pi, T. Holsten, B. Wang, P. Ronald, Department of Plant Pathology, University of California, Davis, CA 95616, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "J.",
+"family": "Gardner",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "H.-S. Kim and J. Gardner, Center for Engineering Plants for Resistance Against Pathogens, University of California, Davis, CA 95616, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Bei",
+"family": "Wang",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "W.-Y. Song, G.-L. Wang, L.-Y. Pi, T. Holsten, B. Wang, P. Ronald, Department of Plant Pathology, University of California, Davis, CA 95616, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Wen-Xue",
+"family": "Zhai",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "W.-X. Zhai and L.-H. Zhu, Institute of Genetics, Academic Sinica, Beijing, China 100101."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Li-Huang",
+"family": "Zhu",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "W.-X. Zhai and L.-H. Zhu, Institute of Genetics, Academic Sinica, Beijing, China 100101."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Claude",
+"family": "Fauquet",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "L.-L. Chen and C. Fauquet, International Laboratory for Tropical Agricultural Biotechnology/The Scripps Research Institute-Institut Francais de Recherche Scientifique et Technique pour le Developpement en Cooperation (ORSTOM), Scripps Institute, Plant Division MRC7, 10666 North Torrey Pines Road, La Jolla, CA 92037, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Pamela",
+"family": "Ronald",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "W.-Y. Song, G.-L. Wang, L.-Y. Pi, T. Holsten, B. Wang, P. Ronald, Department of Plant Pathology, University of California, Davis, CA 95616, USA."
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"A Receptor Kinase-Like Protein Encoded by the Rice Disease Resistance Gene,\n                    <i>Xa21</i>"
+],
+"container-title": [
+"Science"
+],
+"issued": {
+"date-parts": [
+[
+1995,
+12,
+15
+]
+]
+},
+"volume": "270",
+"issue": "5243",
+"page": "1804-1806",
+"article-number": null
+},
+"10.1016/S0092-8674(00)80357-8": {
+"author": [
+{
+"given": "Jianming",
+"family": "Li",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Joanne",
+"family": "Chory",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"A Putative Leucine-Rich Repeat Receptor Kinase Involved in Brassinosteroid Signal Transduction"
+],
+"container-title": [
+"Cell"
+],
+"issued": {
+"date-parts": [
+[
+1997,
+9
+]
+]
+},
+"volume": "90",
+"issue": "5",
+"page": "929-938",
+"article-number": null
+},
+"10.1016/S0092-8674(00)80239-1": {
+"author": [
+{
+"given": "Steven E",
+"family": "Clark",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Robert W",
+"family": "Williams",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Elliot M",
+"family": "Meyerowitz",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"The CLAVATA1Gene Encodes a Putative Receptor Kinase That Controls Shoot and Floral Meristem Size in Arabidopsis"
+],
+"container-title": [
+"Cell"
+],
+"issued": {
+"date-parts": [
+[
+1997,
+5
+]
+]
+},
+"volume": "89",
+"issue": "4",
+"page": "575-585",
+"article-number": null
+},
+"10.1093/nar/gkab1087": {
+"author": [
+{
+"given": "Joan",
+"family": "Calle\u00a0Garc\u00eda",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Sequentia Biotech SL, Calle Comte D\u2019Urgell 240, 08036 Barcelona, Spain"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Anna",
+"family": "Guadagno",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Dipartimento di Agraria, Universit\u00e0 di Napoli \u2018Federico II\u2019, Via Universit\u00e0 100, 80055 Portici, Italy"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Andreu",
+"family": "Paytuvi-Gallart",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Sequentia Biotech SL, Calle Comte D\u2019Urgell 240, 08036 Barcelona, Spain"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Alfonso",
+"family": "Saera-Vila",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Sequentia Biotech SL, Calle Comte D\u2019Urgell 240, 08036 Barcelona, Spain"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Ciro\u00a0Gianmaria",
+"family": "Amoroso",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Dipartimento di Agraria, Universit\u00e0 di Napoli \u2018Federico II\u2019, Via Universit\u00e0 100, 80055 Portici, Italy"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Daniela",
+"family": "D\u2019Esposito",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Dipartimento di Agraria, Universit\u00e0 di Napoli \u2018Federico II\u2019, Via Universit\u00e0 100, 80055 Portici, Italy"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Giuseppe",
+"family": "Andolfo",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Dipartimento di Agraria, Universit\u00e0 di Napoli \u2018Federico II\u2019, Via Universit\u00e0 100, 80055 Portici, Italy"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9058-6994",
+"authenticated-orcid": false,
+"given": "Riccardo",
+"family": "Aiese\u00a0Cigliano",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Sequentia Biotech SL, Calle Comte D\u2019Urgell 240, 08036 Barcelona, Spain"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3324-5912",
+"authenticated-orcid": false,
+"given": "Walter",
+"family": "Sanseverino",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Sequentia Biotech SL, Calle Comte D\u2019Urgell 240, 08036 Barcelona, Spain"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4475-6112",
+"authenticated-orcid": false,
+"given": "Maria\u00a0Raffaella",
+"family": "Ercolano",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Dipartimento di Agraria, Universit\u00e0 di Napoli \u2018Federico II\u2019, Via Universit\u00e0 100, 80055 Portici, Italy"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"PRGdb 4.0: an updated database dedicated to genes involved in plant disease resistance process"
+],
+"container-title": [
+"Nucleic Acids Research"
+],
+"issued": {
+"date-parts": [
+[
+2021,
+11,
+24
+]
+]
+},
+"volume": "50",
+"issue": "D1",
+"page": "D1483-D1490",
+"article-number": null
+},
+"10.1080/01621459.1927.10502953": {
+"author": [
+{
+"given": "Edwin B.",
+"family": "Wilson",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Probable Inference, the Law of Succession, and Statistical Inference"
+],
+"container-title": [
+"Journal of the American Statistical Association"
+],
+"issued": {
+"date-parts": [
+[
+1927,
+6
+]
+]
+},
+"volume": "22",
+"issue": "158",
+"page": "209-212",
+"article-number": null
+},
+"10.48550/arXiv.1201.0490": {
+"author": [
+{
+"family": "Pedregosa",
+"given": "Fabian"
+},
+{
+"family": "Varoquaux",
+"given": "Ga\u00ebl"
+},
+{
+"family": "Gramfort",
+"given": "Alexandre"
+},
+{
+"family": "Michel",
+"given": "Vincent"
+},
+{
+"family": "Thirion",
+"given": "Bertrand"
+},
+{
+"family": "Grisel",
+"given": "Olivier"
+},
+{
+"family": "Blondel",
+"given": "Mathieu"
+},
+{
+"family": "M\u00fcller",
+"given": "Andreas"
+},
+{
+"family": "Nothman",
+"given": "Joel"
+},
+{
+"family": "Louppe",
+"given": "Gilles"
+},
+{
+"family": "Prettenhofer",
+"given": "Peter"
+},
+{
+"family": "Weiss",
+"given": "Ron"
+},
+{
+"family": "Dubourg",
+"given": "Vincent"
+},
+{
+"family": "Vanderplas",
+"given": "Jake"
+},
+{
+"family": "Passos",
+"given": "Alexandre"
+},
+{
+"family": "Cournapeau",
+"given": "David"
+},
+{
+"family": "Brucher",
+"given": "Matthieu"
+},
+{
+"family": "Perrot",
+"given": "Matthieu"
+},
+{
+"family": "Duchesnay",
+"given": "\u00c9douard"
+}
+],
+"title": [
+"Scikit-learn: Machine Learning in Python"
+],
+"container-title": [
+"arXiv"
+],
+"issued": {
+"date-parts": [
+[
+2012
+]
+]
+},
+"volume": null,
+"issue": null,
+"page": null,
+"article-number": null
+},
+"10.48550/arXiv.1912.01703": {
+"author": [
+{
+"family": "Paszke",
+"given": "Adam"
+},
+{
+"family": "Gross",
+"given": "Sam"
+},
+{
+"family": "Massa",
+"given": "Francisco"
+},
+{
+"family": "Lerer",
+"given": "Adam"
+},
+{
+"family": "Bradbury",
+"given": "James"
+},
+{
+"family": "Chanan",
+"given": "Gregory"
+},
+{
+"family": "Killeen",
+"given": "Trevor"
+},
+{
+"family": "Lin",
+"given": "Zeming"
+},
+{
+"family": "Gimelshein",
+"given": "Natalia"
+},
+{
+"family": "Antiga",
+"given": "Luca"
+},
+{
+"family": "Desmaison",
+"given": "Alban"
+},
+{
+"family": "K\u00f6pf",
+"given": "Andreas"
+},
+{
+"family": "Yang",
+"given": "Edward"
+},
+{
+"family": "DeVito",
+"given": "Zach"
+},
+{
+"family": "Raison",
+"given": "Martin"
+},
+{
+"family": "Tejani",
+"given": "Alykhan"
+},
+{
+"family": "Chilamkurthy",
+"given": "Sasank"
+},
+{
+"family": "Steiner",
+"given": "Benoit"
+},
+{
+"family": "Fang",
+"given": "Lu"
+},
+{
+"family": "Bai",
+"given": "Junjie"
+},
+{
+"family": "Chintala",
+"given": "Soumith"
+}
+],
+"title": [
+"PyTorch: An Imperative Style, High-Performance Deep Learning Library"
+],
+"container-title": [
+"arXiv"
+],
+"issued": {
+"date-parts": [
+[
+2019
+]
+]
+},
+"volume": null,
+"issue": null,
+"page": null,
+"article-number": null
+},
+"10.1186/1472-6807-7-25": {
+"author": [
+{
+"given": "Ke",
+"family": "Chen",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Lukasz A",
+"family": "Kurgan",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Jishou",
+"family": "Ruan",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Prediction of flexible/rigid regions from protein sequences using k-spaced amino acid pairs"
+],
+"container-title": [
+"BMC Structural Biology"
+],
+"issued": {
+"date-parts": [
+[
+2007,
+4,
+16
+]
+]
+},
+"volume": "7",
+"issue": "1",
+"page": null,
+"article-number": "25"
+},
+"10.1371/journal.pone.0118432": {
+"author": [
+{
+"given": "Takaya",
+"family": "Saito",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Marc",
+"family": "Rehmsmeier",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets"
+],
+"container-title": [
+"PLOS ONE"
+],
+"issued": {
+"date-parts": [
+[
+2015,
+3,
+4
+]
+]
+},
+"volume": "10",
+"issue": "3",
+"page": "e0118432",
+"article-number": null
+},
+"10.3389/fbioe.2020.645520": {
+"author": [
+{
+"given": "Yansu",
+"family": "Wang",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"role": "author",
+"vocabulary": "crossref"
+}
+]
+},
+{
+"given": "Pingping",
+"family": "Wang",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"role": "author",
+"vocabulary": "crossref"
+}
+]
+},
+{
+"given": "Yingjie",
+"family": "Guo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"role": "author",
+"vocabulary": "crossref"
+}
+]
+},
+{
+"given": "Shan",
+"family": "Huang",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"role": "author",
+"vocabulary": "crossref"
+}
+]
+},
+{
+"given": "Yu",
+"family": "Chen",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"role": "author",
+"vocabulary": "crossref"
+}
+]
+},
+{
+"given": "Lei",
+"family": "Xu",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"role": "author",
+"vocabulary": "crossref"
+}
+]
+}
+],
+"title": [
+"prPred: A Predictor to Identify Plant Resistance Proteins by Incorporating k-Spaced Amino Acid (Group) Pairs"
+],
+"container-title": [
+"Frontiers in Bioengineering and Biotechnology"
+],
+"issued": {
+"date-parts": [
+[
+2021,
+1,
+21
+]
+]
+},
+"volume": "8",
+"issue": null,
+"page": null,
+"article-number": "645520"
+}
+}
