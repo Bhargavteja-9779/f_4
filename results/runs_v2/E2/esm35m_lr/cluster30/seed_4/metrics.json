@@ -1,0 +1,34 @@
+{
+ "auroc_N_gen": 0.9998799999672259,
+ "n_folds_N_gen": 5,
+ "auroc_N_gen_len": 1.0,
+ "n_folds_N_gen_len": 5,
+ "auroc_N_dev": 0.9126328772903582,
+ "n_folds_N_dev": 5,
+ "auroc_D_dual": 0.8911863513602528,
+ "n_folds_D_dual": 5,
+ "auroc_matched": 0.7359467455621302,
+ "n_folds_matched": 4,
+ "auprc_N_gen": 0.9975207683021103,
+ "method": "esm35m_lr",
+ "protocol": "cluster30",
+ "seed": 4,
+ "seconds": 41.14514183998108,
+ "configs": [
+  {
+   "C": 0.1
+  },
+  {
+   "C": 0.1
+  },
+  {
+   "C": 0.01
+  },
+  {
+   "C": 0.01
+  },
+  {
+   "C": 0.1
+  }
+ ]
+}
