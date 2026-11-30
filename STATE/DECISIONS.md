@@ -21,3 +21,6 @@
 
 ## 2026-11-30 Post-hoc decomposition of E2 N_dev AUROC (exploratory)
 - Observation: P-vs-N_dev AUROC 0.84-0.94 for several models, but restricted to architecture-matched positives every model is <=0.51. Decision: report both; treat the matched analysis as exploratory (added to PREREGISTRATION deviations before any release run).
+
+## 2026-11-30 Title (H.2, provisional)
+- Top 5: #1, #6, #11, #21, #23 (manuscript/title_candidates.md). Choice: #1, pending release results.
