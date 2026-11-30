@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""v2 statistics (amendments A1-A3) -> results/statistics_v2.json; v1 history kept in results/statistics_v1.json."""
+import sys, os, glob, json; sys.path.insert(0, "src")
+import numpy as np, pandas as pd
+from scipy.stats import fisher_exact
+from sklearn.metrics import roc_auc_score
+from rprot import sets, stats
+B = 2000; R = {"version": "v2"}
+d = sets.load_benchmark(); d = d.set_index("id")
+grp = d.grp; arch = d.arch; clu = d.clu30
+# ---------------- E1 v2
+e1 = pd.read_csv("results/runs_v2/E1/predictions_benchmark_v2.csv.gz").set_index("id")
+R["E1"] = {}
+for g in ["P", "N_dev", "D_dual", "N_gen"]:
+    m = e1.grp == g; k, n = int(e1.prg_call_R[m].sum()), int(m.sum()); lo, hi = stats.wilson(k, n)
+    cl = e1[m].groupby("clu30").prg_call_R.mean()
+    R["E1"][g] = dict(called_R=k, n=n, rate=k / n, ci=[lo, hi], n_clusters=int(cl.size), clusters_all_called=int((cl == 1).sum()))
+m = e1.N_gen_len; k, n = int(e1.prg_call_R[m].sum()), int(m.sum()); R["E1"]["N_gen_len"] = dict(called_R=k, n=n, rate=k / n, ci=list(stats.wilson(k, n)))
+a = R["E1"]; R["E1"]["fisher_Ndev_vs_Ngen_p"] = float(fisher_exact([[a["N_dev"]["called_R"], a["N_dev"]["n"] - a["N_dev"]["called_R"]], [a["N_gen"]["called_R"], a["N_gen"]["n"] - a["N_gen"]["called_R"]]])[1])
+R["E1"]["P_by_arch"] = e1[e1.grp == "P"].groupby("arch").prg_call_R.agg(["sum", "count"]).to_dict(orient="index")
+R["E1"]["Ndev_named"] = {k: bool(e1.prg_call_R.get(v, np.nan)) for k, v in {"BRI1": "O22476", "CLV1": "Q9SYQ8"}.items() if v in e1.index}
+u = pd.read_csv("results/runs_v2/E1/predictions_unlabelled_receptors_v2.csv.gz"); R["E1"]["unlabelled_receptors"] = dict(called_R=int(u.prg_call_R.sum()), n=len(u))
+# ---------------- E2 v2
+def tier_masks():
+    P = (grp == "P")
+    T = {"N_gen": (P, grp == "N_gen"), "N_gen_len": (P, d.N_gen_len), "N_dev": (P, grp == "N_dev"), "D_dual": (P, grp == "D_dual"),
+         "matched": (d.matched_sub & P, d.matched_sub & (grp == "N_dev"))}
+    return {t: (p.values, n.values) for t, (p, n) in T.items()}
+TM = tier_masks()
+def fw_auc(pos, neg, s, f, idx=None):
+    if idx is None: idx = np.arange(len(s))
+    num = den = 0.0
+    pi, ni, fi, si = pos[idx], neg[idx], f[idx], s[idx]
+    for k in np.unique(fi):
+        mm = fi == k; pp, nn = pi & mm, ni & mm
+        if pp.any() and nn.any():
+            num += roc_auc_score(np.r_[np.ones(pp.sum()), np.zeros(nn.sum())], np.r_[si[pp], si[nn]]) * nn.sum(); den += nn.sum()
+    return num / den if den else np.nan
+rows = []; preds = {}
+for fjs in glob.glob("results/runs_v2/E2/*/*/seed_*/metrics.json"):
+    m = json.load(open(fjs)); rows.append({k: v for k, v in m.items() if k != "configs"})
+    if m["seed"] == 0:
+        p = pd.read_csv(fjs.replace("metrics.json", "predictions.csv.gz")).set_index("id").reindex(d.index)
+        preds[(m["method"], m["protocol"])] = (p.score.values, p.fold.values)
+raw = pd.DataFrame(rows); raw.to_csv("results/raw_results_v2.csv", index=False)
+R["E2"] = {}; T = ["N_gen", "N_gen_len", "N_dev", "D_dual", "matched"]
+for (meth, prot), g in raw.groupby(["method", "protocol"]):
+    R["E2"].setdefault(meth, {})[prot] = {t: dict(mean=float(g[f"auroc_{t}"].mean()), sd=float(g[f"auroc_{t}"].std(ddof=1)) if len(g) > 1 else 0.0, n_seeds=int(len(g))) for t in T}
+R["E2_tier_sizes"] = {t: dict(n_pos=int(TM[t][0].sum()), n_neg=int(TM[t][1].sum()), n_neg_clusters=int(clu[TM[t][1]].nunique()), n_pos_clusters=int(clu[TM[t][0]].nunique())) for t in T}
+# cluster bootstrap (seed-0 predictions, folds fixed), paired: protocol deltas per method; method deltas vs svm_cksaap under cluster30
+cl_codes, cl_inv = np.unique(clu.values, return_inverse=True); members = [np.where(cl_inv == i)[0] for i in range(len(cl_codes))]
+rng = np.random.default_rng(7); BOOT = [np.concatenate([members[i] for i in rng.integers(0, len(members), len(members))]) for _ in range(B)]
+R["E2_boot"] = {}
+for t in T:
+    pos, neg = TM[t]; res = {}
+    vals = {}
+    for key, (s, f) in preds.items():
+        pt = fw_auc(pos, neg, s, f); bs = np.array([fw_auc(pos, neg, s, f, ix) for ix in BOOT]); vals[key] = bs
+        res[f"{key[0]}|{key[1]}"] = dict(auroc=float(pt), ci=[float(np.nanpercentile(bs, 2.5)), float(np.nanpercentile(bs, 97.5))], n_dropped=int(np.isnan(bs).sum()))
+    prot_d = {}
+    for meth in {k[0] for k in preds}:
+        if (meth, "cluster30") in vals and (meth, "random") in vals:
+            dd = vals[(meth, "cluster30")] - vals[(meth, "random")]; dd = dd[~np.isnan(dd)]
+            prot_d[meth] = dict(delta=float(res[f"{meth}|cluster30"]["auroc"] - res[f"{meth}|random"]["auroc"]), ci=[float(np.percentile(dd, 2.5)), float(np.percentile(dd, 97.5))], p=float(min(1, 2 * min((dd <= 0).mean(), (dd >= 0).mean()))))
+    adj = stats.holm({k: v["p"] for k, v in prot_d.items()}) if prot_d else {}
+    for k in prot_d: prot_d[k]["p_holm"] = adj[k]
+    meth_d = {}
+    if ("svm_cksaap", "cluster30") in vals:
+        for meth in {k[0] for k in preds}:
+            if meth != "svm_cksaap" and (meth, "cluster30") in vals:
+                dd = vals[(meth, "cluster30")] - vals[("svm_cksaap", "cluster30")]; dd = dd[~np.isnan(dd)]
+                meth_d[meth] = dict(delta=float(res[f"{meth}|cluster30"]["auroc"] - res["svm_cksaap|cluster30"]["auroc"]), ci=[float(np.percentile(dd, 2.5)), float(np.percentile(dd, 97.5))], p=float(min(1, 2 * min((dd <= 0).mean(), (dd >= 0).mean()))))
+        adj = stats.holm({k: v["p"] for k, v in meth_d.items()}) if meth_d else {}
+        for k in meth_d: meth_d[k]["p_holm"] = adj[k]
+    R["E2_boot"][t] = dict(auroc=res, protocol_delta=prot_d, delta_vs_svm=meth_d)
+# ---------------- E3 v2
+if os.path.exists("results/runs_v2/E3/subset.json"):
+    R["E3"] = dict(subset=json.load(open("results/runs_v2/E3/subset.json")), methods={})
+    for f in glob.glob("results/runs_v2/E3/*/results.json"): R["E3"]["methods"][f.split("/")[-2]] = json.load(open(f))
+    pv = {m: v["cluster30"]["p_perm_seed0"] for m, v in R["E3"]["methods"].items()}
+    adj = stats.holm(pv) if pv else {}
+    for m in pv: R["E3"]["methods"][m]["cluster30"]["p_perm_holm"] = adj[m]
+# ---------------- E4 v2
+a4 = pd.read_csv("results/runs_v2/E4/arabidopsis_v2.csv.gz"); rec = a4.arch.isin(["NLR", "LRR-RLK", "LysM-RLK", "Lectin-RLK", "other-ectodomain-RLK", "LRR-RLP", "LysM-RLP", "TIR-only"])
+R["E4"] = dict(n_genes=len(a4), n_called=int(a4.prg_call_R.sum()), n_receptor=int(rec.sum()), n_receptor_called=int((rec & a4.prg_call_R).sum()),
+               n_cytokinase=int((a4.arch == "cytoplasmic-kinase").sum()), n_cytokinase_called=int(((a4.arch == "cytoplasmic-kinase") & a4.prg_call_R).sum()),
+               n_other=int((a4.arch == "none").sum()), n_other_called=int(((a4.arch == "none") & a4.prg_call_R).sum()),
+               called_frac_by_arch=a4.groupby("arch").prg_call_R.mean().round(4).to_dict(), calls_by_arch=a4[a4.prg_call_R].arch.value_counts().to_dict(), arch_counts=a4.arch.value_counts().to_dict())
+R["E4"]["frac_calls_other"] = R["E4"]["n_other_called"] / R["E4"]["n_called"]; R["E4"]["frac_other_called"] = R["E4"]["n_other_called"] / R["E4"]["n_other"]
+# ---------------- external (release only)
+if os.path.exists("results/release_v2/external_metrics.json"): R["external"] = json.load(open("results/release_v2/external_metrics.json"))
+R["n_test_access"] = int(len(pd.read_csv("results/test_access_log.csv"))) if os.path.exists("results/test_access_log.csv") else 0
+json.dump(R, open("results/statistics_v2.json", "w"), indent=1, default=float); print("written statistics_v2.json; keys:", list(R))
