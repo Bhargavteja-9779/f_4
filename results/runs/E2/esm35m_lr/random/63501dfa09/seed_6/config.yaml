@@ -1,0 +1,4 @@
+method: esm35m_lr
+protocol: random
+seed: 6
+config: {"C": 0.1}

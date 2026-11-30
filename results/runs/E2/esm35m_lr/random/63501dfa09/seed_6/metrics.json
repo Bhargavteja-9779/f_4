@@ -1,0 +1,13 @@
+{
+ "auroc_N_gen": 0.9999079025549613,
+ "auroc_N_gen_len": 1.0,
+ "auroc_N_dev": 0.942697653223969,
+ "auprc_N_gen": 0.9976200851823511,
+ "seconds": 3.483633041381836,
+ "method": "esm35m_lr",
+ "protocol": "random",
+ "seed": 6,
+ "config": {
+  "C": 0.1
+ }
+}
