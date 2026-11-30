@@ -44,6 +44,8 @@ def run(methods=METHODS, n_perm=500):
     meta = dict(n_pos=int(s.y.sum()), n_neg=int((1 - s.y).sum()), n_clusters=int(s.clu30.nunique()), by_arch=pd.crosstab(s.arch, s.label).to_dict())
     json.dump(meta, open(os.path.join(OUT, "subset.json"), "w"), indent=1)
     rng = np.random.default_rng(sets.SEED)
+    if "blast_nn" in methods:   # restrict the all-vs-all table to the E3 subset once (speed)
+        t = e2_cv.blast_table(); ids = set(s.id); e2_cv._BL = t[t.q.isin(ids) & t.s.isin(ids)].copy()
     for method in methods:
         X = e2_cv.feats(s, method); od = os.path.join(OUT, method); os.makedirs(od, exist_ok=True)
         res_p = os.path.join(od, "results.json")
