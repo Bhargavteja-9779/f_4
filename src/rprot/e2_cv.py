@@ -39,7 +39,7 @@ _BL = None
 def blast_table():
     global _BL
     if _BL is None:
-        p = os.path.join(sets.INT, "dev_allvsall.blastp.tsv")
+        p = os.path.join(sets.INT, "dev_allvsall.blastp.tsv" if getattr(sets, "VERSION", "v1") == "v1" else "v2_allvsall.blastp.tsv")
         _BL = pd.read_csv(p, sep="\t", header=None, usecols=[0, 1, 11], names=["q", "s", "bits"])
         _BL = _BL[_BL.q != _BL.s]
     return _BL

@@ -20,7 +20,7 @@ def sk_score(m, X):
     return m.decision_function(X) if hasattr(m, "decision_function") and not hasattr(m, "predict_proba") else (
         m.predict_proba(X)[:, 1] if hasattr(m, "predict_proba") else m.decision_function(X))
 
-GRIDS = {  # equal budget: 8 configurations per learned method
+GRIDS_V1 = {  # equal budget: 8 configurations per learned method
  "rf_aacdpc": [dict(n_estimators=500, max_features=m, min_samples_leaf=l) for m in ("sqrt", 0.1, 0.3, "log2") for l in (1, 5)],
  "svm_cksaap": [dict(C=c, gamma=g) for c in (0.3, 1, 3, 10) for g in ("scale", 1e-4)],
  "esm8m_lr": [dict(C=c) for c in (1e-3, 3e-3, 1e-2, 3e-2, 0.1, 0.3, 1, 3)],
@@ -66,3 +66,11 @@ class DPCCNN:
                 xb = torch.tensor(X[s:s + 512] * 100.0, dtype=torch.float32).unsqueeze(1)
                 out.append(torch.softmax(self.net(xb), 1)[:, 1].numpy())
         return np.concatenate(out)
+
+GRIDS = {  # v2 nested grids (PREREGISTRATION amendment A3)
+ "rf_aacdpc": [dict(n_estimators=500, max_features=m, min_samples_leaf=l) for m in ("sqrt", 0.1) for l in (1, 5)],
+ "svm_cksaap": [dict(C=c, gamma=g) for c in (1, 10) for g in ("scale", 1e-4)],
+ "esm8m_lr": [dict(C=c) for c in (1e-3, 1e-2, 1e-1, 1)],
+ "esm35m_lr": [dict(C=c) for c in (1e-3, 1e-2, 1e-1, 1)],
+ "length_lr": [dict(C=1.0)],
+}
