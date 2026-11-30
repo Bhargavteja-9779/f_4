@@ -59,8 +59,8 @@ if "E4" in S:
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(7.1, 2.6))
     fr = [a["called_frac_by_arch"].get(c, 0) for c in cats]
     ax1.barh(range(len(cats)), fr, color=[OI[0] if c != "none" else OI[7] for c in cats])
-    for i_, c in enumerate(cats): ax1.text(min(fr[i_] + 0.02, 0.9), i_, f"{a['calls_by_arch'].get(c, 0)}/{a['arch_counts'][c]}", va="center", fontsize=6)
-    ax1.set_yticks(range(len(cats))); ax1.set_yticklabels([lab6.get(c, c) for c in cats], fontsize=7); ax1.set_xlim(0, 1.15); ax1.set_xlabel("Fraction called R by PRGminer"); ax1.set_title("(A) Calls within each architecture", fontsize=8)
+    for i_, c in enumerate(cats): ax1.text(1.02, i_, f"{a['calls_by_arch'].get(c, 0)}/{a['arch_counts'][c]}", va="center", fontsize=6)
+    ax1.set_yticks(range(len(cats))); ax1.set_yticklabels([lab6.get(c, c) for c in cats], fontsize=7); ax1.set_xlim(0, 1.3); ax1.set_xticks([0, 0.25, 0.5, 0.75, 1.0]); ax1.set_xlabel("Fraction called R by PRGminer"); ax1.set_title("(A) Calls within each architecture", fontsize=8)
     v = [a["calls_by_arch"].get(c, 0) for c in cats]
     ax2.barh(range(len(cats)), v, color=[OI[0] if c != "none" else OI[7] for c in cats]); ax2.set_yticks(range(len(cats))); ax2.set_yticklabels([])
     ax2.set_xlabel("Number of R calls"); ax2.set_title(f"(B) Composition of {a['n_called']:,} R calls", fontsize=8); fig.tight_layout(); save(fig, "fig6_arabidopsis")
