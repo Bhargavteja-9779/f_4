@@ -21,7 +21,7 @@ for x, t in boxes:
 for x in (0.24, 0.49, 0.74): ax.annotate("", (x + 0.02, 0.5), (x, 0.5), arrowprops=dict(arrowstyle="->"))
 save(fig, "fig1_design")
 # Fig 2: released PRGminer call rate by set (dev; release sets appended if present)
-e1 = S["E1_dev"]; keys = [k for k in ["P", "N_dev", "N_gen", "N_gen_len"] if k in e1]
+e1 = S.get("E1_all", S["E1_dev"]); keys = [k for k in ["P", "N_dev", "N_gen", "N_gen_len"] if k in e1]
 lab = {"P": "Immune receptors\n(positives)", "N_dev": "Developmental\nreceptors", "N_gen": "Generic\nproteins", "N_gen_len": "Length-matched\ngeneric"}
 fig, ax = plt.subplots(figsize=(3.4, 2.6)); r = [e1[k]["rate"] for k in keys]; lo = [max(0, e1[k]["rate"] - e1[k]["ci"][0]) for k in keys]; hi = [max(0, e1[k]["ci"][1] - e1[k]["rate"]) for k in keys]
 ax.bar(range(len(keys)), r, yerr=[lo, hi], color=[OI[2], OI[3], OI[0], OI[5]], capsize=3)
@@ -53,8 +53,15 @@ for i, m in enumerate(ms):
 ax.axvline(0.5, ls=":", c="k"); ax.set_yticks(range(len(ms))); ax.set_yticklabels([short.get(m, m) for m in ms]); ax.set_xlabel("AUROC (95% cluster-bootstrap CI)"); ax.set_xlim(0, 1)
 ax.set_title(f"Immune ({S['E3_dev']['n_pos']}) vs developmental ({S['E3_dev']['n_neg']}) receptors", fontsize=7); save(fig, "fig5_e3")
 # Fig 6: Arabidopsis proteome (release only)
-p = "results/runs/E1_prgminer/released_v0.2.0_release/predictions_arabidopsis.csv.gz"
-if os.path.exists(p) and "E4" in S:
-    a = S["E4"]; fig, ax = plt.subplots(figsize=(3.4, 2.4)); cats = list(a["calls_by_arch"]); vals = [a["calls_by_arch"][c] for c in cats]
-    ax.barh(range(len(cats)), vals, color=OI[0]); ax.set_yticks(range(len(cats))); ax.set_yticklabels(cats, fontsize=6); ax.set_xlabel("Arabidopsis proteins called R by PRGminer"); save(fig, "fig6_arabidopsis")
+if "E4" in S:
+    a = S["E4"]; cats = sorted(a["arch_counts"], key=lambda c: -a["arch_counts"][c])
+    lab6 = {"none": "No receptor architecture"}
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(7.1, 2.6))
+    fr = [a["called_frac_by_arch"].get(c, 0) for c in cats]
+    ax1.barh(range(len(cats)), fr, color=[OI[0] if c != "none" else OI[7] for c in cats])
+    for i_, c in enumerate(cats): ax1.text(min(fr[i_] + 0.02, 0.9), i_, f"{a['calls_by_arch'].get(c, 0)}/{a['arch_counts'][c]}", va="center", fontsize=6)
+    ax1.set_yticks(range(len(cats))); ax1.set_yticklabels([lab6.get(c, c) for c in cats], fontsize=7); ax1.set_xlim(0, 1.15); ax1.set_xlabel("Fraction called R by PRGminer"); ax1.set_title("(A) Calls within each architecture", fontsize=8)
+    v = [a["calls_by_arch"].get(c, 0) for c in cats]
+    ax2.barh(range(len(cats)), v, color=[OI[0] if c != "none" else OI[7] for c in cats]); ax2.set_yticks(range(len(cats))); ax2.set_yticklabels([])
+    ax2.set_xlabel("Number of R calls"); ax2.set_title(f"(B) Composition of {a['n_called']:,} R calls", fontsize=8); fig.tight_layout(); save(fig, "fig6_arabidopsis")
 print(sorted(os.listdir("figures")))

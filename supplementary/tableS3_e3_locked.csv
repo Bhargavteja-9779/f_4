@@ -1,0 +1,7 @@
+method,auroc,ci95
+Length only (LR),0.545,0.079-1.000
+AAC+DPC random forest,0.652,0.125-1.000
+CKSAAP SVM (prPred-style),0.742,0.412-0.920
+ESM2-8M + LR,0.439,0.357-0.833
+ESM2-35M + LR,0.909,0.676-1.000
+BLAST nearest neighbour,0.803,0.712-0.955
