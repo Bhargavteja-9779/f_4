@@ -28,5 +28,9 @@ def sub(m):
 out = re.sub(r"\{\{([^}]+)\}\}", sub, src)
 out = out.replace("REFERENCES_PLACEHOLDER", open("manuscript/references/references.md").read().strip())
 open("manuscript/manuscript.md", "w").write(out)
+import os as _os
+if _os.path.exists("manuscript/cover_letter.md"):
+    cl = open("manuscript/cover_letter.md").read()
+    open("manuscript/cover_letter_rendered.md", "w").write(re.sub(r"\{\{([^}]+)\}\}", sub, cl))
 print(f"rendered; {len(re.findall(r'{{', src))} placeholders; missing: {missing}")
 sys.exit(1 if missing else 0)
