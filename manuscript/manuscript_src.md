@@ -32,7 +32,7 @@ Hypotheses, datasets, splits, methods, metrics, statistical tests and the criter
 
 ### Positive sets
 
-Positives were proteins with experimental evidence of an immune function. The first source was RefPlantNLR v20200528, a curated set of 415 experimentally validated NLRs (Kourelis et al., 2021). The second source was UniProtKB/Swiss-Prot release 2026_04 (UniProt Consortium, 2024), from which we took plant (Viridiplantae) proteins that carry a receptor architecture (defined below) and an experimentally supported annotation (evidence code ECO:0000269 or its descendants) to "defense response to other organism" (GO:0098542) or a descendant term, retrieved through QuickGO (Binns et al., 2009). Exact duplicate sequences were kept once. Gene Ontology terms follow the 2023 release of the ontology (Gene Ontology Consortium, 2023).
+Positives were proteins with experimental evidence of an immune function. The first source was RefPlantNLR v20200528, a curated set of 415 experimentally validated NLRs (Kourelis et al., 2021). The second source was UniProtKB/Swiss-Prot release 2026_04 (UniProt Consortium, 2024), from which we took plant (Viridiplantae) proteins that carry a receptor architecture (defined below) and an experimentally supported annotation (evidence code ECO:0000269 or its descendants) to "defense response to other organism" (GO:0098542) or a descendant term, retrieved through QuickGO (Binns et al., 2009). Exact duplicate sequences were kept once. Gene Ontology terms and their descendants were taken from the Gene Ontology knowledgebase as served by QuickGO on the download date (Gene Ontology Consortium, 2023).
 
 ### Negative tiers
 
