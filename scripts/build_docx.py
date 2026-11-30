@@ -35,10 +35,10 @@ for ln in lines:
     if m and m.group(1) in TAB and section == "Tables":
         df = pd.read_csv(TAB[m.group(1)]).astype(str)
         t = doc.add_table(rows=1, cols=len(df.columns)); t.style = "Table Grid"
-        for j, c in enumerate(df.columns): t.rows[0].cells[j].text = c
+        for j, c in enumerate(df.columns): t.rows[0].cells[j].text = str(c)
         for _, r in df.iterrows():
             cells = t.add_row().cells
-            for j, c in enumerate(df.columns): cells[j].text = r[c]
+            for j, c in enumerate(df.columns): cells[j].text = str(r[c])
         for row in t.rows:
             for c in row.cells:
                 for pp in c.paragraphs:
