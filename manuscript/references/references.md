@@ -10,7 +10,7 @@ Chen K, Kurgan LA, Ruan J (2007). Prediction of flexible/rigid regions from prot
 
 Chen Y, Li Z, Li Z (2022). Prediction of Plant Resistance Proteins Based on Pairwise Energy Content and Stacking Framework. *Frontiers in Plant Science* 13, 912599. doi: 10.3389/fpls.2022.912599
 
-Clark SE, Williams RW, Meyerowitz EM (1997). The CLAVATA1Gene Encodes a Putative Receptor Kinase That Controls Shoot and Floral Meristem Size in Arabidopsis. *Cell* 89, 575-585. doi: 10.1016/S0092-8674(00)80239-1
+Clark SE, Williams RW, Meyerowitz EM (1997). CLAVATA1Gene Encodes a Putative Receptor Kinase That Controls Shoot and Floral Meristem Size in Arabidopsis. *Cell* 89, 575-585. doi: 10.1016/S0092-8674(00)80239-1
 
 Duhan N, Kaundal R (2025). PRGminer: harnessing deep learning for the prediction of resistance genes involved in plant defense mechanisms. *Frontiers in Plant Science* 16, 1411525. doi: 10.3389/fpls.2025.1411525
 
@@ -22,7 +22,7 @@ Holm S. (1979) A simple sequentially rejective multiple test procedure. Scandina
 
 Joeres R, Blumenthal DB, Kalinina OV (2025). Data splitting to avoid information leakage with DataSAIL. *Nature Communications* 16, 3337. doi: 10.1038/s41467-025-58606-8
 
-Jones JDG, Dangl JL (2006). The plant immune system. *Nature* 444, 323-329. doi: 10.1038/nature05286
+Jones JDG, Dangl JL (2006). plant immune system. *Nature* 444, 323-329. doi: 10.1038/nature05286
 
 Kapoor S, Narayanan A (2023). Leakage and the reproducibility crisis in machine-learning-based science. *Patterns* 4, 100804. doi: 10.1016/j.patter.2023.100804
 
@@ -38,7 +38,7 @@ Liu PL, Du L, Huang Y, Gao SM, Yu M (2017). Origin and diversification of leucin
 
 Paszke A, Gross S, Massa F, Lerer A, Bradbury J, Chanan G, et al. (2019). PyTorch: An Imperative Style, High-Performance Deep Learning Library. *arXiv*. doi: 10.48550/arXiv.1912.01703
 
-Paysan-Lafosse T, Andreeva A, Blum M, Chuguransky SR, Grego T, Pinto BL, et al. (2024). The Pfam protein families database: embracing AI/ML. *Nucleic Acids Research* 53, D523-D534. doi: 10.1093/nar/gkae997
+Paysan-Lafosse T, Andreeva A, Blum M, Chuguransky SR, Grego T, Pinto BL, et al. (2024). Pfam protein families database: embracing AI/ML. *Nucleic Acids Research* 53, D523-D534. doi: 10.1093/nar/gkae997
 
 Pedregosa F, Varoquaux G, Gramfort A, Michel V, Thirion B, Grisel O, et al. (2011). Scikit-learn: machine learning in Python. *Journal of Machine Learning Research* 12, 2825-2830. https://jmlr.org/papers/v12/pedregosa11a.html
 
@@ -46,9 +46,11 @@ Shpak ED (2013). Diverse Roles of ERECTA Family Genes in Plant Development. *Jou
 
 Steinegger M, Söding J (2017). MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets. *Nature Biotechnology* 35, 1026-1028. doi: 10.1038/nbt.3988
 
-Steuernagel B, Witek K, Krattinger SG, Ramirez-Gonzalez RH, Schoonbeek Hj, Yu G, et al. (2020). The NLR-Annotator Tool Enables Annotation of the Intracellular Immune Receptor Repertoire. *Plant Physiology* 183, 468-482. doi: 10.1104/pp.19.01273
+Steuernagel B, Witek K, Krattinger SG, Ramirez-Gonzalez RH, Schoonbeek Hj, Yu G, et al. (2020). NLR-Annotator Tool Enables Annotation of the Intracellular Immune Receptor Repertoire. *Plant Physiology* 183, 468-482. doi: 10.1104/pp.19.01273
 
-Tang D, Wang G, Zhou JM (2017). Receptor Kinases in Plant-Pathogen Interactions: More Than Pattern Recognition. *The Plant Cell* 29, 618-637. doi: 10.1105/tpc.16.00891
+Tang D, Wang G, Zhou JM (2017). Receptor Kinases in Plant-Pathogen Interactions: More Than Pattern Recognition. *Plant Cell* 29, 618-637. doi: 10.1105/tpc.16.00891
+
+UniProt Consortium, Bateman A, Martin MJ, Orchard S, Magrane M, Adesina A, et al. (2024). UniProt: the Universal Protein Knowledgebase in 2025. *Nucleic Acids Research* 53, D609-D617. doi: 10.1093/nar/gkae1010
 
 Walsh I, Fishman D, Garcia-Gasulla D, Titma T, Pollastri G, ELIXIR Machine Learning Focus Group, et al. (2021). DOME: recommendations for supervised machine learning validation in biology. *Nature Methods* 18, 1122-1127. doi: 10.1038/s41592-021-01205-4
 

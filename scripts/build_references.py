@@ -20,7 +20,7 @@ def meta(doi):
         time.sleep(1)
     keep = {k: m.get(k) for k in ["author", "title", "container-title", "issued", "volume", "issue", "page", "article-number"]}
     cache[doi] = keep; json.dump(cache, open(C, "w"), indent=0); return keep
-def strip(s): return re.sub(r"<[^>]+>", "", unicodedata.normalize("NFKC", s or "")).strip()
+def strip(s): return re.sub(r"^The ", "", re.sub(r"<[^>]+>", "", unicodedata.normalize("NFKC", s or "")).strip())
 def fmt(m, doi):
     au = m.get("author") or []
     if au and not strip(au[0].get("family") or au[0].get("name")): au = [{"family": "UniProt Consortium"}]
