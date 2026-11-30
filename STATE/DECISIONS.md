@@ -24,3 +24,7 @@
 
 ## 2026-11-30 Title (H.2, provisional)
 - Top 5: #1, #6, #11, #21, #23 (manuscript/title_candidates.md). Choice: #1, pending release results.
+
+## 2026-11-30 Title revised (after review batch 1)
+- v1 title "Plant resistance-protein predictors recognise receptor architecture, not immune function" overstated (reviewers R00/R01/R03/R04): the "not immune function" claim is undecided, not shown.
+- New title: "Resistance-protein predictors flag developmental receptor kinases as plant immune receptors" — states the robust, surprising finding (developmental receptors called R) without the unsupported negative. Running title: "R-protein predictors and receptor architecture".
