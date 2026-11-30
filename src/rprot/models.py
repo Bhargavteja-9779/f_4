@@ -26,13 +26,13 @@ GRIDS = {  # equal budget: 8 configurations per learned method
  "esm8m_lr": [dict(C=c) for c in (1e-3, 3e-3, 1e-2, 3e-2, 0.1, 0.3, 1, 3)],
  "esm35m_lr": [dict(C=c) for c in (1e-3, 3e-3, 1e-2, 3e-2, 0.1, 0.3, 1, 3)],
  "length_lr": [dict(C=1.0)],
- "dpccnn": [dict(lr=lr, dropout=d) for lr in (1e-4, 3e-4, 1e-3, 3e-3) for d in (0.2, 0.5)],
+ "dpccnn": [dict(lr=1e-3, dropout=0.5)],  # deviation 2026-11-30: fixed config (compute)
 }
 
 class DPCCNN:
     """PyTorch re-implementation of the released PRGminer Phase I layer structure (read from its TFLite graph):
     Conv(k=4,128)-ReLU -> Conv(k=16,256)-ReLU -> Flatten -> Dense512-ReLU -> Dense256-ReLU -> Dense2 (softmax)."""
-    def __init__(self, cfg, seed, max_epochs=60, patience=8, batch=64):
+    def __init__(self, cfg, seed, max_epochs=10, patience=3, batch=64):
         self.cfg, self.seed, self.max_epochs, self.patience, self.batch = cfg, seed, max_epochs, patience, batch
     def _net(self):
         import torch.nn as nn

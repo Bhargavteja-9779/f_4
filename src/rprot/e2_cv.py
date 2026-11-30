@@ -95,4 +95,6 @@ def run(method, protocols=PROTOCOLS, seeds=SEEDS):
 
 if __name__ == "__main__":
     import sys
-    for m in sys.argv[1:]: run(m)
+    args = sys.argv[1:]; seeds = SEEDS
+    if "--seeds" in args: i = args.index("--seeds"); seeds = [int(x) for x in args[i + 1].split(",")]; args = args[:i] + args[i + 2:]
+    for m in args: run(m, seeds=seeds)
