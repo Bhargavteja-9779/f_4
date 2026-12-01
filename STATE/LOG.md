@@ -18,3 +18,4 @@
 - 2026-12-01T23:43Z [J.rev] abstract: E5 sentence added; E3 sentence and Conclusion aligned with pre-specified A7 verdict (BLAST meets A7) + S-A8 refit (0.62, p 0.26); abstract 344 words.
 - 2026-12-01T23:44Z [H] Table 6 + Figure 7 generated for 6 species; legends added.
 - 2026-12-01T23:44Z [G.E3] esm8m_lr A6 + S-A8 done (cluster30 0.762, null q95 0.788, p 0.13; dropdom 0.432, p 0.78). ~40 min per method-variant; est. remaining esm35m ~1h, svm/rf longer.
+- 2026-12-01T23:48Z [G.E3] esm35m_lr S-A8 (dropdom) done.
