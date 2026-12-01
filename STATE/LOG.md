@@ -14,3 +14,4 @@
 - 2026-12-01T21:50Z [J.rev R11-9] N_dev vs PRGdb4/5 references: 0/69 at >=90% id (2-4 at >=70%); results/audit/ndev_in_prgdb.json. PRGdb5 URL added to get_data with checksum; no licence text found on prgdb.org (R12-2 stays human-confirm; repo holds identifiers/scores only).
 - 2026-12-01T22:04Z [stop] runs killed on user request (account switch); progress committed; restart commands in HANDOFF.
 - 2026-12-01T22:22Z [resume] session 3: C.0 ff-merged wonderful-brahmagupta-lcob2c into claude/upbeat-allen-bmwqow; new personal env f_4 created (data hosts) in this account.
+- 2026-12-01T23:38Z [E5] potato, maize, soybean done (results/runs_v2/E5/*/DONE). v2 BLAST all-vs-all rebuilt. HF weights now on us.aws.cdn.hf.co -> host added to env f_4.

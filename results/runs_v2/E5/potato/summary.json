@@ -1,0 +1,89 @@
+{
+ "n_called": 4869,
+ "calls_by_arch": {
+  "none": 3409,
+  "cytoplasmic-kinase": 556,
+  "NLR": 309,
+  "LRR-RLK": 252,
+  "LRR-RLP": 141,
+  "Lectin-RLK": 90,
+  "other-ectodomain-RLK": 69,
+  "TIR-only": 28,
+  "LysM-RLK": 9,
+  "LysM-RLP": 6
+ },
+ "arch_counts": {
+  "none": 37462,
+  "cytoplasmic-kinase": 584,
+  "NLR": 372,
+  "LRR-RLK": 252,
+  "LRR-RLP": 143,
+  "Lectin-RLK": 90,
+  "other-ectodomain-RLK": 69,
+  "TIR-only": 31,
+  "LysM-RLP": 14,
+  "LysM-RLK": 9
+ },
+ "frac_calls_nonNLR_receptor_or_kinase": 0.23064284247278702,
+ "frac_calls_nonNLR_receptor_or_kinase_ci": [
+  0.21902583654628655,
+  0.2426845387724278
+ ],
+ "frac_calls_NLR": 0.06346272335181762,
+ "frac_calls_none": 0.7001437666872048,
+ "id30": {
+  "n_with_homolog": 1050,
+  "frac_with_homolog": 0.21565003080714726,
+  "n_dev": 317,
+  "n_imm": 639,
+  "n_dual": 94,
+  "frac_dev_among_homolog": 0.3019047619047619,
+  "frac_dev_ci": [
+   0.27490003551534753,
+   0.33035368028975404
+  ],
+  "frac_imm_among_homolog": 0.6085714285714285,
+  "ratio_dev_per_imm": 0.49608763693270735,
+  "nlr_rule_n": 372,
+  "nlr_rule_dev": 0
+ },
+ "id40": {
+  "n_with_homolog": 581,
+  "frac_with_homolog": 0.11932635037995482,
+  "n_dev": 137,
+  "n_imm": 387,
+  "n_dual": 57,
+  "frac_dev_among_homolog": 0.23580034423407917,
+  "frac_dev_ci": [
+   0.2030883075565108,
+   0.2719831064655878
+  ],
+  "frac_imm_among_homolog": 0.6660929432013769,
+  "ratio_dev_per_imm": 0.35400516795865633,
+  "nlr_rule_n": 372,
+  "nlr_rule_dev": 0
+ },
+ "id60": {
+  "n_with_homolog": 241,
+  "frac_with_homolog": 0.049496816594783326,
+  "n_dev": 41,
+  "n_imm": 185,
+  "n_dual": 15,
+  "frac_dev_among_homolog": 0.17012448132780084,
+  "frac_dev_ci": [
+   0.12795164672099527,
+   0.2226485303656753
+  ],
+  "frac_imm_among_homolog": 0.7676348547717843,
+  "ratio_dev_per_imm": 0.22162162162162163,
+  "nlr_rule_n": 372,
+  "nlr_rule_dev": 0
+ },
+ "species": "potato",
+ "proteome": "UP000011115",
+ "taxon": 4113,
+ "n_proteins": 39026,
+ "fasta_sha256": "4b536b31d001e6e199058cfc6dbe895acd731fbfcdecb18926ba42698619fd4d",
+ "prgminer_commit": "15322bf61fc08bc8efcc534a60fc4f134f00981b",
+ "prgminer_seconds": 420.4
+}

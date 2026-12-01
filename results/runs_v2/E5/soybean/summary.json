@@ -1,0 +1,89 @@
+{
+ "n_called": 7421,
+ "calls_by_arch": {
+  "none": 4793,
+  "cytoplasmic-kinase": 1041,
+  "LRR-RLK": 472,
+  "NLR": 409,
+  "LRR-RLP": 215,
+  "Lectin-RLK": 209,
+  "other-ectodomain-RLK": 203,
+  "TIR-only": 56,
+  "LysM-RLK": 21,
+  "LysM-RLP": 2
+ },
+ "arch_counts": {
+  "none": 53115,
+  "cytoplasmic-kinase": 1074,
+  "LRR-RLK": 472,
+  "NLR": 430,
+  "LRR-RLP": 220,
+  "Lectin-RLK": 209,
+  "other-ectodomain-RLK": 203,
+  "TIR-only": 65,
+  "LysM-RLP": 27,
+  "LysM-RLK": 21
+ },
+ "frac_calls_nonNLR_receptor_or_kinase": 0.2914701522705835,
+ "frac_calls_nonNLR_receptor_or_kinase_ci": [
+  0.28124080906003923,
+  0.3019152735088153
+ ],
+ "frac_calls_NLR": 0.05511386605578763,
+ "frac_calls_none": 0.6458698288640345,
+ "id30": {
+  "n_with_homolog": 1925,
+  "frac_with_homolog": 0.2593990028298073,
+  "n_dev": 541,
+  "n_imm": 1162,
+  "n_dual": 222,
+  "frac_dev_among_homolog": 0.28103896103896103,
+  "frac_dev_ci": [
+   0.26141007848842646,
+   0.30154000424392235
+  ],
+  "frac_imm_among_homolog": 0.6036363636363636,
+  "ratio_dev_per_imm": 0.4655765920826162,
+  "nlr_rule_n": 430,
+  "nlr_rule_dev": 0
+ },
+ "id40": {
+  "n_with_homolog": 994,
+  "frac_with_homolog": 0.1339442123703005,
+  "n_dev": 265,
+  "n_imm": 578,
+  "n_dual": 151,
+  "frac_dev_among_homolog": 0.2665995975855131,
+  "frac_dev_ci": [
+   0.2400476248317604,
+   0.2949486454691533
+  ],
+  "frac_imm_among_homolog": 0.5814889336016097,
+  "ratio_dev_per_imm": 0.458477508650519,
+  "nlr_rule_n": 430,
+  "nlr_rule_dev": 0
+ },
+ "id60": {
+  "n_with_homolog": 227,
+  "frac_with_homolog": 0.030588869424605848,
+  "n_dev": 81,
+  "n_imm": 119,
+  "n_dual": 27,
+  "frac_dev_among_homolog": 0.3568281938325991,
+  "frac_dev_ci": [
+   0.29736542131723276,
+   0.4210560427816894
+  ],
+  "frac_imm_among_homolog": 0.5242290748898678,
+  "ratio_dev_per_imm": 0.680672268907563,
+  "nlr_rule_n": 430,
+  "nlr_rule_dev": 0
+ },
+ "species": "soybean",
+ "proteome": "UP000008827",
+ "taxon": 3847,
+ "n_proteins": 55836,
+ "fasta_sha256": "bb3aa85a740822029aa20ff23bbe8a56a62d481cb7a61cbeca71f918192c7ee4",
+ "prgminer_commit": "15322bf61fc08bc8efcc534a60fc4f134f00981b",
+ "prgminer_seconds": 447.1
+}
