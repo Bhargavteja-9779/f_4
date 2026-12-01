@@ -30,9 +30,9 @@
     "published training sets of PRGminer/prPred (raw GitHub)"
   ],
   "review_round": 5,
-  "open_fatal": 4,
-  "open_major": 19,
-  "open_moderate": 0,
+  "open_fatal": 3,
+  "open_major": 16,
+  "open_moderate": 27,
   "novelty_iteration": 1,
   "benchmark_score": 41,
   "benchmark_gate_passed": true,
@@ -41,5 +41,5 @@
   "session_seq": 2,
   "working_branch": "claude/wonderful-brahmagupta-lcob2c",
   "last_commit": null,
-  "updated_utc": "2026-12-01T21:48:35+00:00"
+  "updated_utc": "2026-12-01T21:53:44+00:00"
 }
