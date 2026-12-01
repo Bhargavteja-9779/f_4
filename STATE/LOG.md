@@ -10,3 +10,4 @@
 - 2026-11-30T03:57Z [G] all development runs complete (E1 dev, E2 8 methods, E3 6 methods).
 - 2026-11-30T09:52Z [J] responses R00-R04 written; manuscript reframed for v2.
 - 2026-12-01T21:35Z [resume] session 2: C.0 survey (no divergent branches); stale v1 fold test updated to v2; E3 v2 A6 rerun found incomplete (only length_lr results.json); UniProt/EBI/HF blocked -> new personal env f_4 with data hosts.
+- 2026-12-01T21:48Z [E5] e5.py written; arabidopsis done (1718 calls; 30% of homolog-annotated calls nearest a developmental receptor at 40% id). ESM2 revisions pinned. E3 A6 reruns and E5 crops started.

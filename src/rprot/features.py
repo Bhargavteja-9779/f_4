@@ -2,6 +2,9 @@
 import os, hashlib, numpy as np
 from rprot import sets
 AAS = "ACDEFGHIKLMNPQRSTVWY"; IDX = {a: i for i, a in enumerate(AAS)}
+ESM_REVISIONS = {"facebook/esm2_t6_8M_UR50D": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",   # repo now served as biohub/...
+                 "facebook/esm2_t12_35M_UR50D": "6fbf070e65b0b7291e7bbcd451118c216cff79d8"}
+os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
 CACHE = os.path.join(sets.ROOT, "data", "interim", "features"); os.makedirs(CACHE, exist_ok=True)
 
 def _ints(s): return np.array([IDX[c] for c in s if c in IDX], dtype=np.int64)
@@ -28,7 +31,7 @@ def esm_embed(ids, seqs, model_name="facebook/esm2_t6_8M_UR50D", tag="esm8m", ba
     cache = dict(np.load(path, allow_pickle=True)) if os.path.exists(path) else {}
     todo = [(i, s) for i, s in zip(ids, seqs) if i not in cache]
     if todo:
-        torch.set_num_threads(os.cpu_count()); tok = AutoTokenizer.from_pretrained(model_name); m = AutoModel.from_pretrained(model_name).eval()
+        torch.set_num_threads(os.cpu_count()); rev = ESM_REVISIONS.get(model_name); tok = AutoTokenizer.from_pretrained(model_name, revision=rev); m = AutoModel.from_pretrained(model_name, revision=rev).eval()
         chunks = []  # (id, chunk_seq)
         for i, s in todo:
             for st in range(0, len(s), window): chunks.append((i, s[st:st + window]))

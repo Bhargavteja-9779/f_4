@@ -19,7 +19,7 @@
     "H",
     "K.3"
   ],
-  "next_action": "Re-download data (env f_4 now allows UniProt/EBI/HF); rebuild blast all-vs-all + ESM caches; rerun E3 v2 (amendment A6, 2000 perms) since only length_lr results.json exists; then address R11-1 FATAL by expanding the matched receptor set (novelty iteration); remaining batch-2 reviews R07, R10, R02b, R03b",
+  "next_action": "Wait for E3 A6 reruns (esm8m, esm35m, svm running; then blast_nn after v2 all-vs-all, then rf) and E5 crops (running); then compute_statistics_v2 (+E5, 12-test Holm, A7 criterion), tables/figures, manuscript update; then reviews R07, R10, R02b, R03b",
   "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
   "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
   "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -33,7 +33,7 @@
   "open_fatal": 4,
   "open_major": 19,
   "open_moderate": 0,
-  "novelty_iteration": 0,
+  "novelty_iteration": 1,
   "benchmark_score": 41,
   "benchmark_gate_passed": true,
   "consecutive_minor_only_rounds": 0,
@@ -41,5 +41,5 @@
   "session_seq": 2,
   "working_branch": "claude/wonderful-brahmagupta-lcob2c",
   "last_commit": null,
-  "updated_utc": "2026-12-01T21:35:20+00:00"
+  "updated_utc": "2026-12-01T21:48:35+00:00"
 }

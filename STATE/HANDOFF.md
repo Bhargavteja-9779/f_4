@@ -1,16 +1,14 @@
-# HANDOFF (updated 2026-11-30, after review batch 1)
+# HANDOFF (updated 2026-12-01, session 2)
 ## Where we are
-- manuscript-v1 (R1 topic: plant R-protein predictor re-evaluation, Frontiers in Plant Science) went through reviews R00-R04 (REVIEW/review_R0*.md; merged issues REVIEW/issues.csv: 3 FATAL, 22 MAJOR, 28 MODERATE, 22 MINOR).
-- Robust finding (all reviewers agree): released PRGminer calls 67/68 developmental receptors R (12/13 clusters 100%); generic negatives make the task solvable by architecture/length.
-- NOT robust (must be fixed/reframed): (1) pooled out-of-fold AUROC across fold models inflates/deflates cluster-CV tier AUROCs (R04-1) -> compute per fold; (2) labels: NOT qualifiers ignored, IEP used, dual-function receptors in positives, GO:0006952 unused, ZAR1/TMM errors (R01); (3) RQ4 pre-registered locked rule was met by ESM2-35M/BLAST (5 clusters) -> must be reported; (4) E3 underpowered (15 clusters) -> permutation null + MDE; (5) newer tools DREM (weights not public), R-Predictor, PRGdb 5.0 (462 refs downloaded to data/raw/prgdb/PRGdb5_ReferenceResistanceGenes.fasta.gz).
-## v2 status (2026-11-30)
-- Amendments A1-A3 in experiments/PREREGISTRATION.md (labels v2, no locked partition in v2, per-fold AUROC, nested 4-config tuning, DPC-CNN dropped, E3 permutation null, external = new PRGdb5 refs <40% id: 23 proteins; 85 at <90%).
-- Benchmark v2 built (src/rprot/build_sets.py; v1 copy in data/processed/v1/): P 471 (RefPlantNLR 415 + P_imm_exp 101 minus dups), N_dev 69, D_dual 17, N_gen 9567; matched LRR-RLK/RLP subset 26 immune vs 59 dev in 11 clusters.
-- Done: E1 v2 (results/runs_v2/E1; N_dev 68/69 called, D_dual 17/17), E4 v2 (results/runs_v2/E4; cytoplasmic kinases 476/511 called; other 674/27640), E2 v2 for pfam_rule, length_lr, blast_nn, esm8m_lr, esm35m_lr (results/runs_v2/E2), E3 v2 for length_lr, esm8m_lr, esm35m_lr (results/runs_v2/E3; ESM2-35M cluster30 0.779, null q95 0.79, p=0.048 uncorrected).
-- Running (background, restart with DONE-marker resume if killed): `PYTHONPATH=src python3 -m rprot.e2v2 rf_aacdpc svm_cksaap` and `PYTHONPATH=src python3 -m rprot.e3v2 rf_aacdpc svm_cksaap`; then `python3 -m rprot.e3v2 blast_nn`.
-## Next actions
-1. After runs: `python3 scripts/compute_statistics_v2.py`; external release (new script: score PRGminer + refit each method on all labelled data, score PRGdb5 new refs; log access); update make_tables/make_figures to statistics_v2.json.
-2. Rewrite manuscript_src.md (placeholders -> statistics_v2.json; render_manuscript must read statistics_v2.json): reframed title/abstract; per REVIEW/revision_plan_R1.md items 13-17 and 18-25; write REVIEW/response_R00..R04.md; verifier subagent closes issues.
-3. Review batch 2 (R05-R13) with fresh subagents; benchmark gate v2.
+- v2 manuscript under review cycle 2 (batch 2). Done in batch 2: R05 (data), R11 (final rejector: R11-1 FATAL thin contribution), R12 (integrity); verifier adjudicated batch 1 (REVIEW/verification_cycle1.md).
+- Session 2: environment "f_4" (personal cloud env) created with UniProt/EBI/PRGdb/HF hosts. Raw data re-downloaded (scripts/get_data_rprot.py; Pfam still downloading if not present).
+- Response to R11-1: label expansion checked and infeasible (DECISIONS 2026-12-01); amendment A7 = honest 12-test E3 family + drop-dominant-cluster criterion, and new E5 (src/rprot/e5.py): PRGminer on 6 reference proteomes, nearest characterised homolog class of every call.
+- E5 arabidopsis done (results/runs_v2/E5/arabidopsis): 1718 calls; 53% non-NLR receptor/kinase; among calls with a characterised homolog at >=40% id, 30% (26-34%) developmental-only.
+## Running / to (re)start if killed (all skip finished work)
+1. `PYTHONPATH=src python -m rprot.e3v2 esm8m_lr esm35m_lr svm_cksaap` (2000 perms; ~1h each)
+2. `PYTHONPATH=src python -m rprot.e5 rice tomato potato maize soybean`
+3. `PYTHONPATH=src python -c "from rprot import blast_prep; blast_prep.v2_allvsall()"` then `python -m rprot.e3v2 blast_nn rf_aacdpc` (rf ~3h)
+## Next
+- compute_statistics_v2.py: E3 Holm over 12 tests + A7 criterion; E5 block; tables/figures; manuscript (E5 Results subsection, R11-4/R12-1 external text fix, R11-3 permutation count); verifier; reviews R07, R10, R02b, R03b.
 ## HUMAN BLOCKERS
-- none
+- none (R00-2 author/affiliation placeholders are for the human authors at submission)
