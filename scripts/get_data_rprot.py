@@ -18,9 +18,10 @@ FILES = {
  "refplantnlr/RefPlantNLR_AA.fasta": ("https://zenodo.org/records/3936022/files/Supplemental_dataset_1_RefPlantNLR_v.20200528_415_AA.fasta?download=1", {}),
  "refplantnlr/Table_S1.xlsx": ("https://zenodo.org/records/3936022/files/Table_S1_RefPlantNLR_v.20200528_415_Description.xlsx?download=1", {}),
  "prgdb/ReferenceResistanceGenes.fasta.gz": ("https://prgdb.org/prgdb4/ReferenceResistanceGenes.fasta.gz", {}),
+ "prgdb/PRGdb5_ReferenceResistanceGenes.fasta.gz": ("https://prgdb.org/prgdb5/ReferenceResistanceGenes.fasta.gz", {}),
  "pfam/Pfam-A.hmm.gz": ("https://ftp.ebi.ac.uk/pub/databases/Pfam/releases/Pfam39.0/Pfam-A.hmm.gz", {}),
 }
-VERSIONED = {"pfam/Pfam-A.hmm.gz", "refplantnlr/RefPlantNLR_AA.fasta", "refplantnlr/Table_S1.xlsx", "prgdb/ReferenceResistanceGenes.fasta.gz"}
+VERSIONED = {"pfam/Pfam-A.hmm.gz", "refplantnlr/RefPlantNLR_AA.fasta", "refplantnlr/Table_S1.xlsx", "prgdb/ReferenceResistanceGenes.fasta.gz", "prgdb/PRGdb5_ReferenceResistanceGenes.fasta.gz"}
 PRGMINER = ("https://github.com/usubioinfo/PRGminer", "15322bf61fc08bc8efcc534a60fc4f134f00981b")
 def sha(p):
     h = hashlib.sha256(); f = open(p, "rb")

@@ -1,0 +1,52 @@
+{
+ "PRGdb4_reference": {
+  "id95_cov80": {
+   "P_imm_exp": 25,
+   "D_dual": 1
+  },
+  "id95_cov80_Ndev_ids": [],
+  "id90_cov80": {
+   "P_imm_exp": 28,
+   "D_dual": 1
+  },
+  "id90_cov80_Ndev_ids": [],
+  "id70_cov80": {
+   "P_imm_exp": 29,
+   "D_dual": 3,
+   "N_dev": 2
+  },
+  "id70_cov80_Ndev_ids": [
+   "Q94AG2",
+   "Q9XIC7"
+  ]
+ },
+ "PRGdb5_reference": {
+  "id95_cov80": {
+   "P_imm_exp": 65,
+   "D_dual": 5
+  },
+  "id95_cov80_Ndev_ids": [],
+  "id90_cov80": {
+   "P_imm_exp": 68,
+   "D_dual": 5
+  },
+  "id90_cov80_Ndev_ids": [],
+  "id70_cov80": {
+   "P_imm_exp": 70,
+   "D_dual": 7,
+   "N_dev": 4
+  },
+  "id70_cov80_Ndev_ids": [
+   "Q94AG2",
+   "Q9LJS2",
+   "Q9SHI3",
+   "Q9XIC7"
+  ]
+ },
+ "n": {
+  "P_imm_exp": 101,
+  "N_dev": 69,
+  "D_dual": 17
+ },
+ "note": "R11-9: membership of labelled receptors in PRGdb reference sets (BLASTp, e<=1e-10, query coverage >=80%)."
+}
