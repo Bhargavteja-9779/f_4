@@ -19,7 +19,7 @@
     "H",
     "K.3"
   ],
-  "next_action": "Wait for E3 A6 reruns (esm8m, esm35m, svm running; then blast_nn after v2 all-vs-all, then rf) and E5 crops (running); then compute_statistics_v2 (+E5, 12-test Holm, A7 criterion), tables/figures, manuscript update; then reviews R07, R10, R02b, R03b",
+  "next_action": "Restart killed runs (all resume, skipping DONE/results.json): (1) PYTHONPATH=src python -m rprot.e3v2 esm8m_lr esm35m_lr svm_cksaap rf_aacdpc; (2) E3_DROP_DOMINANT=1 PYTHONPATH=src python -m rprot.e3v2 esm8m_lr esm35m_lr svm_cksaap rf_aacdpc; (3) PYTHONPATH=src python -m rprot.e5 potato maize soybean. Then compute_statistics_v2, make_tables, make_figures, render_manuscript (abstract+title rewrite with E5), check_numbers, style_lint; verifier on batch-2 issues; reviews R07, R10, R02b, R03b.",
   "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
   "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
   "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -41,5 +41,5 @@
   "session_seq": 2,
   "working_branch": "claude/wonderful-brahmagupta-lcob2c",
   "last_commit": null,
-  "updated_utc": "2026-12-01T21:53:44+00:00"
+  "updated_utc": "2026-12-01T22:04:47+00:00"
 }
