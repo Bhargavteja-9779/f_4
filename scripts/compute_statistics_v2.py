@@ -121,6 +121,17 @@ E5 = {}
 for f in sorted(glob.glob("results/runs_v2/E5/*/summary.json")):
     if os.path.exists(os.path.join(os.path.dirname(f), "DONE")): E5[f.split("/")[-2]] = json.load(open(f))
 if E5:
+    from statsmodels.stats.proportion import proportion_confint
+    RLK = ["LRR-RLK", "LRR-RLP", "LysM-RLK", "LysM-RLP", "Lectin-RLK", "other-ectodomain-RLK"]
+    for k in E5:   # among PRGminer calls with a cell-surface receptor architecture (not NLR): nearest characterised homolog at >=40%
+        c = pd.read_csv(f"results/runs_v2/E5/{k}/calls_and_receptors.csv.gz"); c = c[c.prg_call_R & c.arch.isin(RLK)]
+        h = c[c.nn40_label != "none"]; dev = int((h.nn40_label == "N_dev").sum()); imm = int(h.nn40_label.isin(["P_imm_exp", "P_refplantnlr"]).sum())
+        lo, hi = proportion_confint(dev, len(h), method="wilson") if len(h) else (float("nan"), float("nan"))
+        from sklearn.metrics import roc_auc_score
+        hh = h[h.nn40_label.isin(["N_dev", "P_imm_exp", "P_refplantnlr"])]
+        E5[k]["surface_score_auroc_imm_vs_dev"] = float(roc_auc_score(hh.nn40_label != "N_dev", hh.prg_p_R)) if hh.nn40_label.nunique() > 1 and (hh.nn40_label == "N_dev").any() else None
+        E5[k]["surface"] = dict(n_called=int(len(c)), n_with_homolog=int(len(h)), n_dev=dev, n_imm=imm, n_dual=int((h.nn40_label == "D_dual").sum()),
+                                frac_dev=dev / len(h) if len(h) else None, frac_dev_ci=[lo, hi])
     R["E5"] = dict(species=E5)
     crops = [k for k in E5 if k != "arabidopsis"]
     R["E5"]["n_species"] = len(E5); R["E5"]["n_crops"] = len(crops)
@@ -129,6 +140,10 @@ if E5:
     for T in (30, 40, 60):
         vals = [E5[k][f"id{T}"]["frac_dev_among_homolog"] for k in crops if E5[k][f"id{T}"]["frac_dev_among_homolog"] is not None] or [0.0]
         R["E5"][f"frac_dev_id{T}_crop_range"] = [min(vals), max(vals)]
+    vals = [E5[k]["surface"]["frac_dev"] for k in crops if E5[k]["surface"]["frac_dev"] is not None] or [0.0]
+    R["E5"]["surface_frac_dev_crop_range"] = [min(vals), max(vals)]
+    vals = [E5[k]["surface_score_auroc_imm_vs_dev"] for k in E5 if E5[k]["surface_score_auroc_imm_vs_dev"] is not None] or [0.0]
+    R["E5"]["score_auroc_range"] = [min(vals), max(vals)]
     R["E5"]["n_called_total_crops"] = int(sum(E5[k]["n_called"] for k in crops))
     lab = pd.read_csv("data/processed/rprot_proteins.tsv", sep="\t").label
     R["E5"]["n_ref_imm"] = int(lab.isin(["P_imm_exp", "P_refplantnlr"]).sum()); R["E5"]["n_ref_dev"] = int((lab == "N_dev").sum()); R["E5"]["n_ref_dual"] = int((lab == "D_dual").sum())
