@@ -17,9 +17,10 @@ def test_cluster_boot_perfect():
 
 @pytest.mark.skipif(not os.path.exists(os.path.join(os.path.dirname(__file__), "..", "data", "processed", "rprot_proteins.tsv")), reason="benchmark not built")
 def test_folds_cluster_disjoint_and_lock():
-    from rprot import sets, e2_cv
-    b = sets.load_benchmark(); d = b[~b.locked].reset_index(drop=True)
-    assert not set(d.clu30) & set(b[b.locked].clu30)               # locked clusters never in development
-    f = e2_cv.folds(d, "cluster30", 0)
-    for k in range(5): assert not set(d.clu30[f == k]) & set(d.clu30[f != k])   # cluster-disjoint folds
-    assert d.N_gen_len.sum() > 0 and (d.grp[d.N_gen_len] == "N_gen").all()
+    """Benchmark v2 (amendment A1): no locked partition; cluster30 outer folds must be cluster-disjoint."""
+    from rprot import sets, e2v2
+    b = sets.load_benchmark(); assert not b.locked.any()
+    f = e2v2.folds(b, "cluster30", 0)
+    for k in range(5): assert not set(b.clu30[f == k]) & set(b.clu30[f != k])   # cluster-disjoint folds
+    assert b.N_gen_len.sum() > 0 and (b.grp[b.N_gen_len] == "N_gen").all()
+    assert set(b.grp) <= {"P", "N_gen", "N_dev", "D_dual"}
