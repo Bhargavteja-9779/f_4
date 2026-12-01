@@ -1,0 +1,89 @@
+{
+ "n_called": 4766,
+ "calls_by_arch": {
+  "none": 3619,
+  "cytoplasmic-kinase": 530,
+  "LRR-RLK": 222,
+  "NLR": 186,
+  "Lectin-RLK": 75,
+  "LRR-RLP": 67,
+  "other-ectodomain-RLK": 43,
+  "TIR-only": 13,
+  "LysM-RLK": 7,
+  "LysM-RLP": 4
+ },
+ "arch_counts": {
+  "none": 33212,
+  "cytoplasmic-kinase": 552,
+  "NLR": 222,
+  "LRR-RLK": 222,
+  "Lectin-RLK": 75,
+  "LRR-RLP": 68,
+  "other-ectodomain-RLK": 43,
+  "LysM-RLP": 15,
+  "TIR-only": 13,
+  "LysM-RLK": 7
+ },
+ "frac_calls_nonNLR_receptor_or_kinase": 0.1989089383130508,
+ "frac_calls_nonNLR_receptor_or_kinase_ci": [
+  0.18782054505965984,
+  0.21048230739833673
+ ],
+ "frac_calls_NLR": 0.039026437263953,
+ "frac_calls_none": 0.7593369702056232,
+ "id30": {
+  "n_with_homolog": 742,
+  "frac_with_homolog": 0.1556861099454469,
+  "n_dev": 245,
+  "n_imm": 428,
+  "n_dual": 69,
+  "frac_dev_among_homolog": 0.330188679245283,
+  "frac_dev_ci": [
+   0.29730131092892664,
+   0.36482527506368356
+  ],
+  "frac_imm_among_homolog": 0.5768194070080862,
+  "ratio_dev_per_imm": 0.572429906542056,
+  "nlr_rule_n": 222,
+  "nlr_rule_dev": 0
+ },
+ "id40": {
+  "n_with_homolog": 402,
+  "frac_with_homolog": 0.0843474611833823,
+  "n_dev": 112,
+  "n_imm": 252,
+  "n_dual": 38,
+  "frac_dev_among_homolog": 0.27860696517412936,
+  "frac_dev_ci": [
+   0.2370356267755193,
+   0.3243694585569711
+  ],
+  "frac_imm_among_homolog": 0.6268656716417911,
+  "ratio_dev_per_imm": 0.4444444444444444,
+  "nlr_rule_n": 222,
+  "nlr_rule_dev": 0
+ },
+ "id60": {
+  "n_with_homolog": 152,
+  "frac_with_homolog": 0.03189257238774654,
+  "n_dev": 40,
+  "n_imm": 99,
+  "n_dual": 13,
+  "frac_dev_among_homolog": 0.2631578947368421,
+  "frac_dev_ci": [
+   0.19961429964106747,
+   0.3383777048945116
+  ],
+  "frac_imm_among_homolog": 0.6513157894736842,
+  "ratio_dev_per_imm": 0.40404040404040403,
+  "nlr_rule_n": 222,
+  "nlr_rule_dev": 0
+ },
+ "species": "tomato",
+ "proteome": "UP000004994",
+ "taxon": 4081,
+ "n_proteins": 34429,
+ "fasta_sha256": "fc450eeb076e9716d49c3a226f6ba0be3d944974822ce86f1d594c03f1d130e6",
+ "prgminer_commit": "15322bf61fc08bc8efcc534a60fc4f134f00981b",
+ "prgminer_seconds": 409.0
+}
