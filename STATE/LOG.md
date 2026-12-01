@@ -15,3 +15,4 @@
 - 2026-12-01T22:04Z [stop] runs killed on user request (account switch); progress committed; restart commands in HANDOFF.
 - 2026-12-01T22:22Z [resume] session 3: C.0 ff-merged wonderful-brahmagupta-lcob2c into claude/upbeat-allen-bmwqow; new personal env f_4 created (data hosts) in this account.
 - 2026-12-01T23:38Z [E5] potato, maize, soybean done (results/runs_v2/E5/*/DONE). v2 BLAST all-vs-all rebuilt. HF weights now on us.aws.cdn.hf.co -> host added to env f_4.
+- 2026-12-01T23:43Z [J.rev] abstract: E5 sentence added; E3 sentence and Conclusion aligned with pre-specified A7 verdict (BLAST meets A7) + S-A8 refit (0.62, p 0.26); abstract 344 words.
