@@ -1,4 +1,4 @@
-Altschul S (1997). Gapped BLAST and PSI-BLAST: a new generation of protein database search programs. *Nucleic Acids Research* 25, 3389-3402. doi: 10.1093/nar/25.17.3389
+Altschul SF, Madden TL, Schäffer AA, Zhang J, Zhang Z, Miller W, et al. (1997). Gapped BLAST and PSI-BLAST: a new generation of protein database search programs. *Nucleic Acids Research* 25, 3389-3402. doi: 10.1093/nar/25.17.3389
 
 Andolfo G, Dohm JC, Himmelbauer H (2022). Prediction of NB‐LRR resistance genes based on full‐length sequence homology. *Plant Journal* 110, 1592-1602. doi: 10.1111/tpj.15756
 
@@ -10,7 +10,7 @@ Brabham HJ, Hernández-Pinzón I, Yanagihara C, Ishikawa N, Komori T, Matny ON, 
 
 Calle García J, Guadagno A, Paytuvi-Gallart A, Saera-Vila A, Amoroso CG, D’Esposito D, et al. (2021). PRGdb 4.0: an updated database dedicated to genes involved in plant disease resistance process. *Nucleic Acids Research* 50, D1483-D1490. doi: 10.1093/nar/gkab1087
 
-Cesari S, Bernoux M, Moncuquet P, Kroj T, Dodds PN (2014). A novel conserved mechanism for plant NLR protein pairs: the â€œintegrated decoyâ€ hypothesis. *Frontiers in Plant Science* 5. doi: 10.3389/fpls.2014.00606
+Cesari S, Bernoux M, Moncuquet P, Kroj T, Dodds PN (2014). A novel conserved mechanism for plant NLR protein pairs: the “integrated decoy” hypothesis. *Frontiers in Plant Science* 5. doi: 10.3389/fpls.2014.00606
 
 Chen K, Kurgan LA, Ruan J (2007). Prediction of flexible/rigid regions from protein sequences using k-spaced amino acid pairs. *BMC Structural Biology* 7, 25. doi: 10.1186/1472-6807-7-25
 
@@ -20,7 +20,7 @@ Clark SE, Williams RW, Meyerowitz EM (1997). CLAVATA1Gene Encodes a Putative Rec
 
 Contreras MP, Lüdke D, Pai H, Toghani A, Kamoun S (2023). NLR receptors in plant immunity: making sense of the alphabet soup. *EMBO Reports* 24, EMBR202357495. doi: 10.15252/embr.202357495
 
-Dublino R, Carandente V, Sperlì G, Ercolano M (2026a). DREM: integrating resistance and domain probabilities to prioritize plant immune receptors. **. doi: 10.64898/2026.10.21.760626
+Dublino R, Carandente V, Sperlì G, Ercolano M (2026a). DREM: integrating resistance and domain probabilities to prioritize plant immune receptors. *bioRxiv [preprint]*. doi: 10.64898/2026.10.21.760626
 
 Dublino R, Paytuví-Gallart A, Martínez MR, Vigilante F, Carandente V, Sperlì G, et al. (2026b). PRGdb 5.0: a multi-layered resource for plant resistance gene discovery and exploration. *Nucleic Acids Research*, gkag1217. doi: 10.1093/nar/gkag1217
 
@@ -34,13 +34,13 @@ Geirhos R, Jacobsen JH, Michaelis C, Zemel R, Brendel W, Bethge M, et al. (2020)
 
 Gene Ontology Consortium, Aleksander SA, Balhoff J, Carbon S, Cherry JM, Drabkin HJ, et al. (2023). Gene Ontology knowledgebase in 2023. *GENETICS* 224, iyad031. doi: 10.1093/genetics/iyad031
 
-Gómez-Gómez L, Boller T (2000). FLS2. *Molecular Cell* 5, 1003-1011. doi: 10.1016/S1097-2765(00)80265-8
+Gómez-Gómez L, Boller T (2000). FLS2: an LRR receptor-like kinase involved in the perception of the bacterial elicitor flagellin in Arabidopsis. *Molecular Cell* 5, 1003-1011. doi: 10.1016/S1097-2765(00)80265-8
 
 Holm S. (1979) A simple sequentially rejective multiple test procedure. Scandinavian Journal of Statistics 6(2):65-70. https://www.jstor.org/stable/4615733
 
 Joeres R, Blumenthal DB, Kalinina OV (2025). Data splitting to avoid information leakage with DataSAIL. *Nature Communications* 16, 3337. doi: 10.1038/s41467-025-58606-8
 
-Jones JDG, Dangl JL (2006). plant immune system. *Nature* 444, 323-329. doi: 10.1038/nature05286
+Jones JDG, Dangl JL (2006). The plant immune system. *Nature* 444, 323-329. doi: 10.1038/nature05286
 
 Jupe F, Witek K, Verweij W, Śliwka J, Pritchard L, Etherington GJ, et al. (2013). Resistance gene enrichment sequencing (RenSeq) enables reannotation of the NB‐LRR gene family from sequenced plant genomes and rapid mapping of resistance loci in segregating populations. *Plant Journal* 76, 530-544. doi: 10.1111/tpj.12307
 
@@ -72,7 +72,7 @@ Paysan-Lafosse T, Andreeva A, Blum M, Chuguransky SR, Grego T, Pinto BL, et al. 
 
 Pedregosa F, Varoquaux G, Gramfort A, Michel V, Thirion B, Grisel O, et al. (2011). Scikit-learn: machine learning in Python. *Journal of Machine Learning Research* 12, 2825-2830. https://jmlr.org/papers/v12/pedregosa11a.html
 
-Rafailidis N, Hallee L, Peleg T, Horger C, Haviland L, Gleghorn JP (2026). Protify: A Benchmarking Platform Revealing Task Dependence and Homology Leakage in Protein Language Model Evaluation. **. doi: 10.64898/2026.11.04.764373
+Rafailidis N, Hallee L, Peleg T, Horger C, Haviland L, Gleghorn JP (2026). Protify: A Benchmarking Platform Revealing Task Dependence and Homology Leakage in Protein Language Model Evaluation. *bioRxiv [preprint]*. doi: 10.64898/2026.11.04.764373
 
 Sarris PF, Cevik V, Dagdas G, Jones JDG, Krasileva KV (2016). Comparative analysis of plant immune receptor architectures uncovers host proteins likely targeted by pathogens. *BMC Biology* 14, 8. doi: 10.1186/s12915-016-0228-7
 
@@ -82,8 +82,7 @@ Shpak ED (2013). Diverse Roles of ERECTA Family Genes in Plant Development. *Jou
 
 Smith M, Jones JT, Hein I (2025). Resistify: A Novel NLR Classifier That Reveals Helitron-Associated NLR Expansion in Solanaceae. *Bioinformatics and Biology Insights* 19, 11779322241308944. doi: 10.1177/11779322241308944
 
-Song WY, Wang GL, Chen LL, Kim HS, Pi LY, Holsten T, et al. (1995). A Receptor Kinase-Like Protein Encoded by the Rice Disease Resistance Gene,
-                    Xa21. *Science* 270, 1804-1806. doi: 10.1126/science.270.5243.1804
+Song WY, Wang GL, Chen LL, Kim HS, Pi LY, Holsten T, et al. (1995). A receptor kinase-like protein encoded by the rice disease resistance gene, Xa21. *Science* 270, 1804-1806. doi: 10.1126/science.270.5243.1804
 
 Steinegger M, Söding J (2017). MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets. *Nature Biotechnology* 35, 1026-1028. doi: 10.1038/nbt.3988
 

@@ -20,6 +20,15 @@ def meta(doi):
         time.sleep(1)
     keep = {k: m.get(k) for k in ["author", "title", "container-title", "issued", "volume", "issue", "page", "article-number"]}
     cache[doi] = keep; json.dump(cache, open(C, "w"), indent=0); return keep
+# Manual corrections of Crossref metadata defects, checked against the publisher pages (R11-15, R00-10)
+FIX_TITLE = {"10.1038/nature05286": "The plant immune system",
+             "10.1016/S1097-2765(00)80265-8": "FLS2: an LRR receptor-like kinase involved in the perception of the bacterial elicitor flagellin in Arabidopsis",
+             "10.1126/science.270.5243.1804": "A receptor kinase-like protein encoded by the rice disease resistance gene, Xa21"}
+FIX_AUTHORS = {"10.1093/nar/25.17.3389": "Altschul SF, Madden TL, Schäffer AA, Zhang J, Zhang Z, Miller W, et al."}
+PREPRINT = {"10.64898/2026.10.21.760626": "bioRxiv [preprint]", "10.64898/2026.11.04.764373": "bioRxiv [preprint]"}
+def _moji(t):
+    for a, b in (("â€œ", "“"), ("â€\x9d", "”"), ("â€", "”"), ("â€™", "’"), ("â€“", "–")): t = t.replace(a, b)
+    return t
 def strip(s): return re.sub(r"^The ", "", re.sub(r"<[^>]+>", "", unicodedata.normalize("NFKC", s or "")).strip())
 def fmt(m, doi):
     au = m.get("author") or []
@@ -27,7 +36,9 @@ def fmt(m, doi):
     names = [f"{strip(a.get('family') or a.get('name'))} {''.join(p[0] for p in re.split(r'[ .-]+', strip(a.get('given',''))) if p)}".strip() for a in au]
     who = ", ".join(names[:6]) + (", et al." if len(names) > 6 else "")
     y = (m.get("issued") or {}).get("date-parts", [[None]])[0][0]
-    t = strip((m.get("title") or [""])[0]).rstrip("."); j = strip((m.get("container-title") or [""])[0])
+    t = " ".join(_moji(strip((m.get("title") or [""])[0])).split()).rstrip("."); j = strip((m.get("container-title") or [""])[0])
+    t = FIX_TITLE.get(doi, t); j = PREPRINT.get(doi, j) or j
+    if doi in FIX_AUTHORS: who = FIX_AUTHORS[doi]
     vol = m.get("volume") or ""; pg = m.get("page") or m.get("article-number") or ""
     tail = f" {vol}" if vol else ""; tail += f", {pg}" if pg else ""
     return f"{who} ({y}). {t}. *{j}*{tail}. doi: {doi}", (strip(au[0].get("family") or au[0].get("name")) if au else ""), y
