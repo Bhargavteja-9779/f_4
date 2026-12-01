@@ -91,9 +91,17 @@ for t in T:
 if os.path.exists("results/runs_v2/E3/subset.json"):
     R["E3"] = dict(subset=json.load(open("results/runs_v2/E3/subset.json")), methods={})
     for f in glob.glob("results/runs_v2/E3/*/results.json"): R["E3"]["methods"][f.split("/")[-2]] = json.load(open(f))
-    pv = {m: v["cluster30"]["p_perm_seed0"] for m, v in R["E3"]["methods"].items()}
+    # amendment A7: one Holm family over every E3 test run (methods x protocols)
+    pv = {(m, pr): v[pr]["p_perm_seed0"] for m, v in R["E3"]["methods"].items() for pr in ("cluster30", "random") if pr in v}
     adj = stats.holm(pv) if pv else {}
-    for m in pv: R["E3"]["methods"][m]["cluster30"]["p_perm_holm"] = adj[m]
+    for (m, pr), a in adj.items():
+        v = R["E3"]["methods"][m][pr]; v["p_perm_holm"] = a
+        dd = v.get("drop_dominant")
+        v["a7_robust"] = bool(a < 0.05 and dd is not None and dd > v["null_q95"])   # A7 criterion
+    R["E3"]["holm_family_size"] = len(pv)
+    R["E3"]["n_robust"] = int(sum(R["E3"]["methods"][m][pr].get("a7_robust", False) for (m, pr) in pv))
+    R["E3"]["min_detectable_range"] = [min(v["cluster30"]["null_q95"] for v in R["E3"]["methods"].values()),
+                                       max(v["cluster30"]["null_q95"] for v in R["E3"]["methods"].values())]
 # ---------------- E4 v2
 a4 = pd.read_csv("results/runs_v2/E4/arabidopsis_v2.csv.gz"); rec = a4.arch.isin(["NLR", "LRR-RLK", "LysM-RLK", "Lectin-RLK", "other-ectodomain-RLK", "LRR-RLP", "LysM-RLP", "TIR-only"])
 R["E4"] = dict(n_genes=len(a4), n_called=int(a4.prg_call_R.sum()), n_receptor=int(rec.sum()), n_receptor_called=int((rec & a4.prg_call_R).sum()),
@@ -101,6 +109,28 @@ R["E4"] = dict(n_genes=len(a4), n_called=int(a4.prg_call_R.sum()), n_receptor=in
                n_other=int((a4.arch == "none").sum()), n_other_called=int(((a4.arch == "none") & a4.prg_call_R).sum()),
                called_frac_by_arch=a4.groupby("arch").prg_call_R.mean().round(4).to_dict(), calls_by_arch=a4[a4.prg_call_R].arch.value_counts().to_dict(), arch_counts=a4.arch.value_counts().to_dict())
 R["E4"]["frac_calls_other"] = R["E4"]["n_other_called"] / R["E4"]["n_called"]; R["E4"]["frac_other_called"] = R["E4"]["n_other_called"] / R["E4"]["n_other"]
+# ---------------- E5 (amendment A7): crop proteomes
+E5 = {}
+for f in sorted(glob.glob("results/runs_v2/E5/*/summary.json")):
+    if os.path.exists(os.path.join(os.path.dirname(f), "DONE")): E5[f.split("/")[-2]] = json.load(open(f))
+if E5:
+    R["E5"] = dict(species=E5)
+    crops = [k for k in E5 if k != "arabidopsis"]
+    R["E5"]["n_species"] = len(E5); R["E5"]["n_crops"] = len(crops)
+    for key in ("frac_calls_nonNLR_receptor_or_kinase", "frac_calls_NLR", "frac_calls_none"):
+        vals = [E5[k][key] for k in crops] or [0.0]; R["E5"][key + "_crop_range"] = [min(vals), max(vals)]
+    for T in (30, 40, 60):
+        vals = [E5[k][f"id{T}"]["frac_dev_among_homolog"] for k in crops if E5[k][f"id{T}"]["frac_dev_among_homolog"] is not None] or [0.0]
+        R["E5"][f"frac_dev_id{T}_crop_range"] = [min(vals), max(vals)]
+    R["E5"]["n_called_total_crops"] = int(sum(E5[k]["n_called"] for k in crops))
+    lab = pd.read_csv("data/processed/rprot_proteins.tsv", sep="\t").label
+    R["E5"]["n_ref_imm"] = int(lab.isin(["P_imm_exp", "P_refplantnlr"]).sum()); R["E5"]["n_ref_dev"] = int((lab == "N_dev").sum()); R["E5"]["n_ref_dual"] = int((lab == "D_dual").sum())
+    R["E5"]["nlr_rule_dev_total"] = int(sum(E5[k]["id40"]["nlr_rule_dev"] for k in E5))
+# ---------------- R11-9 audit: labelled receptors in PRGdb reference sets
+if os.path.exists("results/audit/ndev_in_prgdb.json"):
+    a = json.load(open("results/audit/ndev_in_prgdb.json"))
+    R["audit_prgdb"] = dict(ndev_in_prgdb4_id90=a["PRGdb4_reference"]["id90_cov80"].get("N_dev", 0), ndev_in_prgdb5_id90=a["PRGdb5_reference"]["id90_cov80"].get("N_dev", 0),
+                            ndev_in_prgdb5_id70=a["PRGdb5_reference"]["id70_cov80"].get("N_dev", 0), n_dev=a["n"]["N_dev"])
 # ---------------- external (release only)
 if os.path.exists("results/release_v2/external_metrics.json"): R["external"] = json.load(open("results/release_v2/external_metrics.json"))
 R["n_test_access"] = int(len(pd.read_csv("results/test_access_log.csv"))) if os.path.exists("results/test_access_log.csv") else 0
