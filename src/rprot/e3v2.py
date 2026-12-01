@@ -7,8 +7,11 @@ from sklearn.metrics import roc_auc_score
 from rprot import sets, e2_cv, e2v2, models
 OUT = os.path.join(sets.ROOT, "results", "runs_v2", "E3")
 METHODS = ["length_lr", "rf_aacdpc", "svm_cksaap", "esm8m_lr", "esm35m_lr", "blast_nn"]
+DROP_DOMINANT = os.environ.get("E3_DROP_DOMINANT") == "1"   # amendment A8 sensitivity: refit without the largest clu30 cluster
 def subset():
-    d = sets.load_benchmark(); s = d[d.matched_sub].reset_index(drop=True); s["y"] = (s.grp == "P").astype(int); return s
+    d = sets.load_benchmark(); s = d[d.matched_sub].reset_index(drop=True); s["y"] = (s.grp == "P").astype(int)
+    if DROP_DOMINANT: s = s[s.clu30 != s.clu30.value_counts().idxmax()].reset_index(drop=True)
+    return s
 def folds(s, protocol, seed, k=5):
     from sklearn.model_selection import StratifiedKFold, StratifiedGroupKFold
     sp = StratifiedKFold(k, shuffle=True, random_state=seed).split(s, s.y) if protocol == "random" else StratifiedGroupKFold(k, shuffle=True, random_state=seed).split(s, s.y, groups=s.clu30)
@@ -42,13 +45,13 @@ def cv_scores(method, s, X, y, protocol, seed, tune=True):
 def run(methods=METHODS, n_perm=2000):
     s = subset(); os.makedirs(OUT, exist_ok=True)
     meta = dict(n_pos=int(s.y.sum()), n_neg=int((1 - s.y).sum()), n_clusters=int(s.clu30.nunique()), by_arch=pd.crosstab(s.arch, s.label).to_dict())
-    json.dump(meta, open(os.path.join(OUT, "subset.json"), "w"), indent=1)
+    json.dump(meta, open(os.path.join(OUT, "subset_dropdom.json" if DROP_DOMINANT else "subset.json"), "w"), indent=1)
     rng = np.random.default_rng(sets.SEED)
     if "blast_nn" in methods:   # restrict the all-vs-all table to the E3 subset once (speed)
         t = e2_cv.blast_table(); ids = set(s.id); e2_cv._BL = t[t.q.isin(ids) & t.s.isin(ids)].copy()
     for method in methods:
         X = e2_cv.feats(s, method); od = os.path.join(OUT, method); os.makedirs(od, exist_ok=True)
-        res_p = os.path.join(od, "results.json")
+        res_p = os.path.join(od, "results_dropdom.json" if DROP_DOMINANT else "results.json")
         if os.path.exists(res_p): continue
         R = {}
         for protocol in ("cluster30", "random"):
@@ -56,7 +59,7 @@ def run(methods=METHODS, n_perm=2000):
             for seed in range(10):
                 sc, f = cv_scores(method, s, X, s.y.values, protocol, seed); aucs.append(fold_auc(s.y.values, sc, f)); preds.append(sc)
             R[protocol] = dict(fold_auroc_mean=float(np.nanmean(aucs)), fold_auroc_sd=float(np.nanstd(aucs, ddof=1)), obs_seed0=float(aucs[0]), per_seed=[float(a) for a in aucs])
-            pd.DataFrame({"id": s.id, "y": s.y, **{f"seed{i}": p for i, p in enumerate(preds)}}).to_csv(os.path.join(od, f"predictions_{protocol}.csv.gz"), index=False)
+            pd.DataFrame({"id": s.id, "y": s.y, **{f"seed{i}": p for i, p in enumerate(preds)}}).to_csv(os.path.join(od, f"predictions_{protocol}{'_dropdom' if DROP_DOMINANT else ''}.csv.gz"), index=False)
             # permutation null (seed-0 split, labels permuted within subclass, no inner tuning for speed: first grid config)
             null = []
             for b in range(n_perm):
