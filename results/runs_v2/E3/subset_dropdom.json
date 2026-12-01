@@ -1,0 +1,15 @@
+{
+ "n_pos": 13,
+ "n_neg": 24,
+ "n_clusters": 10,
+ "by_arch": {
+  "N_dev": {
+   "LRR-RLK": 20,
+   "LRR-RLP": 4
+  },
+  "P_imm_exp": {
+   "LRR-RLK": 6,
+   "LRR-RLP": 7
+  }
+ }
+}

@@ -102,6 +102,13 @@ if os.path.exists("results/runs_v2/E3/subset.json"):
     R["E3"]["n_robust"] = int(sum(R["E3"]["methods"][m][pr].get("a7_robust", False) for (m, pr) in pv))
     R["E3"]["min_detectable_range"] = [min(v["cluster30"]["null_q95"] for v in R["E3"]["methods"].values()),
                                        max(v["cluster30"]["null_q95"] for v in R["E3"]["methods"].values())]
+# ---------------- S-A8: refit without the dominant cluster (sensitivity)
+if os.path.exists("results/runs_v2/E3/subset_dropdom.json"):
+    D = dict(subset=json.load(open("results/runs_v2/E3/subset_dropdom.json")), methods={})
+    for f in glob.glob("results/runs_v2/E3/*/results_dropdom.json"): D["methods"][f.split("/")[-2]] = json.load(open(f))
+    pv = {(m, pr): v[pr]["p_perm_seed0"] for m, v in D["methods"].items() for pr in ("cluster30", "random") if pr in v}
+    for (m, pr), a in (stats.holm(pv) if pv else {}).items(): D["methods"][m][pr]["p_perm_holm"] = a
+    D["holm_family_size"] = len(pv); R["E3_dropdom"] = D
 # ---------------- E4 v2
 a4 = pd.read_csv("results/runs_v2/E4/arabidopsis_v2.csv.gz"); rec = a4.arch.isin(["NLR", "LRR-RLK", "LysM-RLK", "Lectin-RLK", "other-ectodomain-RLK", "LRR-RLP", "LysM-RLP", "TIR-only"])
 R["E4"] = dict(n_genes=len(a4), n_called=int(a4.prg_call_R.sum()), n_receptor=int(rec.sum()), n_receptor_called=int((rec & a4.prg_call_R).sum()),
