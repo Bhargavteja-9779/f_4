@@ -158,6 +158,8 @@ REFERENCES_PLACEHOLDER
 
 **Figure 6.** Released PRGminer applied to the Arabidopsis thaliana proteome ({{E4.n_genes|int}} genes, longest isoform). (A) Fraction of proteins called R in each architecture class, with called/total. (B) Number of R calls per class; proteins with neither receptor nor kinase architecture make up {{E4.frac_calls_other|pct0}} of all calls.
 
+**Figure 7.** Released PRGminer applied to the reference proteomes of Arabidopsis thaliana and five crops (UniProt reference proteomes, one protein per gene where UniProt provides it). (A) Architecture of the proteins called R; the number of calls per species is given in brackets. (B) Among calls whose highest-scoring BLASTp hit at or above the stated identity (and at least 50% query and subject coverage) is an experimentally characterised receptor, the share whose nearest characterised homolog is a developmental-only receptor, at 30%, 40% (primary, pre-registered) and 60% minimum identity; bars are 95% Wilson intervals. The characterised set holds {{E5.n_ref_imm|int}} immune, {{E5.n_ref_dev|int}} developmental and {{E5.n_ref_dual|int}} dual-function receptors, so the developmental shares are conservative.
+
 ## Tables
 
 **Table 1.** Benchmark composition: number of proteins, median length, number of 30%-identity clusters and receptor-architecture classes per set.
@@ -169,3 +171,5 @@ REFERENCES_PLACEHOLDER
 **Table 4.** Immune versus developmental LRR receptors trained on that contrast: observed AUROC (mean over ten seeds), label-permutation null mean and 95th percentile, and permutation p-value, by protocol.
 
 **Table 5.** External PRGdb 5.0 reference R genes (<40% identity): released PRGminer call rate and, for each retrained predictor, sensitivity at the threshold giving 95% specificity on held-out generic proteins.
+
+**Table 6.** Released PRGminer on six plant proteomes: proteome identifier, number of proteins and of R calls, architecture of the calls, number of calls with a characterised homolog (40% identity, 50% coverage) and how many of those are nearest a developmental, immune or dual-function receptor, with the developmental share (95% Wilson interval) and its value at 30% and 60% identity.

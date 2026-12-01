@@ -76,14 +76,14 @@ if "E5" in S:
     for key, lab, col in cats:
         v = np.array([E[k][key] for k in order]); ax1.barh(range(len(order)), v, left=left, color=col, label=lab); left += v
     other = 1 - left; ax1.barh(range(len(order)), other, left=left, color="#DDDDDD", label="TIR-only / other")
-    ax1.set_yticks(range(len(order))); ax1.set_yticklabels([f"{k} ({E[k]['n_called']:,})" for k in order]); ax1.set_xlim(0, 1); ax1.set_xlabel("Fraction of PRGminer R calls")
+    ax1.set_yticks(range(len(order))); ax1.set_yticklabels([f"{k.capitalize()} ({E[k]['n_called']:,})" for k in order]); ax1.set_xlim(0, 1); ax1.set_xlabel("Fraction of PRGminer R calls")
     ax1.set_title("(A) Architecture of R calls", fontsize=8); ax1.legend(fontsize=6, frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.22), ncol=2)
     for j, (T, mk) in enumerate([(30, "s"), (40, "o"), (60, "^")]):
         for i, k in enumerate(order):
             h = E[k][f"id{T}"]
             if h["frac_dev_among_homolog"] is None: continue
             lo, hi = h["frac_dev_ci"]; y = i + (j - 1) * 0.22
-            ax2.plot([lo, hi], [y, y], c=OI[3] if T == 40 else "#888888", lw=1); ax2.plot(h["frac_dev_among_homolog"], y, mk, c=OI[3] if T == 40 else "#888888", ms=4, label=f">={T}% identity" if i == 0 else None)
+            ax2.plot([lo, hi], [y, y], c=OI[3] if T == 40 else "#888888", lw=1); ax2.plot(h["frac_dev_among_homolog"], y, mk, c=OI[3] if T == 40 else "#888888", ms=4, label=f"\u2265{T}% identity" if i == 0 else None)
     ax2.set_yticks(range(len(order))); ax2.set_yticklabels([]); ax2.set_xlim(0, 1); ax2.set_xlabel("Share of calls whose nearest characterised\nhomolog is a developmental receptor (95% CI)")
     ax2.set_title("(B) Nearest characterised homolog", fontsize=8); ax2.legend(fontsize=6, frameon=False, loc="lower right"); fig.tight_layout(); save(fig, "fig7_crops")
 print(sorted(os.listdir("figures")))

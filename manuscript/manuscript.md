@@ -114,7 +114,7 @@ Future work follows from these limits: larger sets of receptors with experimenta
 
 ## Conclusion
 
-Plant R-protein predictors, including the released PRGminer model, label receptor and kinase architecture as resistance genes: they call developmental receptors such as BRI1 and CLAVATA1 R proteins, and against generic proteins they are matched by a domain rule and by protein length. Within one architecture, no method separates immune from developmental receptors robustly; the only nominal signal is homology to known immune receptors, it rests on a single cluster of related proteins and does not generalise to novel R genes, and whether a learned signal beyond homology exists is undecided with the receptors labelled today. Predicted R genes from these tools should be treated as receptor inventories, and new predictors should be benchmarked against architecture-matched negatives with identity-controlled splits.
+Plant R-protein predictors, including the released PRGminer model, label receptor and kinase architecture as resistance genes: they call developmental receptors such as BRI1 and CLAVATA1 R proteins, and against generic proteins they are matched by a domain rule and by protein length. Within one architecture, only homology to known immune receptors separates immune from developmental receptors; the signal is confined to a single receptor family and does not generalise to novel R genes, and whether a learned signal beyond homology exists is undecided with the receptors labelled today. Predicted R genes from these tools should be treated as receptor inventories, and new predictors should be benchmarked against architecture-matched negatives with identity-controlled splits.
 
 ## Data Availability Statement
 
@@ -266,6 +266,8 @@ Zipfel C, Kunze G, Chinchilla D, Caniard A, Jones JDG, Boller T, et al. (2006). 
 
 **Figure 6.** Released PRGminer applied to the Arabidopsis thaliana proteome (28,880 genes, longest isoform). (A) Fraction of proteins called R in each architecture class, with called/total. (B) Number of R calls per class; proteins with neither receptor nor kinase architecture make up 36% of all calls.
 
+**Figure 7.** Released PRGminer applied to the reference proteomes of Arabidopsis thaliana and five crops (UniProt reference proteomes, one protein per gene where UniProt provides it). (A) Architecture of the proteins called R; the number of calls per species is given in brackets. (B) Among calls whose highest-scoring BLASTp hit at or above the stated identity (and at least 50% query and subject coverage) is an experimentally characterised receptor, the share whose nearest characterised homolog is a developmental-only receptor, at 30%, 40% (primary, pre-registered) and 60% minimum identity; bars are 95% Wilson intervals. The characterised set holds 516 immune, 69 developmental and 17 dual-function receptors, so the developmental shares are conservative.
+
 ## Tables
 
 **Table 1.** Benchmark composition: number of proteins, median length, number of 30%-identity clusters and receptor-architecture classes per set.
@@ -277,3 +279,5 @@ Zipfel C, Kunze G, Chinchilla D, Caniard A, Jones JDG, Boller T, et al. (2006). 
 **Table 4.** Immune versus developmental LRR receptors trained on that contrast: observed AUROC (mean over ten seeds), label-permutation null mean and 95th percentile, and permutation p-value, by protocol.
 
 **Table 5.** External PRGdb 5.0 reference R genes (<40% identity): released PRGminer call rate and, for each retrained predictor, sensitivity at the threshold giving 95% specificity on held-out generic proteins.
+
+**Table 6.** Released PRGminer on six plant proteomes: proteome identifier, number of proteins and of R calls, architecture of the calls, number of calls with a characterised homolog (40% identity, 50% coverage) and how many of those are nearest a developmental, immune or dual-function receptor, with the developmental share (95% Wilson interval) and its value at 30% and 60% identity.
