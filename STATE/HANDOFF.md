@@ -14,8 +14,8 @@
 - Manuscript src: Methods (perm counts, Holm family, SVM subsample, E5), E3 Results/Discussion rewritten (signal within one family), new E5 Results subsection, external CIs, PRGdb audit, references fixed. Abstract and title NOT yet updated for E5/E3.
 - issues.csv rebuilt in prescribed schema (scripts/merge_issues.py).
 ## Running (session 3, started ~23:00Z; resume at method granularity; results.json / results_dropdom.json = done)
-1. `PYTHONPATH=src python -m rprot.e3v2 esm8m_lr esm35m_lr svm_cksaap rf_aacdpc`
-2. `E3_DROP_DOMINANT=1 PYTHONPATH=src python -m rprot.e3v2 esm8m_lr esm35m_lr svm_cksaap rf_aacdpc`
+1. `PYTHONPATH=src python -m rprot.e3v2 rf_aacdpc` (only rf remains; others done)
+2. `E3_DROP_DOMINANT=1 PYTHONPATH=src python -m rprot.e3v2 rf_aacdpc`
 If killed: rerun the same commands (ESM embeddings: run e2_cv.feats for both ESM methods first, single process, to avoid cache-write races).
 ## Done session 3
 - E5 potato, maize, soybean DONE (all 6 species now done).
