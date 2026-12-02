@@ -25,7 +25,7 @@
   "J.R12",
   "K.4-draft"
  ],
- "next_action": "rf_aacdpc E3 A6 + S-A8 running WITH checkpoints (results/runs_v2/E3/rf_aacdpc/checkpoint*.json, auto-committed every 15 min). If killed: rerun the same two commands; they resume from the checkpoint with identical results. Then stats->tables->figures->render->docx chain (HANDOFF), verifier, reviews R06/R07/R09/R08/R10.",
+ "next_action": "Finish rf_aacdpc E3 (resume from committed checkpoints: 2 cmds in HANDOFF; ~mins-1h left), then ESM2-150M/650M E3 (A10 embeddings may need recaching). Then stats->secondary->stats->tables->figures->render->check_numbers->style_lint->docx. Then fold R06/R07/R09 + A10 results into text; verifier on open issues; reviews R08(reproduction), R10(AE); benchmark gate.",
  "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
  "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
  "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -36,9 +36,9 @@
   "published training sets of PRGminer/prPred (raw GitHub)"
  ],
  "review_round": 5,
- "open_fatal": 2,
- "open_major": 9,
- "open_moderate": 21,
+ "open_fatal": 4,
+ "open_major": 12,
+ "open_moderate": 32,
  "novelty_iteration": 2,
  "benchmark_score": 41,
  "benchmark_gate_passed": true,
@@ -47,5 +47,5 @@
  "session_seq": 7,
  "working_branch": "claude/upbeat-allen-bmwqow",
  "last_commit": null,
- "updated_utc": "2026-12-02T15:50:54+00:00"
+ "updated_utc": "2026-12-02T20:54:55+00:00"
 }

@@ -1,12 +1,33 @@
 # HANDOFF (updated 2026-12-02, session 7, branch claude/upbeat-allen-bmwqow)
-## Session 7
-- C.0: ff-merged claude/admiring-wright-yprb6r (session 6, contains every other branch) into claude/upbeat-allen-bmwqow.
-- FIX for the recurring blocker: src/rprot/e3v2.py now checkpoints within a method (ten-seed CV results, permutation null so far, exact RNG state; every 25 perms) to results/runs_v2/E3/<method>/checkpoint[_dropdom].json. A resumed run reproduces an uninterrupted run exactly (tests/test_e3_checkpoint.py). Checkpoints are committed, so progress survives account switches.
-- RUNNING (started ~16:00Z): rf_aacdpc A6 and S-A8 in parallel (logs/e3_rf_s7.log, logs/e3_rf_dd_s7.log) + scripts/autocommit_rf.sh (commits/pushes rf checkpoints every 15 min).
-- IF KILLED: just rerun (they resume from the committed checkpoint):
-  `PYTHONPATH=src OMP_NUM_THREADS=2 python -m rprot.e3v2 rf_aacdpc` and `E3_DROP_DOMINANT=1 PYTHONPATH=src OMP_NUM_THREADS=2 python -m rprot.e3v2 rf_aacdpc`, plus `bash scripts/autocommit_rf.sh &`.
-- Then follow 'Next actions' below (session 6).
+## Session 7 summary
+- C.0: ff-merged claude/admiring-wright-yprb6r (session 6; contains every prior branch incl. E6/A9 perturbation experiment).
+- CHECKPOINTING FIX (the recurring blocker): src/rprot/e3v2.py now checkpoints the permutation null with exact RNG state every 25 perms -> results/runs_v2/E3/<method>/checkpoint[_dropdom|_ndevfar].json. Resume reproduces an uninterrupted run EXACTLY (tests/test_e3_checkpoint.py). scripts/autocommit_rf.sh commits+pushes E3 progress every 15 min. So rf no longer restarts from scratch.
+- Reviews run on current manuscript: R06 (compute, Major), R07 (competitor, Major), R09 (writing, Minor) -> REVIEW/review_R0{6,7,9}.md + issues_R0{6,7,9}.csv, merged into issues.csv.
+- Amendment A10 pre-registered (experiments/PREREGISTRATION.md) BEFORE running, addressing R07: (1) ESM2-150M/650M in E3; (2) N_dev_near contamination sensitivity; (3) E6 encoding check. Scripts: a10_contamination.py, a10_e6_encoding.py, timing.py, run_a10_esm.sh.
+- DONE this session: A10 item 2 (N_dev_near = 12/69; E1 56/57 without them; E5 crop dev share 24-37% -> 16-29%; results/audit/ndev_near.json) and item 3 (E6 encoding: only ~1% identical PRGminer encoding -> 'exact invariance' was unattainable; results/audit/e6_encoding.json). E3 ndevfar results for length/blast/esm8m/esm35m committed. timing.json (R06-1 pre-registered inference time + params).
+- Manuscript fixes applied + rendered (check_numbers PASS, style_lint PASS, 348-word abstract): R09-1 (abstract 422->348, softened E6 claim), R09-2 (Holm family stated count-agnostically), E6 Methods+Results corrected (R07-5/R06-4 non-overlapping-encoding caveat; R07-6/R06-5 domain-deletion DOES lower prob vs control p=1.3e-14 but NLR-dominated, control for only 414/539, 1 N_dev), R06-3 softened 'confirmed mechanism' in Discussion.
 
+## RUNNING WHEN STOPPED (user account limit) -> restart first, they RESUME from committed checkpoints
+1. `PYTHONPATH=src OMP_NUM_THREADS=2 python -m rprot.e3v2 rf_aacdpc`  (was ~450/2000 perms done)
+2. `E3_DROP_DOMINANT=1 PYTHONPATH=src OMP_NUM_THREADS=2 python -m rprot.e3v2 rf_aacdpc`  (was ~475/2000)
+3. `bash scripts/run_a10_esm.sh` (ESM2-150M/650M embeddings NOT yet cached; this recaches then runs E3; needs HF host us.aws.cdn.hf.co reachable)
+4. `bash scripts/autocommit_rf.sh &` (auto-commit E3 progress)
+
+## NEXT (after rf results.json + A10 ESM results exist)
+1. Chain: compute_statistics_v2 -> secondary_v2 -> compute_statistics_v2 -> e3_strata.py -> e3_extra.py -> a10_contamination.py -> a10_e6_encoding.py -> timing.py -> compute_statistics_v2 -> make_tables -> make_figures -> render_manuscript -> check_numbers -> style_lint -> build_docx. (render should then have ZERO [[MISSING]].)
+2. Write the A10 results into Methods/Results (ESM2-150M/650M E3 row in Table 4 + its Holm family; N_dev_near sensitivity paragraph; E6 encoding already in text). Add R06-1 timing/params to a short Methods/Results paragraph + a supplementary table.
+3. Supp table citation order: S7 still cited before S4/S5/S6 (R09-5) -> renumber supp tables to first-citation order (regex check in LOG).
+4. Reviews not yet run on current ms: R08 (reproduction: clean clone + run_all --mode quick), R10 (AE). Then verifier (fresh subagent) on all open/partial incl. R06/R07/R09 + A10. Benchmark gate re-run (H.2).
+5. issues.csv: R06/R07/R09 + A10 fixes need a verifier pass to close (author may not close own issues).
+
+## Environment
+- This account: Default env, no f_4 env. `pip install -r requirements.txt` OK (torch PyPI). blast/hmmer via apt OK. data/processed committed so rf needs no downloads. ESM2-150M/650M downloads need HF CDN host (us.aws.cdn.hf.co) -> create/switch to an env that allows it (see session-3 LOG for the f_4 env recipe), else A10 item 1 stays blocked (report as such, not fabricated).
+
+## HUMAN BLOCKERS
+- none (author placeholders + PRGdb reuse terms to confirm before submission).
+
+---
+# (earlier handoffs below)
 # (session 6 handoff follows)
 ## Session 6 (branch claude/admiring-wright-yprb6r) — merge of two parallel lines + E6 integration
 - C.0: discovered TWO independent session-2 lines both branched from base 631ac7c and never merged:

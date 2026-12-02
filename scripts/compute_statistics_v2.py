@@ -243,4 +243,9 @@ for _m in ("length_lr", "blast_nn", "esm8m_lr", "esm35m_lr"):
     _p = f"results/runs_v2/E3/{_m}/results_ndevfar.json"
     if os.path.exists(_p): _nf[_m] = json.load(open(_p))
 if _nf: R["E3_ndevfar"] = dict(methods=_nf, subset=json.load(open("results/runs_v2/E3/subset_ndevfar.json")) if os.path.exists("results/runs_v2/E3/subset_ndevfar.json") else {})
+if os.path.exists("results/runs_v2/E6/predictions.csv.gz"):   # R06-5/R07-6: controlled-subset effect sizes and composition
+    _e6 = pd.read_csv("results/runs_v2/E6/predictions.csv.gz"); _c = _e6[_e6.ctrl_ok == True]
+    if len(_c):
+        R["E6_ctl"] = dict(n=int(len(_c)), mean_orig=float(_c.p_orig.mean()), mean_deldom=float(_c.p_deldom.mean()), mean_delctrl=float(_c.p_delctrl.mean()),
+                           n_nlr=int(_c.arch.astype(str).str.contains("NLR").sum()), n_ndev=int((_c.label == "N_dev").sum()))
 json.dump(R, open("results/statistics_v2.json", "w"), indent=1, default=float); print("written statistics_v2.json; keys:", list(R))
