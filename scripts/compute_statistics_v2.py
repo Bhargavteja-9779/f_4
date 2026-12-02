@@ -156,4 +156,5 @@ if os.path.exists("results/audit/ndev_in_prgdb.json"):
 # ---------------- external (release only)
 if os.path.exists("results/release_v2/external_metrics.json"): R["external"] = json.load(open("results/release_v2/external_metrics.json"))
 R["n_test_access"] = int(len(pd.read_csv("results/test_access_log.csv"))) if os.path.exists("results/test_access_log.csv") else 0
+if os.path.exists("results/audit/fps_audit.json"): R["fps_audit"] = json.load(open("results/audit/fps_audit.json"))
 json.dump(R, open("results/statistics_v2.json", "w"), indent=1, default=float); print("written statistics_v2.json; keys:", list(R))

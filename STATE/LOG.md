@@ -24,3 +24,4 @@
 - 2026-12-02T03:11Z [G.E3] svm_cksaap A6 done; worker restart killed rf runs -> restarted (rf_aacdpc both variants).
 - 2026-12-02T03:13Z [J.rev] E3 learned-method wording -> pre-registered criterion (ESM2-35M nominal p 0.04, Holm 0.28; dropdom 0.38).
 - 2026-12-02T03:22Z [J.3b] verifier cycle 2: 72 issues checked (30 closed, 4 justified, 34 partial, 1 open, 3 human); 17 new problems logged as V2-1..17 (V2-1 FATAL integrity wording of A7).
+- 2026-12-02T03:25Z [J.3] V2-1 (A6-A8 disclosed as non-blind), V2-3/4/5 (Table 4, S5 both protocols; Fig5/Table4 captions; v1 S1 archived), V2-6 (FPS audit counts via scripts/fps_audit_summary.py), V2-7, V2-12 fixed.

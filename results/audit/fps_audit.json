@@ -1,0 +1,12 @@
+{
+ "n_articles": 16,
+ "n_sequence_classifiers": 7,
+ "n_seqclf_identity_split": 0,
+ "n_seqclf_described_negatives": 4,
+ "n_seqclf_matched_negatives": 0,
+ "year_range": [
+  2024,
+  2026
+ ],
+ "n_r_gene_articles": 4
+}

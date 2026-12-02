@@ -25,39 +25,23 @@ for m, prots in S["E2"].items():
         for t in T: r[t] = f"{mm[t]['mean']:.3f} ± {mm[t]['sd']:.3f}" if mm[t]["n_seeds"] > 1 else f"{mm[t]['mean']:.3f}"
         rows.append(r)
 t3 = pd.DataFrame(rows).sort_values(["method", "protocol"]); t3.to_csv("tables/table3_e2.csv", index=False); open("tables/table3_e2.md", "w").write(t3.to_markdown(index=False))
-# Table 4 (E3)
+# Table 4 (E3) and Supplementary Table S5 (refit without dominant cluster), both protocols
+def e3rows(block, full):
+    rows = []
+    for m, v in block["methods"].items():
+        for prot, lab in (("cluster30", "cluster-disjoint"), ("random", "random")):
+            if prot not in v: continue
+            c = v[prot]; r = dict(method=NAMES.get(m, m), protocol=lab, obs_seed0=round(c["obs_seed0"], 3), seed_mean=round(c["fold_auroc_mean"], 3),
+                null_q95=round(c["null_q95"], 3), p_perm=round(c["p_perm_seed0"], 4), p_holm=round(c.get("p_perm_holm", float("nan")), 3))
+            if full and prot == "cluster30":
+                r.update(drop_dominant=round(c.get("drop_dominant", float("nan")), 3), jackknife=f"{c.get('jackknife_min', float('nan')):.2f}-{c.get('jackknife_max', float('nan')):.2f}",
+                         boot_ci95=f"{c['boot_ci'][0]:.2f}-{c['boot_ci'][1]:.2f}" if 'boot_ci' in c else "")
+            rows.append(r)
+    return pd.DataFrame(rows)
 if "E3" in S:
-    rows = []
-    for m, v in S["E3"]["methods"].items():
-        c = v["cluster30"]; rows.append(dict(method=NAMES.get(m, m), obs_seed0=round(c["obs_seed0"], 3), seed_mean=round(c["fold_auroc_mean"], 3),
-            null_q95=round(c["null_q95"], 3), p_perm=round(c["p_perm_seed0"], 4), p_holm=round(c.get("p_perm_holm", float("nan")), 3),
-            drop_dominant=round(c.get("drop_dominant", float("nan")), 3), jackknife=f"{c.get('jackknife_min', float('nan')):.2f}-{c.get('jackknife_max', float('nan')):.2f}",
-            boot_ci95=f"{c['boot_ci'][0]:.2f}-{c['boot_ci'][1]:.2f}" if 'boot_ci' in c else ""))
-    pd.DataFrame(rows).to_csv("tables/table4_e3.csv", index=False); open("tables/table4_e3.md", "w").write(pd.DataFrame(rows).to_markdown(index=False))
+    t = e3rows(S["E3"], True); t.to_csv("tables/table4_e3.csv", index=False); open("tables/table4_e3.md", "w").write(t.to_markdown(index=False))
 if "E3_dropdom" in S:
-    rows = []
-    for m, v in S["E3_dropdom"]["methods"].items():
-        c = v["cluster30"]; rows.append(dict(method=NAMES.get(m, m), obs_seed0=round(c["obs_seed0"], 3), seed_mean=round(c["fold_auroc_mean"], 3),
-            null_q95=round(c["null_q95"], 3), p_perm=round(c["p_perm_seed0"], 4), p_holm=round(c.get("p_perm_holm", float("nan")), 3)))
-    pd.DataFrame(rows).to_csv("supplementary/tableS5_e3_without_dominant_cluster.csv", index=False)
-# Table 6 (E5 crop proteomes)
-if "E5" in S:
-    rows = []
-    for sp, v in S["E5"]["species"].items():
-        h = v["id40"]
-        rows.append(dict(species=sp, proteome=v["proteome"], proteins=v["n_proteins"], prgminer_calls=v["n_called"],
-                         nonNLR_receptor_or_kinase=f"{100*v['frac_calls_nonNLR_receptor_or_kinase']:.0f}%", NLR=f"{100*v['frac_calls_NLR']:.0f}%",
-                         no_receptor_or_kinase=f"{100*v['frac_calls_none']:.0f}%", calls_with_characterised_homolog=h["n_with_homolog"],
-                         nearest_developmental=h["n_dev"], nearest_immune=h["n_imm"], nearest_dual=h["n_dual"],
-                         developmental_share=f"{100*h['frac_dev_among_homolog']:.0f}% ({100*h['frac_dev_ci'][0]:.0f}-{100*h['frac_dev_ci'][1]:.0f})" if h["frac_dev_among_homolog"] is not None else "",
-                         dev_share_id30=f"{100*v['id30']['frac_dev_among_homolog']:.0f}%", dev_share_id60=f"{100*v['id60']['frac_dev_among_homolog']:.0f}%" if v['id60']['frac_dev_among_homolog'] is not None else ""))
-    pd.DataFrame(rows).to_csv("tables/table6_crops.csv", index=False); open("tables/table6_crops.md", "w").write(pd.DataFrame(rows).to_markdown(index=False))
-# Table 5 (external)
-if "external" in S:
-    rows = []
-    for m in ["length_lr", "rf_aacdpc", "svm_cksaap", "esm8m_lr", "esm35m_lr", "blast_nn"]:
-        if m in S["external"]: v = S["external"][m]["keep40"]; rows.append(dict(method=NAMES.get(m, m), sensitivity=round(v["sens"], 3), n=v["n"], ci95=f"{v['ci'][0]:.3f}-{v['ci'][1]:.3f}"))
-    pd.DataFrame(rows).to_csv("tables/table5_release.csv", index=False); open("tables/table5_release.md", "w").write(pd.DataFrame(rows).to_markdown(index=False))
+    e3rows(S["E3_dropdom"], False).to_csv("supplementary/tableS5_e3_without_dominant_cluster.csv", index=False)
 # Supplementary S1 hyperparameter grids, S2 bootstrap CIs
 s1 = [dict(method=NAMES.get(m, m), grid=json.dumps(g)) for m, g in __import__("rprot.models", fromlist=["GRIDS"]).GRIDS.items()]
 pd.DataFrame(s1).to_csv("supplementary/tableS1_grids.csv", index=False)
