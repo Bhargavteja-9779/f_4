@@ -28,7 +28,7 @@ def main():
                    env={**os.environ, "E3_DROP_DOMINANT": "1", "PYTHONPATH": os.path.join(ROOT, "src")})
     from rprot import e5                                  # E5 crop proteomes (amendment A7)
     for sp in e5.SPECIES: e5.run(sp)
-    sh("scripts/audit_prgdb.py"); sh("scripts/fps_audit_summary.py"); sh("scripts/error_analysis.py"); sh("scripts/make_tableS2_locked.py"); sh("scripts/e3_extra.py"); sh("scripts/e3_dominant_cluster.py"); sh("scripts/phase2_kinases.py")
+    sh("scripts/audit_prgdb.py"); sh("scripts/fps_audit_summary.py"); sh("scripts/error_analysis.py"); sh("scripts/make_tableS2_locked.py"); sh("scripts/e3_extra.py"); sh("scripts/e3_dominant_cluster.py"); sh("scripts/phase2_kinases.py"); sh("scripts/e3_strata.py")
     if x.release:
         from rprot import release_v2; release_v2.run(x.reason)
     sh("scripts/compute_statistics_v2.py"); sh("scripts/secondary_v2.py")   # secondary reads E1/E4 statistics, then feeds back

@@ -1,0 +1,66 @@
+{
+ "n_rlk_immune": 11,
+ "n_rlk_dev": 52,
+ "methods": {
+  "blast_nn": {
+   "cluster30": {
+    "rlk_only_auroc": 0.8201800847457628,
+    "length_matched_auroc": 0.847953216374269,
+    "n_length_matched_pairs": 171
+   },
+   "random": {
+    "rlk_only_auroc": 0.9068622735289401,
+    "length_matched_auroc": 0.8529411764705882,
+    "n_length_matched_pairs": 68
+   }
+  },
+  "esm35m_lr": {
+   "cluster30": {
+    "rlk_only_auroc": 0.6960805084745763,
+    "length_matched_auroc": 0.783625730994152,
+    "n_length_matched_pairs": 171
+   },
+   "random": {
+    "rlk_only_auroc": 0.6302068302068303,
+    "length_matched_auroc": 0.7352941176470589,
+    "n_length_matched_pairs": 68
+   }
+  },
+  "esm8m_lr": {
+   "cluster30": {
+    "rlk_only_auroc": 0.6239406779661016,
+    "length_matched_auroc": 0.695906432748538,
+    "n_length_matched_pairs": 171
+   },
+   "random": {
+    "rlk_only_auroc": 0.6298861632194965,
+    "length_matched_auroc": 0.75,
+    "n_length_matched_pairs": 68
+   }
+  },
+  "length_lr": {
+   "cluster30": {
+    "rlk_only_auroc": 0.5315677966101694,
+    "length_matched_auroc": 0.5730994152046783,
+    "n_length_matched_pairs": 171
+   },
+   "random": {
+    "rlk_only_auroc": 0.3252845919512586,
+    "length_matched_auroc": 0.4852941176470588,
+    "n_length_matched_pairs": 68
+   }
+  },
+  "svm_cksaap": {
+   "cluster30": {
+    "rlk_only_auroc": 0.6133474576271186,
+    "length_matched_auroc": 0.672514619883041,
+    "n_length_matched_pairs": 171
+   },
+   "random": {
+    "rlk_only_auroc": 0.7760862594195929,
+    "length_matched_auroc": 0.8970588235294118,
+    "n_length_matched_pairs": 68
+   }
+  }
+ }
+}
