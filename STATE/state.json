@@ -25,7 +25,7 @@
     "J.R12",
     "K.4-draft"
   ],
-  "next_action": "Rerun E3 v2 (A6: 2000 perms + jackknife; results.json deleted in feb538b) for all 6 methods; recompute statistics_v2; re-render; merge R05/R11/R12 issues; then batch-2 reviews R06-R10,R13",
+  "next_action": "Recompute statistics_v2 (incl. E5) after E3 rf/svm/esm finish; re-render manuscript; verify check_numbers/style_lint; rebuild tables/figures/docx; re-score benchmark gate v3; update issues.csv (R05-1 corrected, R11-1/R11-5 addressed by E5); then review batch R06-R10,R13",
   "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
   "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
   "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -39,7 +39,7 @@
   "open_fatal": 4,
   "open_major": 19,
   "open_moderate": 0,
-  "novelty_iteration": 0,
+  "novelty_iteration": 1,
   "benchmark_score": 41,
   "benchmark_gate_passed": true,
   "consecutive_minor_only_rounds": 0,
@@ -47,5 +47,5 @@
   "session_seq": 2,
   "working_branch": "claude/intelligent-euler-lvfov7",
   "last_commit": null,
-  "updated_utc": "2026-12-02T08:25:18+00:00"
+  "updated_utc": "2026-12-02T08:58:11+00:00"
 }
