@@ -9,3 +9,4 @@ results/runs/**/checkpoint*
 benchmark/fulltext/
 external/
 data/interim/
+logs/
