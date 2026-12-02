@@ -5,11 +5,11 @@ uncited/unmatched citations."""
 import json, os, re, csv, time, urllib.request, urllib.parse, urllib.error, unicodedata
 C = "manuscript/references/crossref_cache.json"; cache = json.load(open(C)) if os.path.exists(C) else {}
 def meta(doi):
-    if doi in cache: return cache[doi]
+    if doi in cache and "published-print" in cache[doi]: return cache[doi]
     if doi.lower().startswith(("10.48550", "10.5281")):
         a = json.loads(urllib.request.urlopen("https://api.datacite.org/dois/" + urllib.parse.quote(doi), timeout=30).read())["data"]["attributes"]
         m = {"author": [{"family": c.get("familyName", c.get("name", "")), "given": c.get("givenName", "")} for c in a["creators"]], "title": [a["titles"][0]["title"]],
-             "container-title": ["arXiv" if "arxiv" in doi.lower() else "Zenodo"], "issued": {"date-parts": [[a["publicationYear"]]]}}
+             "container-title": ["arXiv" if "arxiv" in doi.lower() else "Zenodo"], "issued": {"date-parts": [[a["publicationYear"]]]}, "published-print": None}
     else:
         for k in range(6):
             try:
@@ -18,7 +18,7 @@ def meta(doi):
                 if e.code == 429: time.sleep(5 * 2 ** k)
                 else: raise
         time.sleep(1)
-    keep = {k: m.get(k) for k in ["author", "title", "container-title", "issued", "volume", "issue", "page", "article-number"]}
+    keep = {k: m.get(k) for k in ["author", "title", "container-title", "issued", "published-print", "volume", "issue", "page", "article-number"]}
     cache[doi] = keep; json.dump(cache, open(C, "w"), indent=0); return keep
 # Manual corrections of Crossref metadata defects, checked against the publisher pages (R11-15, R00-10)
 FIX_TITLE = {"10.1038/nature05286": "The plant immune system",
@@ -35,7 +35,7 @@ def fmt(m, doi):
     if au and not strip(au[0].get("family") or au[0].get("name")): au = [{"family": "UniProt Consortium"}]
     names = [f"{strip(a.get('family') or a.get('name'))} {''.join(p[0] for p in re.split(r'[ .-]+', strip(a.get('given',''))) if p)}".strip() for a in au]
     who = ", ".join(names[:6]) + (", et al." if len(names) > 6 else "")
-    y = (m.get("issued") or {}).get("date-parts", [[None]])[0][0]
+    y = ((m.get("published-print") or {}).get("date-parts", [[None]])[0][0]) or (m.get("issued") or {}).get("date-parts", [[None]])[0][0]   # print (issue) year when it exists (R00-10)
     t = " ".join(_moji(strip((m.get("title") or [""])[0])).split()).rstrip("."); j = strip((m.get("container-title") or [""])[0])
     t = FIX_TITLE.get(doi, t); j = PREPRINT.get(doi, j) or j
     if doi in FIX_AUTHORS: who = FIX_AUTHORS[doi]
@@ -63,7 +63,7 @@ for t in refs:
     out.append(t)
 refs = out
 open("manuscript/references/references.md", "w").write("\n\n".join(t[2] for t in refs) + "\n")
-cites = set(re.findall(r"([A-Z][A-Za-zÀ-ÿ'\-]+)(?: et al\.| and [A-Z][A-Za-zÀ-ÿ'\-]+)?,? (\d{4})[a-z]?", src))
+cites = set(re.findall(r"([A-Z][A-Za-zÀ-ÿ'\-]+)(?: et al\.| and (?:van der |van |de )?[A-Z][A-Za-zÀ-ÿ'\-]+)?,? (\d{4})[a-z]?", src))
 have = {(unicodedata.normalize("NFKD", t[2].split()[0].rstrip(",")).encode("ascii","ignore").decode(), str(t[1])) for t in refs}
 have |= {(t[2].split()[0].rstrip(","), str(t[1])) for t in refs}
 have |= {("Consortium", str(t[1])) for t in refs if "Consortium" in t[2].split("(")[0]} | {("García", str(t[1])) for t in refs if t[2].startswith("Calle")}

@@ -41,6 +41,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": "16",
 "issue": null,
 "page": null,
@@ -140,6 +141,14 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2022,
+1
+]
+]
+},
 "volume": "22",
 "issue": "1-2",
 "page": null,
@@ -199,6 +208,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": "13",
 "issue": null,
 "page": null,
@@ -312,6 +322,14 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2025,
+3
+]
+]
+},
 "volume": "25",
 "issue": "5-6",
 "page": null,
@@ -386,6 +404,14 @@
 2022,
 4,
 18
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2022,
+6
 ]
 ]
 },
@@ -684,6 +710,14 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2020,
+6
+]
+]
+},
 "volume": "183",
 "issue": "2",
 "page": "468-482",
@@ -763,6 +797,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": "19",
 "issue": "10",
 "page": "e3001124",
@@ -839,6 +874,14 @@
 "Bioinformatics and Biology Insights"
 ],
 "issued": {
+"date-parts": [
+[
+2025,
+1
+]
+]
+},
+"published-print": {
 "date-parts": [
 [
 2025,
@@ -977,6 +1020,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": "14",
 "issue": null,
 "page": null,
@@ -1113,6 +1157,15 @@
 2022,
 11,
 9
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2023,
+1,
+6
 ]
 ]
 },
@@ -1582,6 +1635,15 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2026,
+7,
+2
+]
+]
+},
 "volume": "201",
 "issue": "3",
 "page": null,
@@ -1670,6 +1732,15 @@
 2023,
 8,
 21
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2023,
+10,
+9
 ]
 ]
 },
@@ -1820,6 +1891,15 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2021,
+4,
+1
+]
+]
+},
 "volume": "592",
 "issue": "7852",
 "page": "105-109",
@@ -1903,6 +1983,14 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2017,
+4
+]
+]
+},
 "volume": "29",
 "issue": "4",
 "page": "618-637",
@@ -1930,6 +2018,14 @@
 "Trends in Immunology"
 ],
 "issued": {
+"date-parts": [
+[
+2014,
+7
+]
+]
+},
+"published-print": {
 "date-parts": [
 [
 2014,
@@ -2022,6 +2118,14 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2017,
+12
+]
+]
+},
 "volume": "17",
 "issue": "1",
 "page": null,
@@ -2058,6 +2162,14 @@
 2013,
 10,
 30
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2013,
+12
 ]
 ]
 },
@@ -2144,6 +2256,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": "5",
 "issue": null,
 "page": null,
@@ -2218,6 +2331,14 @@
 2018,
 12,
 10
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2019,
+4
 ]
 ]
 },
@@ -2455,6 +2576,14 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2013,
+11
+]
+]
+},
 "volume": "76",
 "issue": "3",
 "page": "530-544",
@@ -2547,6 +2676,14 @@
 2016,
 4,
 25
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2016,
+6
 ]
 ]
 },
@@ -2803,6 +2940,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": "11",
 "issue": "10",
 "page": "2100-2114",
@@ -2861,6 +2999,15 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2018,
+8,
+25
+]
+]
+},
 "volume": "56",
 "issue": "1",
 "page": "243-267",
@@ -2909,6 +3056,14 @@
 2017,
 10,
 16
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2017,
+11
 ]
 ]
 },
@@ -3206,6 +3361,15 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2023,
+3,
+17
+]
+]
+},
 "volume": "379",
 "issue": "6637",
 "page": "1123-1130",
@@ -3233,6 +3397,15 @@
 "Nucleic Acids Research"
 ],
 "issued": {
+"date-parts": [
+[
+1997,
+9,
+1
+]
+]
+},
+"published-print": {
 "date-parts": [
 [
 1997,
@@ -3473,6 +3646,15 @@
 2020,
 10,
 30
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2021,
+1,
+8
 ]
 ]
 },
@@ -3879,6 +4061,15 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2025,
+1,
+6
+]
+]
+},
 "volume": "53",
 "issue": "D1",
 "page": "D523-D534",
@@ -3914,6 +4105,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": "7",
 "issue": "10",
 "page": "e1002195",
@@ -3979,6 +4171,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": "16",
 "issue": "1",
 "page": null,
@@ -4111,6 +4304,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": null,
 "issue": null,
 "page": null,
@@ -4589,6 +4783,14 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2021,
+10
+]
+]
+},
 "volume": "18",
 "issue": "10",
 "page": "1122-1127",
@@ -4630,6 +4832,14 @@
 "Patterns"
 ],
 "issued": {
+"date-parts": [
+[
+2023,
+9
+]
+]
+},
+"published-print": {
 "date-parts": [
 [
 2023,
@@ -4750,6 +4960,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": "2",
 "issue": "11",
 "page": "665-673",
@@ -5971,6 +6182,15 @@
 2024,
 11,
 18
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2025,
+1,
+6
 ]
 ]
 },
@@ -10352,6 +10572,15 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2023,
+5,
+4
+]
+]
+},
 "volume": "224",
 "issue": "1",
 "page": null,
@@ -10468,6 +10697,15 @@
 2009,
 9,
 10
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2009,
+11,
+15
 ]
 ]
 },
@@ -10588,6 +10826,15 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2022,
+7,
+5
+]
+]
+},
 "volume": "50",
 "issue": "W1",
 "page": "W228-W234",
@@ -10643,6 +10890,15 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2006,
+7,
+1
+]
+]
+},
 "volume": "22",
 "issue": "13",
 "page": "1658-1659",
@@ -10689,6 +10945,14 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2006,
+11
+]
+]
+},
 "volume": "444",
 "issue": "7117",
 "page": "323-329",
@@ -10728,6 +10992,14 @@
 "Molecular Cell"
 ],
 "issued": {
+"date-parts": [
+[
+2000,
+6
+]
+]
+},
+"published-print": {
 "date-parts": [
 [
 2000,
@@ -10834,6 +11106,14 @@
 "Cell"
 ],
 "issued": {
+"date-parts": [
+[
+2006,
+5
+]
+]
+},
+"published-print": {
 "date-parts": [
 [
 2006,
@@ -11056,6 +11336,15 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+1995,
+12,
+15
+]
+]
+},
 "volume": "270",
 "issue": "5243",
 "page": "1804-1806",
@@ -11095,6 +11384,14 @@
 "Cell"
 ],
 "issued": {
+"date-parts": [
+[
+1997,
+9
+]
+]
+},
+"published-print": {
 "date-parts": [
 [
 1997,
@@ -11153,6 +11450,14 @@
 "Cell"
 ],
 "issued": {
+"date-parts": [
+[
+1997,
+5
+]
+]
+},
+"published-print": {
 "date-parts": [
 [
 1997,
@@ -11349,6 +11654,15 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2022,
+1,
+7
+]
+]
+},
 "volume": "50",
 "issue": "D1",
 "page": "D1483-D1490",
@@ -11376,6 +11690,14 @@
 "Journal of the American Statistical Association"
 ],
 "issued": {
+"date-parts": [
+[
+1927,
+6
+]
+]
+},
+"published-print": {
 "date-parts": [
 [
 1927,
@@ -11585,6 +11907,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": null,
 "issue": null,
 "page": null,
@@ -11644,6 +11967,14 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2007,
+12
+]
+]
+},
 "volume": "7",
 "issue": "1",
 "page": null,
@@ -11691,6 +12022,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": "10",
 "issue": "3",
 "page": "e0118432",
@@ -11705,8 +12037,8 @@
 "affiliation": [],
 "role": [
 {
-"role": "author",
-"vocabulary": "crossref"
+"vocabulary": "crossref",
+"role": "author"
 }
 ]
 },
@@ -11717,8 +12049,8 @@
 "affiliation": [],
 "role": [
 {
-"role": "author",
-"vocabulary": "crossref"
+"vocabulary": "crossref",
+"role": "author"
 }
 ]
 },
@@ -11729,8 +12061,8 @@
 "affiliation": [],
 "role": [
 {
-"role": "author",
-"vocabulary": "crossref"
+"vocabulary": "crossref",
+"role": "author"
 }
 ]
 },
@@ -11741,8 +12073,8 @@
 "affiliation": [],
 "role": [
 {
-"role": "author",
-"vocabulary": "crossref"
+"vocabulary": "crossref",
+"role": "author"
 }
 ]
 },
@@ -11753,8 +12085,8 @@
 "affiliation": [],
 "role": [
 {
-"role": "author",
-"vocabulary": "crossref"
+"vocabulary": "crossref",
+"role": "author"
 }
 ]
 },
@@ -11765,8 +12097,8 @@
 "affiliation": [],
 "role": [
 {
-"role": "author",
-"vocabulary": "crossref"
+"vocabulary": "crossref",
+"role": "author"
 }
 ]
 }
@@ -11786,6 +12118,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": "8",
 "issue": null,
 "page": null,
@@ -11833,6 +12166,15 @@
 "Annual Review of Phytopathology"
 ],
 "issued": {
+"date-parts": [
+[
+2017,
+8,
+4
+]
+]
+},
+"published-print": {
 "date-parts": [
 [
 2017,
@@ -11924,6 +12266,14 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2016,
+12
+]
+]
+},
 "volume": "14",
 "issue": "1",
 "page": null,
@@ -12011,6 +12361,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": null,
 "issue": null,
 "page": null,
@@ -12192,6 +12543,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": null,
 "issue": null,
 "page": null,
@@ -12314,6 +12666,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": "16",
 "issue": "8",
 "page": "19248-19290",
@@ -12409,6 +12762,14 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2016,
+12
+]
+]
+},
 "volume": "17",
 "issue": "1",
 "page": null,
@@ -12469,6 +12830,14 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2026,
+6
+]
+]
+},
 "volume": "24",
 "issue": "2",
 "page": "100700",
@@ -12520,6 +12889,14 @@
 "Computers in Biology and Medicine"
 ],
 "issued": {
+"date-parts": [
+[
+2016,
+11
+]
+]
+},
+"published-print": {
 "date-parts": [
 [
 2016,
@@ -12623,6 +13000,15 @@
 ]
 ]
 },
+"published-print": {
+"date-parts": [
+[
+2016,
+4,
+15
+]
+]
+},
 "volume": "32",
 "issue": "8",
 "page": "1223-1225",
@@ -12700,6 +13086,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": "10",
 "issue": null,
 "page": "e11683",
@@ -12775,6 +13162,15 @@
 2021,
 1,
 1
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2021,
+6,
+9
 ]
 ]
 },
@@ -12863,6 +13259,7 @@
 ]
 ]
 },
+"published-print": null,
 "volume": null,
 "issue": null,
 "page": null,
@@ -13006,9 +13403,1013 @@
 ]
 ]
 },
+"published-print": null,
 "volume": "23",
 "issue": "20",
 "page": "12176",
+"article-number": null
+},
+"10.1093/nar/gkx1119": {
+"author": [
+{
+"given": "Cristina M",
+"family": "Osuna-Cruz",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Andreu",
+"family": "Paytuvi-Gallart",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Antimo",
+"family": "Di\u00a0Donato",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Vicky",
+"family": "Sundesha",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Giuseppe",
+"family": "Andolfo",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-9058-6994",
+"authenticated-orcid": false,
+"given": "Riccardo",
+"family": "Aiese\u00a0Cigliano",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3324-5912",
+"authenticated-orcid": false,
+"given": "Walter",
+"family": "Sanseverino",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Maria R",
+"family": "Ercolano",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"PRGdb 3.0: a comprehensive platform for prediction and analysis of plant disease resistance genes"
+],
+"container-title": [
+"Nucleic Acids Research"
+],
+"issued": {
+"date-parts": [
+[
+2017,
+11,
+16
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2018,
+1,
+4
+]
+]
+},
+"volume": "46",
+"issue": "D1",
+"page": "D1197-D1201",
+"article-number": null
+},
+"10.64898/2026.11.18.767483": {
+"author": [
+{
+"given": "Bikash Kumar",
+"family": "Paul",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Department of Computer Science, Virginia Tech, Blacksburg, VA 24061 USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Sajib Acharjee",
+"family": "Dip",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Computer Science, Virginia Tech, Blacksburg, VA 24061 USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-5230-4610",
+"authenticated-orcid": false,
+"given": "Amarda",
+"family": "Shehu",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Computer Science, George Mason University, Fairfax, VA 22030 USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0756-1006",
+"authenticated-orcid": false,
+"given": "Mohammad Ali",
+"family": "Moni",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "AI and Digital Health Technology, The University of Queensland, Brisbane, QLD, Australia"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Liqing",
+"family": "Zhang",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Computer Science, Virginia Tech, Blacksburg, VA 24061 USA"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Quantifying Homology and Length Bias in Antimicrobial Peptide Prediction"
+],
+"container-title": [],
+"issued": {
+"date-parts": [
+[
+2026,
+11,
+18
+]
+]
+},
+"published-print": null,
+"volume": null,
+"issue": null,
+"page": null,
+"article-number": null
+},
+"10.1093/bib/bbac343": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0001-6576-9054",
+"authenticated-orcid": false,
+"given": "Katarzyna",
+"family": "Sidorczuk",
+"sequence": "first",
+"affiliation": [
+{
+"name": "University of Wroc\u0142aw, Faculty of Biotechnology , Poland"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9077-439X",
+"authenticated-orcid": false,
+"given": "Przemys\u0142aw",
+"family": "Gagat",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "University of Wroc\u0142aw, Faculty of Biotechnology , Poland"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6218-9804",
+"authenticated-orcid": false,
+"given": "Filip",
+"family": "Pietluch",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "University of Wroc\u0142aw, Faculty of Biotechnology , Poland"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-7187-6988",
+"authenticated-orcid": false,
+"given": "Jakub",
+"family": "Ka\u0142a",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Warsaw University of Technology, Faculty of Mathematics and Information Science , Poland"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-0925-1909",
+"authenticated-orcid": false,
+"given": "Dominik",
+"family": "Rafacz",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Warsaw University of Technology, Faculty of Mathematics and Information Science , Poland"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3213-2484",
+"authenticated-orcid": false,
+"given": "Laura",
+"family": "B\u0105ka\u0142a",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Warsaw University of Technology, Faculty of Mathematics and Information Science , Poland"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-3466-8933",
+"authenticated-orcid": false,
+"given": "Jadwiga",
+"family": "S\u0142owik",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Warsaw University of Technology, Faculty of Mathematics and Information Science , Poland"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-8145-579X",
+"authenticated-orcid": false,
+"given": "Rafa\u0142",
+"family": "Kolenda",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Quadram Institute Biosciences, Norwich Research Park , Norwich , United Kingdom"
+},
+{
+"name": "Wroc\u0142aw University of Environmental and Life Sciences, Faculty of Veterinary Medicine , Poland"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-1441-6512",
+"authenticated-orcid": false,
+"given": "Stefan",
+"family": "R\u00f6diger",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Brandenburg University of Technology Cottbus-Senftenberg, Faculty of Natural Sciences , Germany"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-2482-5336",
+"authenticated-orcid": false,
+"given": "Legana C H W",
+"family": "Fingerhut",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Molecular and Cell Biology, Centre for Tropical Bioinformatics and Molecular Biology, James Cook University , Australia"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-6520-1397",
+"authenticated-orcid": false,
+"given": "Ira R",
+"family": "Cooke",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Molecular and Cell Biology, Centre for Tropical Bioinformatics and Molecular Biology, James Cook University , Australia"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4855-497X",
+"authenticated-orcid": false,
+"given": "Pawe\u0142",
+"family": "Mackiewicz",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "University of Wroc\u0142aw, Faculty of Biotechnology , Poland"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8926-582X",
+"authenticated-orcid": false,
+"given": "Micha\u0142",
+"family": "Burdukiewicz",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Autonomous University of Barcelona, Institute of Biotechnology and Biomedicine"
+},
+{
+"name": "Medical University of Bia\u0142ystok, Clinical Research Centre , Poland"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Benchmarks in antimicrobial peptide prediction are biased due to the selection of negative data"
+],
+"container-title": [
+"Briefings in Bioinformatics"
+],
+"issued": {
+"date-parts": [
+[
+2022,
+8,
+21
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2022,
+9,
+20
+]
+]
+},
+"volume": "23",
+"issue": "5",
+"page": null,
+"article-number": "bbac343"
+},
+"10.48550/arxiv.2609.10193": {
+"author": [
+{
+"family": "Bernett",
+"given": "Judith"
+},
+{
+"family": "Spannagl",
+"given": "Anton"
+},
+{
+"family": "\u00c5s",
+"given": "Joel"
+},
+{
+"family": "List",
+"given": "Markus"
+},
+{
+"family": "Blumenthal",
+"given": "David B."
+}
+],
+"title": [
+"Are You Learning Biological Signal or Shortcuts? Auditing and Mitigating Bias in Protein-Protein Interaction Datasets"
+],
+"container-title": [
+"arXiv"
+],
+"issued": {
+"date-parts": [
+[
+2026
+]
+]
+},
+"published-print": null,
+"volume": null,
+"issue": null,
+"page": null,
+"article-number": null
+},
+"10.1105/tpc.17.00579": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0002-9007-1333",
+"authenticated-orcid": false,
+"given": "Jiorgos",
+"family": "Kourelis",
+"sequence": "first",
+"affiliation": [
+{
+"name": "The Plant Chemetics Laboratory, Department of Plant Sciences, University of Oxford, OX1 3RB Oxford, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3692-7487",
+"authenticated-orcid": false,
+"given": "Renier A.L.",
+"family": "van der Hoorn",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Plant Chemetics Laboratory, Department of Plant Sciences, University of Oxford, OX1 3RB Oxford, United Kingdom"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Defended to the Nines: 25 Years of Resistance Gene Cloning Identifies Nine Mechanisms for R Protein Function"
+],
+"container-title": [
+"The Plant Cell"
+],
+"issued": {
+"date-parts": [
+[
+2018,
+1,
+30
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2018,
+2
+]
+]
+},
+"volume": "30",
+"issue": "2",
+"page": "285-299",
+"article-number": null
+},
+"10.1093/plcell/koac041": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0002-0760-1058",
+"authenticated-orcid": false,
+"given": "Bruno Pok Man",
+"family": "Ngou",
+"sequence": "first",
+"affiliation": [
+{
+"name": "The Sainsbury Laboratory, University of East Anglia, Norwich NR4 7UH, UK"
+},
+{
+"name": "RIKEN Center for Sustainable Resource Science, Yokohama, Japan"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-3535-6053",
+"authenticated-orcid": false,
+"given": "Pingtao",
+"family": "Ding",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Sainsbury Laboratory, University of East Anglia, Norwich NR4 7UH, UK"
+},
+{
+"name": "Institute of Biology Leiden, Leiden University, Leiden 2333 BE, The Netherlands"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4953-261X",
+"authenticated-orcid": false,
+"given": "Jonathan D G",
+"family": "Jones",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "The Sainsbury Laboratory, University of East Anglia, Norwich NR4 7UH, UK"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Thirty years of resistance: Zig-zag through the plant immune system"
+],
+"container-title": [
+"The Plant Cell"
+],
+"issued": {
+"date-parts": [
+[
+2022,
+2,
+15
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2022,
+4,
+26
+]
+]
+},
+"volume": "34",
+"issue": "5",
+"page": "1447-1478",
+"article-number": null
+},
+"10.18653/v1/2020.emnlp-demos.6": {
+"author": [
+{
+"given": "Thomas",
+"family": "Wolf",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Lysandre",
+"family": "Debut",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Victor",
+"family": "Sanh",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Julien",
+"family": "Chaumond",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Clement",
+"family": "Delangue",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Anthony",
+"family": "Moi",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Pierric",
+"family": "Cistac",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Tim",
+"family": "Rault",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Remi",
+"family": "Louf",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Morgan",
+"family": "Funtowicz",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Joe",
+"family": "Davison",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Sam",
+"family": "Shleifer",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Patrick",
+"family": "von Platen",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Clara",
+"family": "Ma",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Yacine",
+"family": "Jernite",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Julien",
+"family": "Plu",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Canwen",
+"family": "Xu",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Teven",
+"family": "Le Scao",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Sylvain",
+"family": "Gugger",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Mariama",
+"family": "Drame",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Quentin",
+"family": "Lhoest",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Alexander",
+"family": "Rush",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Transformers: State-of-the-Art Natural Language Processing"
+],
+"container-title": [
+"Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations"
+],
+"issued": {
+"date-parts": [
+[
+2020
+]
+]
+},
+"published-print": {
+"date-parts": [
+[
+2020
+]
+]
+},
+"volume": null,
+"issue": null,
+"page": "38-45",
 "article-number": null
 }
 }

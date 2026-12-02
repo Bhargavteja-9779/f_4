@@ -29,3 +29,4 @@
 - 2026-12-02T03:35Z [J.3] V2-14 (Fig 1 redrawn, RGB 300-dpi TIFFs, figure/table/supp citation order renumbered, Duhan and Kaundal), V2-15 (cover letter, section, matrix.csv), V2-16 (secondary analyses + identity sensitivity) fixed; restored Table 5/6 code accidentally dropped earlier.
 - 2026-12-02T03:36Z [J.3] V2-17/R03-11: repo unshallowed; prereg date-correction note with commit hashes appended.
 - 2026-12-02T03:39Z [J.3] R02-4: six earlier predictors cited (Crossref-verified); 40%-identity claim limited to predictors read in full; unaudited tools named.
+- 2026-12-02T03:45Z [J.3] literature: DRAGO2/PRGdb3, Paul/Sidorczuk/Bernett (protocol not new), Kourelis & vdHoorn 2018 (non-receptor R genes), Ngou 2022, Wolf 2020 cited; software versions; reference years = print year (R00-10).

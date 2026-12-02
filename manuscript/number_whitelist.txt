@@ -24,3 +24,10 @@
 5.0 PRGdb 5.0 database version / DeepLoc 2.0
 50 MMseqs2 coverage 50% (PREREGISTRATION); 500-tree random forest
 0006952 GO:0006952 defense response
+3.4 HMMER version (software, not a result)
+1.9.1 scikit-learn version
+2.15.0 PyTorch version
+5.24.1 transformers version
+2.5.3 NumPy version
+1.18.1 SciPy version
+2.12.0 BLAST+ version
