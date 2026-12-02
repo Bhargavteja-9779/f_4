@@ -28,3 +28,4 @@
 - 2026-12-02T03:29Z [J.3] V2-8 (run_all full runs E5, S-A8, audits; scripts/audit_prgdb.py reproduces ndev_in_prgdb.json exactly), V2-9 (Arabidopsis fractions from stats), V2-10 (E5 reference unique counts; no cross-class dups), V2-11 (exact values), V2-13 fixed.
 - 2026-12-02T03:35Z [J.3] V2-14 (Fig 1 redrawn, RGB 300-dpi TIFFs, figure/table/supp citation order renumbered, Duhan and Kaundal), V2-15 (cover letter, section, matrix.csv), V2-16 (secondary analyses + identity sensitivity) fixed; restored Table 5/6 code accidentally dropped earlier.
 - 2026-12-02T03:36Z [J.3] V2-17/R03-11: repo unshallowed; prereg date-correction note with commit hashes appended.
+- 2026-12-02T03:39Z [J.3] R02-4: six earlier predictors cited (Crossref-verified); 40%-identity claim limited to predictors read in full; unaudited tools named.

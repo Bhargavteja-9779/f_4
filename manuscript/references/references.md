@@ -20,6 +20,8 @@ Clark SE, Williams RW, Meyerowitz EM (1997). CLAVATA1Gene Encodes a Putative Rec
 
 Contreras MP, Lüdke D, Pai H, Toghani A, Kamoun S (2023). NLR receptors in plant immunity: making sense of the alphabet soup. *EMBO Reports* 24, EMBR202357495. doi: 10.15252/embr.202357495
 
+Dhiman V, Biswas S, Swain AK, Sadhukhan A, Yadav P (2023). Deep learning-based method to identify disease-resistance proteins in Oryza sativa and relative species. *bioRxiv [preprint]*. doi: 10.1101/2023.11.25.568625
+
 Dublino R, Carandente V, Sperlì G, Ercolano M (2026a). DREM: integrating resistance and domain probabilities to prioritize plant immune receptors. *bioRxiv [preprint]*. doi: 10.64898/2026.10.21.760626
 
 Dublino R, Paytuví-Gallart A, Martínez MR, Vigilante F, Carandente V, Sperlì G, et al. (2026b). PRGdb 5.0: a multi-layered resource for plant resistance gene discovery and exploration. *Nucleic Acids Research*, gkag1217. doi: 10.1093/nar/gkag1217
@@ -48,6 +50,10 @@ Kapoor S, Narayanan A (2023). Leakage and the reproducibility crisis in machine-
 
 Kourelis J, Sakai T, Adachi H, Kamoun S (2021). RefPlantNLR is a comprehensive collection of experimentally validated plant disease resistance proteins from the NLR family. *PLOS Biology* 19, e3001124. doi: 10.1371/journal.pbio.3001124
 
+Kushwaha SK, Chauhan P, Hedlund K, Ahrén D (2015). NBSPred: a support vector machine-based high-throughput pipeline for plant resistance protein NBSLRR prediction. *Bioinformatics* 32, 1223-1225. doi: 10.1093/bioinformatics/btv714
+
+Kushwaha SK, Åhman I, Bengtsson T (2021). ResCap: plant resistance gene prediction and probe generation pipeline for resistance gene sequence capture. *Bioinformatics Advances* 1, vbab033. doi: 10.1093/bioadv/vbab033
+
 Li J, Chory J (1997). A Putative Leucine-Rich Repeat Receptor Kinase Involved in Brassinosteroid Signal Transduction. *Cell* 90, 929-938. doi: 10.1016/S0092-8674(00)80357-8
 
 Li P, Quan X, Jia G, Xiao J, Cloutier S, You FM (2016). RGAugury: a pipeline for genome-wide prediction of resistance gene analogs (RGAs) in plants. *BMC Genomics* 17, 852. doi: 10.1186/s12864-016-3197-x
@@ -64,6 +70,8 @@ Martin EC, Ion CF, Ifrimescu F, Spiridon L, Bakker J, Goverse A, et al. (2022). 
 
 Monteiro F, Nishimura MT (2018). Structural, Functional, and Genomic Diversity of Plant NLR Proteins: An Evolved Resource for Rational Engineering of Plant Immunity. *Annual Review of Phytopathology* 56, 243-267. doi: 10.1146/annurev-phyto-080417-045817
 
+Pal T, Jaiswal V, Chauhan RS (2016). DRPPP: A machine learning based tool for prediction of disease resistance proteins in plants. *Computers in Biology and Medicine* 78, 42-48. doi: 10.1016/j.compbiomed.2016.09.008
+
 Pandey B, Singh M, Mishra AK (2026). WheatRPred: deep learning framework for predicting disease resistance protein in wheat and its wild relatives. *Journal of Genetic Engineering and Biotechnology* 24, 100700. doi: 10.1016/j.jgeb.2026.100700
 
 Paszke A, Gross S, Massa F, Lerer A, Bradbury J, Chanan G, et al. (2019). PyTorch: An Imperative Style, High-Performance Deep Learning Library. *arXiv*. doi: 10.48550/arXiv.1912.01703
@@ -79,6 +87,10 @@ Sarris PF, Cevik V, Dagdas G, Jones JDG, Krasileva KV (2016). Comparative analys
 Sekhwal M, Li P, Lam I, Wang X, Cloutier S, You F (2015). Disease Resistance Gene Analogs (RGAs) in Plants. *International Journal of Molecular Sciences* 16, 19248-19290. doi: 10.3390/ijms160819248
 
 Shpak ED (2013). Diverse Roles of ERECTA Family Genes in Plant Development. *Journal of Integrative Plant Biology* 55, 1238-1250. doi: 10.1111/jipb.12108
+
+Silva JCF, Ferreira MA, Carvalho TFM, Silva FF, de A. Silveira S, Brommonschenkel SH, et al. (2022). RLPredictiOme, a Machine Learning-Derived Method for High-Throughput Prediction of Plant Receptor-like Proteins, Reveals Novel Classes of Transmembrane Receptors. *International Journal of Molecular Sciences* 23, 12176. doi: 10.3390/ijms232012176
+
+Simón D, Borsani O, Filippi CV (2022). RFPDR: a random forest approach for plant disease resistance protein prediction. *PeerJ* 10, e11683. doi: 10.7717/peerj.11683
 
 Smith M, Jones JT, Hein I (2025). Resistify: A Novel NLR Classifier That Reveals Helitron-Associated NLR Expansion in Solanaceae. *Bioinformatics and Biology Insights* 19, 11779322241308944. doi: 10.1177/11779322241308944
 

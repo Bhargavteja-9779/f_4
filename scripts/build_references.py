@@ -25,7 +25,7 @@ FIX_TITLE = {"10.1038/nature05286": "The plant immune system",
              "10.1016/S1097-2765(00)80265-8": "FLS2: an LRR receptor-like kinase involved in the perception of the bacterial elicitor flagellin in Arabidopsis",
              "10.1126/science.270.5243.1804": "A receptor kinase-like protein encoded by the rice disease resistance gene, Xa21"}
 FIX_AUTHORS = {"10.1093/nar/25.17.3389": "Altschul SF, Madden TL, Schäffer AA, Zhang J, Zhang Z, Miller W, et al."}
-PREPRINT = {"10.64898/2026.10.21.760626": "bioRxiv [preprint]", "10.64898/2026.11.04.764373": "bioRxiv [preprint]"}
+PREPRINT = {"10.1101/2023.11.25.568625": "bioRxiv [preprint]", "10.64898/2026.10.21.760626": "bioRxiv [preprint]", "10.64898/2026.11.04.764373": "bioRxiv [preprint]"}
 def _moji(t):
     for a, b in (("â€œ", "“"), ("â€\x9d", "”"), ("â€", "”"), ("â€™", "’"), ("â€“", "–")): t = t.replace(a, b)
     return t

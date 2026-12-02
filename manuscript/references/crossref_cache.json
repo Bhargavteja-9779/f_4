@@ -12473,5 +12473,542 @@
 "issue": "2",
 "page": "100700",
 "article-number": "100700"
+},
+"10.1016/j.compbiomed.2016.09.008": {
+"author": [
+{
+"given": "Tarun",
+"family": "Pal",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Varun",
+"family": "Jaiswal",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Rajinder S.",
+"family": "Chauhan",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"DRPPP: A machine learning based tool for prediction of disease resistance proteins in plants"
+],
+"container-title": [
+"Computers in Biology and Medicine"
+],
+"issued": {
+"date-parts": [
+[
+2016,
+11
+]
+]
+},
+"volume": "78",
+"issue": null,
+"page": "42-48",
+"article-number": null
+},
+"10.1093/bioinformatics/btv714": {
+"author": [
+{
+"given": "Sandeep K.",
+"family": "Kushwaha",
+"sequence": "first",
+"affiliation": [
+{
+"name": "1 Department of Biology, Lund University, Ecology Building, Lund 22363, Sweden,"
+},
+{
+"name": "2 PlantLink, Department of Plant Protection, Swedish University of Agricultural Sciences, Alnarp, Sweden and"
+},
+{
+"name": "3 Bioinformatics Infrastructure for Life Sciences (BILS), Lund University, Lund, Sweden"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Pallavi",
+"family": "Chauhan",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "1 Department of Biology, Lund University, Ecology Building, Lund 22363, Sweden,"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Katarina",
+"family": "Hedlund",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "1 Department of Biology, Lund University, Ecology Building, Lund 22363, Sweden,"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Dag",
+"family": "Ahr\u00e9n",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "1 Department of Biology, Lund University, Ecology Building, Lund 22363, Sweden,"
+},
+{
+"name": "3 Bioinformatics Infrastructure for Life Sciences (BILS), Lund University, Lund, Sweden"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"NBSPred: a support vector machine-based high-throughput pipeline for plant resistance protein NBSLRR prediction"
+],
+"container-title": [
+"Bioinformatics"
+],
+"issued": {
+"date-parts": [
+[
+2015,
+12,
+9
+]
+]
+},
+"volume": "32",
+"issue": "8",
+"page": "1223-1225",
+"article-number": null
+},
+"10.7717/peerj.11683": {
+"author": [
+{
+"given": "Diego",
+"family": "Sim\u00f3n",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Laboratorio de Virolog\u00eda Molecular, Centro de Investigaciones Nucleares, Facultad de Ciencias, Universidad de la Rep\u00fablica, Montevideo, Uruguay"
+},
+{
+"name": "Laboratorio de Evoluci\u00f3n Experimental de Virus, Institut Pasteur de Montevideo, Montevideo, Uruguay"
+},
+{
+"name": "Laboratorio de Gen\u00f3mica Evolutiva, Departamento de Biolog\u00eda Celular y Molecular, Facultad de Ciencias, Universidad de la Rep\u00fablica, Montevideo, Uruguay"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Omar",
+"family": "Borsani",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Departamento de Biolog\u00eda Vegetal, Facultad de Agronom\u00eda, Universidad de la Rep\u00fablica, Montevideo,  Uruguay"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Carla Valeria",
+"family": "Filippi",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Departamento de Biolog\u00eda Vegetal, Facultad de Agronom\u00eda, Universidad de la Rep\u00fablica, Montevideo,  Uruguay"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"RFPDR: a random forest approach for plant disease resistance protein prediction"
+],
+"container-title": [
+"PeerJ"
+],
+"issued": {
+"date-parts": [
+[
+2022,
+4,
+22
+]
+]
+},
+"volume": "10",
+"issue": null,
+"page": "e11683",
+"article-number": "e11683"
+},
+"10.1093/bioadv/vbab033": {
+"author": [
+{
+"ORCID": "https://orcid.org/0000-0002-1998-1430",
+"authenticated-orcid": false,
+"given": "Sandeep K",
+"family": "Kushwaha",
+"sequence": "first",
+"affiliation": [
+{
+"name": "Department of Plant Breeding, Swedish University of Agricultural Sciences , Lomma 234 22, Sweden"
+},
+{
+"name": "Bioinformatics, National Institute of Animal Biotechnology , Hyderabad 500 032, India"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Inger",
+"family": "\u00c5hman",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Plant Breeding, Swedish University of Agricultural Sciences , Lomma 234 22, Sweden"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0003-4784-1723",
+"authenticated-orcid": false,
+"given": "Ther\u00e9se",
+"family": "Bengtsson",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Plant Breeding, Swedish University of Agricultural Sciences , Lomma 234 22, Sweden"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"ResCap: plant resistance gene prediction and probe generation pipeline for resistance gene sequence capture"
+],
+"container-title": [
+"Bioinformatics Advances"
+],
+"issued": {
+"date-parts": [
+[
+2021,
+1,
+1
+]
+]
+},
+"volume": "1",
+"issue": "1",
+"page": null,
+"article-number": "vbab033"
+},
+"10.1101/2023.11.25.568625": {
+"author": [
+{
+"given": "Vedikaa",
+"family": "Dhiman",
+"sequence": "first",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Soham",
+"family": "Biswas",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Asish Kumar",
+"family": "Swain",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-6745-749X",
+"authenticated-orcid": false,
+"given": "Ayan",
+"family": "Sadhukhan",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-7160-9209",
+"authenticated-orcid": false,
+"given": "Pankaj",
+"family": "Yadav",
+"sequence": "additional",
+"affiliation": [],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"Deep learning-based method to identify disease-resistance proteins in\n                  <i>Oryza sativa</i>\n                  and relative species"
+],
+"container-title": [],
+"issued": {
+"date-parts": [
+[
+2023,
+11,
+25
+]
+]
+},
+"volume": null,
+"issue": null,
+"page": null,
+"article-number": null
+},
+"10.3390/ijms232012176": {
+"author": [
+{
+"given": "Jose Cleydson F.",
+"family": "Silva",
+"sequence": "first",
+"affiliation": [
+{
+"name": "National Institute of Science and Technology in Plant-Pest Interactions, Bioagro, Vi\u00e7osa 36570-900, Brazil"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Marco Aur\u00e9lio",
+"family": "Ferreira",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Departament of Biochemistry and Molecular Biology, Universidade Federal de Vi\u00e7osa, Vi\u00e7osa 36570-900, Brazil"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-8107-7998",
+"authenticated-orcid": false,
+"given": "Thales F. M.",
+"family": "Carvalho",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Institute of Engineering, Science and Technology, Universidade Federal dos Vales do Jequitinhonha e Mucuri, Jana\u00faba 39447-814, Brazil"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0001-9536-1113",
+"authenticated-orcid": false,
+"given": "Fabyano F.",
+"family": "Silva",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Departament of Animal Science, Universidade Federal de Vi\u00e7osa, Vi\u00e7osa 36570-900, Brazil"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-4723-2349",
+"authenticated-orcid": false,
+"given": "Sabrina",
+"family": "de A. Silveira",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Department of Computer Science, Universidade Federal de Vi\u00e7osa, Vi\u00e7osa 36570-900, Brazil"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"given": "Sergio H.",
+"family": "Brommonschenkel",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Plant Pathology Department/Bioagro, Universidade Federal de Vi\u00e7osa, Vi\u00e7osa 36570-900, Brazil"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+},
+{
+"ORCID": "https://orcid.org/0000-0002-7986-1369",
+"authenticated-orcid": false,
+"given": "Elizabeth P. B.",
+"family": "Fontes",
+"sequence": "additional",
+"affiliation": [
+{
+"name": "Departament of Biochemistry and Molecular Biology, Universidade Federal de Vi\u00e7osa, Vi\u00e7osa 36570-900, Brazil"
+}
+],
+"role": [
+{
+"vocabulary": "crossref",
+"role": "author"
+}
+]
+}
+],
+"title": [
+"RLPredictiOme, a Machine Learning-Derived Method for High-Throughput Prediction of Plant Receptor-like Proteins, Reveals Novel Classes of Transmembrane Receptors"
+],
+"container-title": [
+"International Journal of Molecular Sciences"
+],
+"issued": {
+"date-parts": [
+[
+2022,
+10,
+12
+]
+]
+},
+"volume": "23",
+"issue": "20",
+"page": "12176",
+"article-number": null
 }
 }
