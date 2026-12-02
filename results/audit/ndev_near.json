@@ -1,0 +1,125 @@
+{
+ "ids": [
+  "C0LGP2",
+  "C0LGU5",
+  "F4JTU7",
+  "Q0WVM4",
+  "Q8VYT3",
+  "Q94AG2",
+  "Q9C9H7",
+  "Q9LJS2",
+  "Q9LMN6",
+  "Q9LMP1",
+  "Q9SHI3",
+  "Q9XIC7"
+ ],
+ "n_near": 12,
+ "n_dev": 69,
+ "pairs": [
+  {
+   "dev": "Q9LJS2",
+   "immune": "Q9LJS0",
+   "pid": 86.364
+  },
+  {
+   "dev": "Q9LMP1",
+   "immune": "Q39191",
+   "pid": 69.987
+  },
+  {
+   "dev": "Q9SHI3",
+   "immune": "Q9SHI4",
+   "pid": 69.388
+  },
+  {
+   "dev": "Q9LMN6",
+   "immune": "Q39191",
+   "pid": 67.56
+  },
+  {
+   "dev": "Q9XIC7",
+   "immune": "Q94F62",
+   "pid": 78.352
+  },
+  {
+   "dev": "Q94AG2",
+   "immune": "Q94F62",
+   "pid": 78.185
+  },
+  {
+   "dev": "C0LGP2",
+   "immune": "Q9C8I6",
+   "pid": 47.783
+  },
+  {
+   "dev": "Q9C9H7",
+   "immune": "Q9MA83",
+   "pid": 58.605
+  },
+  {
+   "dev": "F4JTU7",
+   "immune": "Q9ZUK7",
+   "pid": 42.773
+  },
+  {
+   "dev": "Q0WVM4",
+   "immune": "Q94F62",
+   "pid": 49.053
+  },
+  {
+   "dev": "Q8VYT3",
+   "immune": "Q94F62",
+   "pid": 51.155
+  },
+  {
+   "dev": "C0LGU5",
+   "immune": "Q94F62",
+   "pid": 48.067
+  }
+ ],
+ "E1_ndev_far": {
+  "called_R": 56,
+  "n": 57,
+  "rate": 0.9824561403508771,
+  "ci": [
+   0.9070925082143229,
+   0.9968963353485918
+  ]
+ },
+ "E5_dev_share_far": {
+  "arabidopsis": {
+   "n_with_homolog": 472,
+   "n_dev_far": 89,
+   "frac_dev": 0.1885593220338983
+  },
+  "maize": {
+   "n_with_homolog": 349,
+   "n_dev_far": 100,
+   "frac_dev": 0.28653295128939826
+  },
+  "potato": {
+   "n_with_homolog": 544,
+   "n_dev_far": 100,
+   "frac_dev": 0.18382352941176472
+  },
+  "rice": {
+   "n_with_homolog": 478,
+   "n_dev_far": 75,
+   "frac_dev": 0.15690376569037656
+  },
+  "soybean": {
+   "n_with_homolog": 926,
+   "n_dev_far": 197,
+   "frac_dev": 0.21274298056155508
+  },
+  "tomato": {
+   "n_with_homolog": 377,
+   "n_dev_far": 87,
+   "frac_dev": 0.23076923076923078
+  }
+ },
+ "E5_dev_share_far_crop_range": [
+  0.15690376569037656,
+  0.28653295128939826
+ ]
+}

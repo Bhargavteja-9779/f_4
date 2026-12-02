@@ -12,7 +12,7 @@ def make_sklearn(name, cfg, seed):
                                       min_samples_leaf=cfg.get("min_samples_leaf", 1), class_weight="balanced", n_jobs=4, random_state=seed)
     if name == "svm_cksaap":
         return make_pipeline(StandardScaler(), SVC(C=cfg.get("C", 1.0), gamma=cfg.get("gamma", "scale"), class_weight="balanced", random_state=seed))
-    if name in ("esm8m_lr", "esm35m_lr", "length_lr"):
+    if name in ("esm8m_lr", "esm35m_lr", "esm150m_lr", "esm650m_lr", "length_lr"):
         return make_pipeline(StandardScaler(), LogisticRegression(C=cfg.get("C", 1.0), class_weight="balanced", max_iter=5000))
     raise KeyError(name)
 
@@ -72,5 +72,7 @@ GRIDS = {  # v2 nested grids (PREREGISTRATION amendment A3)
  "svm_cksaap": [dict(C=c, gamma=g) for c in (1, 10) for g in ("scale", 1e-4)],
  "esm8m_lr": [dict(C=c) for c in (1e-3, 1e-2, 1e-1, 1)],
  "esm35m_lr": [dict(C=c) for c in (1e-3, 1e-2, 1e-1, 1)],
+ "esm150m_lr": [dict(C=c) for c in (1e-3, 1e-2, 1e-1, 1)],   # A10, same grid
+ "esm650m_lr": [dict(C=c) for c in (1e-3, 1e-2, 1e-1, 1)],
  "length_lr": [dict(C=1.0)],
 }

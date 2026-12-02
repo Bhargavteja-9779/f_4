@@ -8,10 +8,13 @@ from rprot import sets, e2_cv, e2v2, models
 OUT = os.path.join(sets.ROOT, "results", "runs_v2", "E3")
 METHODS = ["length_lr", "rf_aacdpc", "svm_cksaap", "esm8m_lr", "esm35m_lr", "blast_nn"]
 DROP_DOMINANT = os.environ.get("E3_DROP_DOMINANT") == "1"
+NDEV_FAR = os.environ.get("E3_EXCLUDE_NDEV_NEAR") == "1"   # amendment A10 item 2: drop developmental receptors near an immune positive
+SUF = "_dropdom" if DROP_DOMINANT else ("_ndevfar" if NDEV_FAR else "")
 CKPT_EVERY = int(os.environ.get("E3_CKPT_EVERY", "25"))   # amendment A8 sensitivity: refit without the largest clu30 cluster
 def subset():
     d = sets.load_benchmark(); s = d[d.matched_sub].reset_index(drop=True); s["y"] = (s.grp == "P").astype(int)
     if DROP_DOMINANT: s = s[s.clu30 != s.clu30.value_counts().idxmax()].reset_index(drop=True)
+    if NDEV_FAR: near = set(json.load(open(os.path.join(sets.ROOT, "results", "audit", "ndev_near.json")))["ids"]); s = s[~s.id.isin(near)].reset_index(drop=True)
     return s
 def folds(s, protocol, seed, k=5):
     from sklearn.model_selection import StratifiedKFold, StratifiedGroupKFold
@@ -46,18 +49,18 @@ def cv_scores(method, s, X, y, protocol, seed, tune=True):
 def run(methods=METHODS, n_perm=2000):
     s = subset(); os.makedirs(OUT, exist_ok=True)
     meta = dict(n_pos=int(s.y.sum()), n_neg=int((1 - s.y).sum()), n_clusters=int(s.clu30.nunique()), by_arch=pd.crosstab(s.arch, s.label).to_dict())
-    json.dump(meta, open(os.path.join(OUT, "subset_dropdom.json" if DROP_DOMINANT else "subset.json"), "w"), indent=1)
+    json.dump(meta, open(os.path.join(OUT, f"subset{SUF}.json"), "w"), indent=1)
     rng = np.random.default_rng(sets.SEED)
     if "blast_nn" in methods:   # restrict the all-vs-all table to the E3 subset once (speed)
         t = e2_cv.blast_table(); ids = set(s.id); e2_cv._BL = t[t.q.isin(ids) & t.s.isin(ids)].copy()
     for method in methods:
         X = e2_cv.feats(s, method); od = os.path.join(OUT, method); os.makedirs(od, exist_ok=True)
-        res_p = os.path.join(od, "results_dropdom.json" if DROP_DOMINANT else "results.json")
+        res_p = os.path.join(od, f"results{SUF}.json")
         if os.path.exists(res_p): continue
         R = {}
         # checkpoint (resume within a method): ten-seed CV results, permutation null so far and the exact RNG state, so a resumed
         # run gives the same numbers as an uninterrupted one. Written every CKPT_EVERY permutations; removed when results are written.
-        ck_p = os.path.join(od, "checkpoint_dropdom.json" if DROP_DOMINANT else "checkpoint.json")
+        ck_p = os.path.join(od, f"checkpoint{SUF}.json")
         ck = json.load(open(ck_p)) if os.path.exists(ck_p) else {}
         if ck.get("rng_state") and ck.get("n_perm") == n_perm: rng.bit_generator.state = ck["rng_state"]
         else: ck = {"n_perm": n_perm, "protocols": {}}
@@ -65,7 +68,7 @@ def run(methods=METHODS, n_perm=2000):
             ck["rng_state"] = rng.bit_generator.state; tmp = ck_p + ".part"; json.dump(ck, open(tmp, "w")); os.replace(tmp, ck_p)
         for protocol in ("cluster30", "random"):
             cp = ck["protocols"].setdefault(protocol, {})
-            pred_p = os.path.join(od, f"predictions_{protocol}{'_dropdom' if DROP_DOMINANT else ''}.csv.gz")
+            pred_p = os.path.join(od, f"predictions_{protocol}{SUF}.csv.gz")
             if "aucs" in cp and os.path.exists(pred_p):
                 aucs = cp["aucs"]; pdf = pd.read_csv(pred_p); preds = [pdf[f"seed{i}"].values for i in range(10)]
             else:

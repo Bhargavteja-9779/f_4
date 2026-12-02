@@ -17,6 +17,8 @@ def feats(d, method):
     if method == "dpccnn": return features.table(d.seq, "dpc")
     if method == "esm8m_lr": return features.esm_embed(d.id.tolist(), d.seq.tolist(), tag="esm8m")
     if method == "esm35m_lr": return features.esm_embed(d.id.tolist(), d.seq.tolist(), model_name="facebook/esm2_t12_35M_UR50D", tag="esm35m")
+    if method == "esm150m_lr": return features.esm_embed(d.id.tolist(), d.seq.tolist(), model_name="facebook/esm2_t30_150M_UR50D", tag="esm150m")   # A10
+    if method == "esm650m_lr": return features.esm_embed(d.id.tolist(), d.seq.tolist(), model_name="facebook/esm2_t33_650M_UR50D", tag="esm650m")   # A10
     if method == "length_lr": return np.log(d.length.values.astype(float))[:, None]
     return None
 
