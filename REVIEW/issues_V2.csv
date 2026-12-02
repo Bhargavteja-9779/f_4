@@ -1,0 +1,18 @@
+id,round,severity,summary
+V2-1,V2,FATAL,"Integrity: A7 robustness criterion called 'pre-registered' (Abstract, L55, L87) but committed after v2 BLAST E3 result and drop_dominant existed; L31/L67 say every change fixed before results seen, false for A6-A8"
+V2-2,V2,MINOR,"L55 says 10 E3 tests (six methods, two protocols) = 12; family incomplete while rf pending"
+V2-3,V2,MAJOR,"Table 4 and Fig 5 stale: two methods only, Holm p 0.002 vs 0.005, no protocol column; Fig 5 legend says ten-seed means but points are seed-0"
+V2-4,V2,MODERATE,Supplementary Table S5 stale (BLAST+length only; Holm 0.778 vs 1.0); L87 cites it for ESM2-35M value absent
+V2-5,V2,MODERATE,"Supplementary Table S1 hyperparameters is v1 (DPC-CNN, ESM2-35M C=0.03 outside v2 grid)"
+V2-6,V2,MAJOR,16-article FPS audit: only 11/16 scored; several not sequence predictors; L23/L109 call all 16 predictor papers; no inclusion criteria/date
+V2-7,V2,MODERATE,Abstract says external set shows immune-vs-developmental discrimination does not generalise; external set has no developmental receptors (L99)
+V2-8,V2,MODERATE,"L71 says run_all.py reproduces every result but it does not run E5, S-A8 refit or PRGdb audit"
+V2-9,V2,MINOR,"86% Arabidopsis (L111) hand-typed; applies to dev receptors only (immune 73%, combined 82%)"
+V2-10,V2,MINOR,E5 immune reference 516 counts duplicates (415+101) vs 471 unique positives; unexplained
+V2-11,V2,MINOR,"Favourable rounding L81/L83: 'at least 0.99' (rf 0.989), 'above 0.96' (0.957), 'ESM2 near 0.95' (0.91)"
+V2-12,V2,MINOR,Abstract pairs ten-seed mean 0.62 with seed-0 p 0.26 (seed-0 AUROC 0.609)
+V2-13,V2,MINOR,L51 'their cluster in test fold' wrong for random CV
+V2-14,V2,MINOR,Presentation: Fig 1 text overflow; figures/tables/supp tables cited out of order; TIFF lacks DPI; 'Duhan et al.' vs two authors
+V2-15,V2,MINOR,Side documents inconsistent: cover letter 'no method separates robustly'; selected_journal.md names Plant Breeding; matrix.csv mixed delimiters
+V2-16,V2,MODERATE,"A1 item 8 secondary analyses (40/60/90% clustering sensitivity, MCC, Brier/ECE, Newcombe, implied precision) neither computed nor declared as deviations"
+V2-17,V2,MINOR,Shallow clone: pre-registration timestamps not checkable locally (note in reproducibility docs)

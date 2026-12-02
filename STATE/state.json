@@ -30,9 +30,9 @@
     "published training sets of PRGminer/prPred (raw GitHub)"
   ],
   "review_round": 5,
-  "open_fatal": 3,
-  "open_major": 16,
-  "open_moderate": 27,
+  "open_fatal": 2,
+  "open_major": 9,
+  "open_moderate": 21,
   "novelty_iteration": 1,
   "benchmark_score": 41,
   "benchmark_gate_passed": true,
@@ -41,5 +41,5 @@
   "session_seq": 3,
   "working_branch": "claude/upbeat-allen-bmwqow",
   "last_commit": null,
-  "updated_utc": "2026-12-01T23:41:22+00:00"
+  "updated_utc": "2026-12-02T03:22:18+00:00"
 }

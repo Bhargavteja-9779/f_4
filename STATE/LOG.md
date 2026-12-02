@@ -23,3 +23,4 @@
 - 2026-12-01T23:51Z [G.E3] svm_cksaap S-A8 done.
 - 2026-12-02T03:11Z [G.E3] svm_cksaap A6 done; worker restart killed rf runs -> restarted (rf_aacdpc both variants).
 - 2026-12-02T03:13Z [J.rev] E3 learned-method wording -> pre-registered criterion (ESM2-35M nominal p 0.04, Holm 0.28; dropdom 0.38).
+- 2026-12-02T03:22Z [J.3b] verifier cycle 2: 72 issues checked (30 closed, 4 justified, 34 partial, 1 open, 3 human); 17 new problems logged as V2-1..17 (V2-1 FATAL integrity wording of A7).

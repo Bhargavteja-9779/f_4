@@ -4,8 +4,8 @@ REVIEW/issues_R<nn>.csv, with status taken from the most recent verifier file (R
 Authors never set status; only verifier files do. Unverified issues are 'open'."""
 import csv, glob, os, re
 rows = {}
-for f in sorted(glob.glob("REVIEW/issues_R*.csv")):
-    rnd = re.search(r"issues_(R\d+\w*)\.csv", f).group(1)
+for f in sorted(glob.glob("REVIEW/issues_R*.csv")+glob.glob("REVIEW/issues_V*.csv")):
+    rnd = re.search(r"issues_(R\d+\w*|V\d+)\.csv", f).group(1)
     for r in csv.DictReader(open(f)):
         summ = r.get("summary") or r.get("evidence") or ""
         rows[r["id"]] = dict(id=r["id"], round=r.get("round") or rnd, severity=r["severity"], summary=" ".join(summ.split())[:300],
