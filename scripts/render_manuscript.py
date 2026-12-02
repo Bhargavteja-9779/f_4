@@ -18,6 +18,7 @@ def fmt(v, f):
     if f == "ci3": lo, hi = (v[-2], v[-1]); return f"{lo:.3f}–{hi:.3f}"
     if f == "ci1pct": lo, hi = (v[-2], v[-1]); return f"{100*lo:.1f}–{100*hi:.1f}%"
     if f == "ci0pct": lo, hi = (v[-2], v[-1]); return f"{100*lo:.0f}–{100*hi:.0f}%"
+    if f == "ci0": lo, hi = (v[-2], v[-1]); return f"{lo:.0f}–{hi:.0f}"
     if f == "ci2": lo, hi = (v[-2], v[-1]); return f"{lo:.2f}–{hi:.2f}"
     if f == "pt3": return f"{v[0]:.3f}"
     if f == "p": return "<0.001" if v < 0.001 else f"{v:.3f}"

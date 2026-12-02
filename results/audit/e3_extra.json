@@ -1,0 +1,62 @@
+{
+ "subclass_rule_auroc": 0.7291395045632333,
+ "folds_seed0": [
+  {
+   "fold": 0,
+   "n": 48,
+   "immune": 13,
+   "developmental": 35,
+   "clusters": 1
+  },
+  {
+   "fold": 1,
+   "n": 10,
+   "immune": 2,
+   "developmental": 8,
+   "clusters": 2
+  },
+  {
+   "fold": 2,
+   "n": 12,
+   "immune": 4,
+   "developmental": 8,
+   "clusters": 2
+  },
+  {
+   "fold": 3,
+   "n": 9,
+   "immune": 5,
+   "developmental": 4,
+   "clusters": 2
+  },
+  {
+   "fold": 4,
+   "n": 6,
+   "immune": 2,
+   "developmental": 4,
+   "clusters": 4
+  }
+ ],
+ "blast_masked": {
+  "none": {
+   "auroc": 0.8449709114414996,
+   "frac_with_any_hit": 1.0
+  },
+  "lt90": {
+   "auroc": 0.8449709114414996,
+   "frac_with_any_hit": 1.0
+  },
+  "lt70": {
+   "auroc": 0.8449709114414996,
+   "frac_with_any_hit": 1.0
+  },
+  "lt50": {
+   "auroc": 0.8424886877828056,
+   "frac_with_any_hit": 1.0
+  },
+  "lt40": {
+   "auroc": 0.8228183581124757,
+   "frac_with_any_hit": 1.0
+  }
+ }
+}

@@ -69,4 +69,9 @@ if "E2_boot" in S:
         for key, a in tb["auroc"].items():
             m, prot = key.split("__"); rows.append(dict(tier=t, method=NAMES.get(m, m), protocol=prot, auroc=round(a["auroc"], 3), ci95=f"{a['ci'][0]:.3f}-{a['ci'][1]:.3f}", n_boot_dropped=a["n_dropped"]))
     pd.DataFrame(rows).to_csv("supplementary/tableS5_bootstrap.csv", index=False)
+if "E3_extra" in S:   # Supplementary Table S7: E3 descriptives (subclass rule, per-fold composition, BLAST with masked hits)
+    X = S["E3_extra"]; rows = [dict(analysis="subclass rule (LRR-RLP indicator)", detail="", value=round(X["subclass_rule_auroc"], 3))]
+    rows += [dict(analysis="BLAST seed-0 cluster-disjoint AUROC, hits masked", detail=k, value=round(v["auroc"], 3)) for k, v in X["blast_masked"].items()]
+    rows += [dict(analysis="seed-0 cluster-disjoint fold", detail=f"fold {r['fold']}", value=f"{r['n']} proteins ({r['immune']} immune, {r['developmental']} developmental), {r['clusters']} clusters") for r in X["folds_seed0"]]
+    pd.DataFrame(rows).to_csv("supplementary/tableS7_e3_descriptives.csv", index=False)
 print("tables written:", sorted(os.listdir("tables")))

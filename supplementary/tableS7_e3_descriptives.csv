@@ -1,0 +1,12 @@
+analysis,detail,value
+subclass rule (LRR-RLP indicator),,0.729
+"BLAST seed-0 cluster-disjoint AUROC, hits masked",none,0.845
+"BLAST seed-0 cluster-disjoint AUROC, hits masked",lt90,0.845
+"BLAST seed-0 cluster-disjoint AUROC, hits masked",lt70,0.845
+"BLAST seed-0 cluster-disjoint AUROC, hits masked",lt50,0.842
+"BLAST seed-0 cluster-disjoint AUROC, hits masked",lt40,0.823
+seed-0 cluster-disjoint fold,fold 0,"48 proteins (13 immune, 35 developmental), 1 clusters"
+seed-0 cluster-disjoint fold,fold 1,"10 proteins (2 immune, 8 developmental), 2 clusters"
+seed-0 cluster-disjoint fold,fold 2,"12 proteins (4 immune, 8 developmental), 2 clusters"
+seed-0 cluster-disjoint fold,fold 3,"9 proteins (5 immune, 4 developmental), 2 clusters"
+seed-0 cluster-disjoint fold,fold 4,"6 proteins (2 immune, 4 developmental), 4 clusters"

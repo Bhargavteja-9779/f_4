@@ -180,4 +180,7 @@ if os.path.exists("results/audit/error_analysis.json"):   # R00-13, R00-4 (scrip
                        ext40_lysm_rlp=_k.get("LysM-RLP", {"n": 0, "called": 0}), ext40_none=_k.get("none", {"n": 0, "called": 0}),
                        ext40_n_missed=len(_e["keep40"]["missed"]), ara_none=_e["arabidopsis_none_calls"])
 R["sets"] = {k: int(v) for k, v in sets.load_benchmark().label.value_counts().items()}   # benchmark label counts after de-duplication (R02-11)
+if os.path.exists("results/audit/e3_extra.json"):   # R04-3, R11-6, R11-7 (scripts/e3_extra.py)
+    R["E3_extra"] = json.load(open("results/audit/e3_extra.json")); _f = R["E3_extra"]["folds_seed0"]
+    R["E3_extra"]["largest_fold"] = max(_f, key=lambda r: r["n"]); _o = [r for r in _f if r is not R["E3_extra"]["largest_fold"]]; R["E3_extra"]["clusters_per_fold_range"] = [min(r["clusters"] for r in _o), max(r["clusters"] for r in _o)]
 json.dump(R, open("results/statistics_v2.json", "w"), indent=1, default=float); print("written statistics_v2.json; keys:", list(R))
