@@ -67,4 +67,18 @@ if "E4" in S:
     ax1.set_yticks(range(len(cats))); ax1.set_yticklabels([lab6.get(c, c) for c in cats], fontsize=6.5); ax1.set_xlim(0, 1.35); ax1.set_xticks([0, 0.5, 1.0]); ax1.set_xlabel("Fraction called R"); ax1.set_title("(A) Calls within architecture", fontsize=8)
     v = [a["calls_by_arch"].get(c, 0) for c in cats]; ax2.barh(range(len(cats)), v, color=col); ax2.set_yticks(range(len(cats))); ax2.set_yticklabels([])
     ax2.set_xlabel("Number of R calls"); ax2.set_title(f"(B) Composition of {a['n_called']:,} calls", fontsize=8); fig.tight_layout(); save(fig, "fig6_arabidopsis")
+# Fig 7 perturbation attribution (E5)
+if os.path.exists("results/runs_v2/E5/predictions.csv.gz"):
+    P5 = pd.read_csv("results/runs_v2/E5/predictions.csv.gz")
+    order = [("dpc", "Dipeptide-preserving\nshuffle"), ("deldom", "Delete architecture\ndomain"),
+             ("delctrl", "Delete non-domain\ncontrol"), ("aa", "Single-residue\nshuffle")]
+    data = [(P5["p_" + k] - P5["p_orig"]).values for k, _ in order]
+    fig, ax = plt.subplots(figsize=(7.1, 3.0))
+    bp = ax.boxplot(data, vert=True, showfliers=False, widths=0.6, patch_artist=True, medianprops=dict(color="black"))
+    for patch, c in zip(bp["boxes"], [OI[2], OI[0], OI[5], OI[3]]): patch.set_facecolor(c); patch.set_alpha(0.8)
+    ax.axhline(0, color="0.4", lw=0.8, ls=":")
+    ax.set_xticks(range(1, len(order) + 1)); ax.set_xticklabels([t for _, t in order], fontsize=7)
+    ax.set_ylabel("Change in released R-probability\n(perturbed − original)")
+    ax.set_title("Released PRGminer call versus input perturbation", fontsize=8)
+    fig.tight_layout(); save(fig, "fig7_perturbation")
 print(sorted(os.listdir("figures")))

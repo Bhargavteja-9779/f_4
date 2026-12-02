@@ -20,6 +20,11 @@ def table(seqs, kind):
     f = {"aac": aac, "dpc": dpc, "cksaap": cksaap}[kind]
     return np.vstack([f(s) for s in seqs]).astype(np.float32)
 
+# Pinned HuggingFace model revisions (R04-7 reproducibility; commit SHAs as downloaded 2026-12-02)
+ESM_REV = {"facebook/esm2_t6_8M_UR50D": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+           "facebook/esm2_t12_35M_UR50D": "6fbf070e65b0b7291e7bbcd451118c216cff79d8"}
+
+
 def esm_embed(ids, seqs, model_name="facebook/esm2_t6_8M_UR50D", tag="esm8m", batch_tokens=12000, window=1022):
     """Mean-pooled last-layer embeddings; sequences > window residues: mean over non-overlapping windows. Cached per id."""
     import torch
@@ -28,7 +33,7 @@ def esm_embed(ids, seqs, model_name="facebook/esm2_t6_8M_UR50D", tag="esm8m", ba
     cache = dict(np.load(path, allow_pickle=True)) if os.path.exists(path) else {}
     todo = [(i, s) for i, s in zip(ids, seqs) if i not in cache]
     if todo:
-        torch.set_num_threads(os.cpu_count()); tok = AutoTokenizer.from_pretrained(model_name); m = AutoModel.from_pretrained(model_name).eval()
+        torch.set_num_threads(os.cpu_count()); rev = ESM_REV.get(model_name); tok = AutoTokenizer.from_pretrained(model_name, revision=rev); m = AutoModel.from_pretrained(model_name, revision=rev).eval()
         chunks = []  # (id, chunk_seq)
         for i, s in todo:
             for st in range(0, len(s), window): chunks.append((i, s[st:st + window]))
