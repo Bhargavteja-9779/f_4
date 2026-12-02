@@ -105,12 +105,12 @@ R12-4,R12,MODERATE,"A5 committed after the v2 run campaign began (first run 08:3
 R12-5,R12,MINOR,"Results renders 68/69 as ""99%"" (pct0); Abstract renders it ""98.6%"" (pct1). Both machine-rendered, inconsistent precision.",closed,,REVIEW/issues_verified_cycle2.csv
 R12-6,R12,MINOR,"E3 permutation p-values use seed 0 only (p_perm_seed0) against a seed-0 null, while the reported AUROC (e.g. BLAST 0.845) is the ten-seed mean; p-value and point estimate are not the same quantity.",closed,,REVIEW/issues_verified_cycle2.csv
 R12-7,R12,MINOR,"DATASETS.md lists N_dev 68 and P_imm_exp 54 (v1 counts); v2 uses N_dev 69 and P 471 (statistics_v2.json, LEAKAGE_AUDIT.md).",closed,,REVIEW/issues_verified_cycle2.csv
-R13-1,R13,major,"Figure 5 omits the headline refit-without-cluster BLAST result (0.61); its ""drop dominant cluster"" cross shows 0.776 (removal from evaluation) and suggests the signal is robust, opposite to the abstract",open,,REVIEW/issues_R13.csv
-R13-2,R13,moderate,"Abstract/title generalise to ""these tools"" though only the released PRGminer was run unchanged; others are re-implementations or not evaluated",open,,REVIEW/issues_R13.csv
-R13-3,R13,moderate,"Abstract omits that 36% of Arabidopsis calls (674/1855) are neither receptor nor kinase, central to the base-rate/precision argument",open,,REVIEW/issues_R13.csv
-R13-4,R13,minor,"Method-label acronyms (CKSAAP, AAC/DPC, BLAST-NN) undefined in figure captions, unreadable to a captions-only reader",open,,REVIEW/issues_R13.csv
-R13-5,R13,minor,"Title says ""developmental receptor kinases"" but the developmental/dual set includes LRR receptor-like proteins without a kinase domain",open,,REVIEW/issues_R13.csv
-R13-6,R13,minor,Figure 2 x-axis category labels overlap/run together (ImmuneDevelopmental; GenericLength-matched),open,,REVIEW/issues_R13.csv
+R13-1,R13,MAJOR,"Figure 5 omits the headline refit-without-cluster BLAST result (0.61); its ""drop dominant cluster"" cross shows 0.776 (removal from evaluation) and suggests the signal is robust, opposite to the abstract",open,,REVIEW/issues_R13.csv
+R13-2,R13,MODERATE,"Abstract/title generalise to ""these tools"" though only the released PRGminer was run unchanged; others are re-implementations or not evaluated",open,,REVIEW/issues_R13.csv
+R13-3,R13,MODERATE,"Abstract omits that 36% of Arabidopsis calls (674/1855) are neither receptor nor kinase, central to the base-rate/precision argument",open,,REVIEW/issues_R13.csv
+R13-4,R13,MINOR,"Method-label acronyms (CKSAAP, AAC/DPC, BLAST-NN) undefined in figure captions, unreadable to a captions-only reader",open,,REVIEW/issues_R13.csv
+R13-5,R13,MINOR,"Title says ""developmental receptor kinases"" but the developmental/dual set includes LRR receptor-like proteins without a kinase domain",open,,REVIEW/issues_R13.csv
+R13-6,R13,MINOR,Figure 2 x-axis category labels overlap/run together (ImmuneDevelopmental; GenericLength-matched),open,,REVIEW/issues_R13.csv
 V2-1,V2,FATAL,"Integrity: A7 robustness criterion called 'pre-registered' (Abstract, L55, L87) but committed after v2 BLAST E3 result and drop_dominant existed; L31/L67 say every change fixed before results seen, false for A6-A8",closed,,REVIEW/issues_verified_cycle3.csv
 V2-2,V2,MINOR,"L55 says 10 E3 tests (six methods, two protocols) = 12; family incomplete while rf pending",closed,,REVIEW/issues_verified_cycle3.csv
 V2-3,V2,MAJOR,"Table 4 and Fig 5 stale: two methods only, Holm p 0.002 vs 0.005, no protocol column; Fig 5 legend says ten-seed means but points are seed-0",closed,,REVIEW/issues_verified_cycle3.csv
