@@ -1,0 +1,12 @@
+{
+ "n": 540,
+ "perturbations": [
+  "orig",
+  "dpc",
+  "aa",
+  "deldom",
+  "delctrl"
+ ],
+ "euler_fail": 4,
+ "ctrl_fail": 126
+}
