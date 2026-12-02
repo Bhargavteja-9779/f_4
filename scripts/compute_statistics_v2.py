@@ -100,6 +100,8 @@ if os.path.exists("results/runs_v2/E3/subset.json"):
         v["a7_robust"] = bool(a < 0.05 and dd is not None and dd > v["null_q95"])   # A7 criterion
     R["E3"]["holm_family_size"] = len(pv)
     R["E3"]["n_robust"] = int(sum(R["E3"]["methods"][m][pr].get("a7_robust", False) for (m, pr) in pv))
+    _b = sets.load_benchmark(); _s = _b[_b.matched_sub]; _ath = _s.taxon_id == 3702   # species composition of the E3 subset (R05-2, V2-9)
+    R["E3"]["arabidopsis_frac"] = dict(dev=float(_ath[_s.grp != "P"].mean()), imm=float(_ath[_s.grp == "P"].mean()), all=float(_ath.mean()))
     R["E3"]["min_detectable_range"] = [min(v["cluster30"]["null_q95"] for v in R["E3"]["methods"].values()),
                                        max(v["cluster30"]["null_q95"] for v in R["E3"]["methods"].values())]
 # ---------------- S-A8: refit without the dominant cluster (sensitivity)
@@ -146,7 +148,11 @@ if E5:
     R["E5"]["score_auroc_range"] = [min(vals), max(vals)]
     R["E5"]["n_called_total_crops"] = int(sum(E5[k]["n_called"] for k in crops))
     lab = pd.read_csv("data/processed/rprot_proteins.tsv", sep="\t").label
-    R["E5"]["n_ref_imm"] = int(lab.isin(["P_imm_exp", "P_refplantnlr"]).sum()); R["E5"]["n_ref_dev"] = int((lab == "N_dev").sum()); R["E5"]["n_ref_dual"] = int((lab == "D_dual").sum())
+    _p = pd.read_csv("data/processed/rprot_proteins.tsv", sep="\t"); _p = _p[_p.label.isin(["P_imm_exp", "P_refplantnlr", "N_dev", "D_dual"])]
+    _cls = _p.groupby("seq_sha1").label.agg(lambda x: {("P_imm_exp" if l == "P_refplantnlr" else l) for l in x})
+    # unique sequences per class; identical sequences occur only within the immune class (RefPlantNLR and Swiss-Prot entries)
+    R["E5"]["n_ref_imm"] = int(_cls.map(lambda c: c == {"P_imm_exp"}).sum()); R["E5"]["n_ref_dev"] = int(_cls.map(lambda c: c == {"N_dev"}).sum())
+    R["E5"]["n_ref_dual"] = int(_cls.map(lambda c: c == {"D_dual"}).sum()); R["E5"]["n_ref_entries"] = int(len(_p)); R["E5"]["n_ref_crossclass_dups"] = int((_cls.map(len) > 1).sum())
     R["E5"]["nlr_rule_dev_total"] = int(sum(E5[k]["id40"]["nlr_rule_dev"] for k in E5))
 # ---------------- R11-9 audit: labelled receptors in PRGdb reference sets
 if os.path.exists("results/audit/ndev_in_prgdb.json"):

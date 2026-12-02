@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Single entry point (v2).
   python run_all.py --mode quick   # minutes on CPU: every code path on a small subsample -> results/quick/
-  python run_all.py --mode full    # build data, E1-E4 and E2/E3 development runs, statistics, tables, figures (resumes via DONE markers)
+  python run_all.py --mode full    # build data, E1-E5, E2/E3 runs incl. S-A8, audits, statistics, tables, figures (resumes via DONE markers)
   python run_all.py --mode full --release --reason "<why>"   # also the one logged external evaluation
 Prerequisites: scripts/setup_env.sh (tools), python scripts/get_data_rprot.py (data + checksums),
 PYTHONPATH=src python -m rprot.build_sets && python -m rprot.splits (deterministic; outputs committed)."""
@@ -22,6 +22,12 @@ def main():
     e1e4v2.e1(); e1e4v2.e4()
     for m in (x.methods or E2): e2v2.run(m)
     e3v2.run([m for m in (x.methods or E3) if m in E3])
+    # S-A8 sensitivity: identical E3 design refitted without the largest clu30 cluster (separate process: flag read at import)
+    subprocess.run([sys.executable, "-m", "rprot.e3v2", *[m for m in (x.methods or E3) if m in E3]], check=True, cwd=ROOT,
+                   env={**os.environ, "E3_DROP_DOMINANT": "1", "PYTHONPATH": os.path.join(ROOT, "src")})
+    from rprot import e5                                  # E5 crop proteomes (amendment A7)
+    for sp in e5.SPECIES: e5.run(sp)
+    sh("scripts/audit_prgdb.py"); sh("scripts/fps_audit_summary.py")
     if x.release:
         from rprot import release_v2; release_v2.run(x.reason)
     sh("scripts/compute_statistics_v2.py"); sh("scripts/make_tables.py"); sh("scripts/make_figures.py")
