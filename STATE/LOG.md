@@ -22,3 +22,4 @@
 - 2026-12-01T23:48Z [G.E3] esm35m_lr A6 done.
 - 2026-12-01T23:51Z [G.E3] svm_cksaap S-A8 done.
 - 2026-12-02T03:11Z [G.E3] svm_cksaap A6 done; worker restart killed rf runs -> restarted (rf_aacdpc both variants).
+- 2026-12-02T03:13Z [J.rev] E3 learned-method wording -> pre-registered criterion (ESM2-35M nominal p 0.04, Holm 0.28; dropdom 0.38).
