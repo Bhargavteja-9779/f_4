@@ -1,4 +1,13 @@
-# HANDOFF (updated 2026-12-02, session 6)
+# HANDOFF (updated 2026-12-02, session 7, branch claude/upbeat-allen-bmwqow)
+## Session 7
+- C.0: ff-merged claude/admiring-wright-yprb6r (session 6, contains every other branch) into claude/upbeat-allen-bmwqow.
+- FIX for the recurring blocker: src/rprot/e3v2.py now checkpoints within a method (ten-seed CV results, permutation null so far, exact RNG state; every 25 perms) to results/runs_v2/E3/<method>/checkpoint[_dropdom].json. A resumed run reproduces an uninterrupted run exactly (tests/test_e3_checkpoint.py). Checkpoints are committed, so progress survives account switches.
+- RUNNING (started ~16:00Z): rf_aacdpc A6 and S-A8 in parallel (logs/e3_rf_s7.log, logs/e3_rf_dd_s7.log) + scripts/autocommit_rf.sh (commits/pushes rf checkpoints every 15 min).
+- IF KILLED: just rerun (they resume from the committed checkpoint):
+  `PYTHONPATH=src OMP_NUM_THREADS=2 python -m rprot.e3v2 rf_aacdpc` and `E3_DROP_DOMINANT=1 PYTHONPATH=src OMP_NUM_THREADS=2 python -m rprot.e3v2 rf_aacdpc`, plus `bash scripts/autocommit_rf.sh &`.
+- Then follow 'Next actions' below (session 6).
+
+# (session 6 handoff follows)
 ## Session 6 (branch claude/admiring-wright-yprb6r) — merge of two parallel lines + E6 integration
 - C.0: discovered TWO independent session-2 lines both branched from base 631ac7c and never merged:
   * MAIN = claude/kind-euler-owjek1 (5 sessions; verifier cycles 2+3; reviews through R13; E5 crop proteomes; S-A8). ff-merged into this push branch.
