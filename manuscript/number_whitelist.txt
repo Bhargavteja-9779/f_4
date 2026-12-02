@@ -32,3 +32,4 @@
 1.18.1 SciPy version
 2.12.0 BLAST+ version
 95.7 published PRGminer independent-test accuracy (Duhan and Kaundal, 2025; literature/matrix.csv)
+1.5 Tukey box-plot whisker reach in interquartile ranges (matplotlib default; Figure 8 legend)
