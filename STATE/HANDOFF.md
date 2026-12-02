@@ -1,5 +1,9 @@
 # HANDOFF (updated 2026-12-02, session 5)
-## Session 5 (branch claude/kind-euler-owjek1)
+## Session 5 (branch claude/kind-euler-owjek1) — STOPPED on user request (account limit)
+- STOPPED: rf_aacdpc E3 A6 + S-A8 killed before finishing (no results.json); restart both commands under 'Stopped' below FIRST (start from scratch, ~2-3 h).
+- STOPPED: reviews R06, R07, R09 killed before writing output; relaunch with REVIEW/reviewer_brief_v3.md. R13 DONE (Minor; fixes applied; Fig 5/Fig 2 code changed, figures need regenerating via make_figures.py after rf).
+- After rf: compute_statistics_v2 -> secondary_v2 -> compute_statistics_v2 -> e3_strata.py (adds rf) -> compute_statistics_v2 -> make_tables -> make_figures -> render_manuscript -> check_numbers -> style_lint -> build_docx.
+- Then verifier (fresh subagent) on V3-1..9, R13, and remaining partials; R08 reproduction, R10 AE; full review cycle.
 - C.0: ff-merged claude/lucid-bell-ie00sm (session 4, most advanced). Default env again; `pip install -r requirements.txt && apt-get install -y ncbi-blast+ hmmer` OK; verify_state OK.
 - RUNNING (background, started ~05:45Z): rf_aacdpc E3 A6 and S-A8 (logs/e3_rf.log, logs/e3_rf_dropdom.log; logs/ is gitignored). If the session dies, rerun the two commands under 'Stopped' below.
 - RUNNING: independent verifier cycle 3 on all open/partial issues -> REVIEW/verification_cycle3.{csv,md}.

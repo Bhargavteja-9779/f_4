@@ -42,3 +42,4 @@
 - 2026-12-02T05:12Z [stop] rf runs killed on user request (account limit); state + HANDOFF updated.
 - 2026-12-02T07:47Z [resume] session 5: C.0 ff-merged claude/lucid-bell-ie00sm into claude/kind-euler-owjek1; Default env, pip requirements + apt blast/hmmer OK; verify_state OK.
 - 2026-12-02T08:11Z [J.3b] verifier cycle 3 merged; V3 + R00-4/R01-6/R04-3/V2-6/R02-1 fixes; stats B=2000; reviews R06/R07/R09/R13 launched.
+- 2026-12-02T08:15Z [stop] rf runs and reviews R06/R07/R09 stopped on user request (account limit); state + HANDOFF updated.

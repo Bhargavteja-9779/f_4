@@ -19,7 +19,7 @@
     "H",
     "K.3"
   ],
-  "next_action": "Wait for rf_aacdpc E3 (A6 + S-A8, restarted 07:47Z after machine reboot) and reviews R06/R07/R09/R13; then stats/tables/figures/render/docx; R08 reproduction + R10 AE; fix; verifier on V3 fixes and new issues.",
+  "next_action": "Restart rf_aacdpc E3 (both commands in HANDOFF 'Stopped'; ~2-3 h), then stats/tables/figures/render/docx; rerun reviews R06, R07, R09 (killed before writing output; brief REVIEW/reviewer_brief_v3.md), then R08 reproduction + R10 AE; verifier on V3 fixes and R13 fixes.",
   "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
   "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
   "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -41,5 +41,5 @@
   "session_seq": 5,
   "working_branch": "claude/kind-euler-owjek1",
   "last_commit": null,
-  "updated_utc": "2026-12-02T08:11:19+00:00"
+  "updated_utc": "2026-12-02T08:15:47+00:00"
 }
