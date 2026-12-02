@@ -30,3 +30,4 @@
 - 2026-12-02T03:36Z [J.3] V2-17/R03-11: repo unshallowed; prereg date-correction note with commit hashes appended.
 - 2026-12-02T03:39Z [J.3] R02-4: six earlier predictors cited (Crossref-verified); 40%-identity claim limited to predictors read in full; unaudited tools named.
 - 2026-12-02T03:45Z [J.3] literature: DRAGO2/PRGdb3, Paul/Sidorczuk/Bernett (protocol not new), Kourelis & vdHoorn 2018 (non-receptor R genes), Ngou 2022, Wolf 2020 cited; software versions; reference years = print year (R00-10).
+- 2026-12-02T03:47Z [J.3] R00-13/R00-4/R01-6: scripts/error_analysis.py (external hits/misses by architecture; Arabidopsis non-receptor calls by UniProt name) -> Results.

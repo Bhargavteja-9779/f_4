@@ -172,4 +172,10 @@ if os.path.exists("results/secondary_v2.json"):   # A1 item 8 secondary analyses
                           blast_Ndev_id_range=[min(v["N_dev"] for k, v in _id["blast_nn"].items() if k.startswith("cluster")), max(v["N_dev"] for k, v in _id["blast_nn"].items() if k.startswith("cluster"))],
                           length_Ngen_id_range=[min(v["N_gen"] for k, v in _id["length_lr"].items() if k.startswith("cluster")), max(v["N_gen"] for k, v in _id["length_lr"].items() if k.startswith("cluster"))],
                           newcombe=_s["newcombe"], implied_precision_upper=_s["implied_precision_upper"])
+if os.path.exists("results/audit/error_analysis.json"):   # R00-13, R00-4 (scripts/error_analysis.py)
+    _e = json.load(open("results/audit/error_analysis.json")); _k = _e["keep40"]["by_arch"]
+    _rec = [a for a in _k if a not in ("none", "LysM-RLP")]
+    R["errors"] = dict(ext40_n_nlr_kinase_rlk=int(sum(_k[a]["n"] for a in _rec)), ext40_called_nlr_kinase_rlk=int(sum(_k[a]["called"] for a in _rec)),
+                       ext40_lysm_rlp=_k.get("LysM-RLP", {"n": 0, "called": 0}), ext40_none=_k.get("none", {"n": 0, "called": 0}),
+                       ext40_n_missed=len(_e["keep40"]["missed"]), ara_none=_e["arabidopsis_none_calls"])
 json.dump(R, open("results/statistics_v2.json", "w"), indent=1, default=float); print("written statistics_v2.json; keys:", list(R))
