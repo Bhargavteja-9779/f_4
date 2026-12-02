@@ -40,6 +40,7 @@ def fw_auc_pre(scores_by_fold):
     return num / den if den else np.nan
 rows = []; preds = {}
 for fjs in glob.glob("results/runs_v2/E2/*/*/seed_*/metrics.json"):
+    if fjs.split("/")[-3] not in ("cluster30", "random"): continue   # 40/60/90% identity sensitivity: scripts/secondary_v2.py
     m = json.load(open(fjs)); rows.append({k: v for k, v in m.items() if k != "configs"})
     if m["seed"] == 0:
         p = pd.read_csv(fjs.replace("metrics.json", "predictions.csv.gz")).set_index("id").reindex(d.index)
@@ -75,7 +76,7 @@ for t in T:
     for meth in {k[0] for k in preds}:
         if (meth, "cluster30") in vals and (meth, "random") in vals:
             dd = vals[(meth, "cluster30")] - vals[(meth, "random")]; dd = dd[~np.isnan(dd)]
-            prot_d[meth] = dict(delta=float(res[f"{meth}__cluster30"]["auroc"] - res[f"{meth}__random"]["auroc"]), ci=[float(np.percentile(dd, 2.5)), float(np.percentile(dd, 97.5))], p=float(min(1, 2 * min((dd <= 0).mean(), (dd >= 0).mean()))))
+            prot_d[meth] = dict(delta=float(res[f"{meth}__cluster30"]["auroc"] - res[f"{meth}__random"]["auroc"]), ci=[float(np.percentile(dd, 2.5)), float(np.percentile(dd, 97.5))], p=float(min(1.0, 2 * (1 + min(int((dd <= 0).sum()), int((dd >= 0).sum()))) / (len(dd) + 1))))
     adj = stats.holm({k: v["p"] for k, v in prot_d.items()}) if prot_d else {}
     for k in prot_d: prot_d[k]["p_holm"] = adj[k]
     meth_d = {}
@@ -83,7 +84,7 @@ for t in T:
         for meth in {k[0] for k in preds}:
             if meth != "svm_cksaap" and (meth, "cluster30") in vals:
                 dd = vals[(meth, "cluster30")] - vals[("svm_cksaap", "cluster30")]; dd = dd[~np.isnan(dd)]
-                meth_d[meth] = dict(delta=float(res[f"{meth}__cluster30"]["auroc"] - res["svm_cksaap__cluster30"]["auroc"]), ci=[float(np.percentile(dd, 2.5)), float(np.percentile(dd, 97.5))], p=float(min(1, 2 * min((dd <= 0).mean(), (dd >= 0).mean()))))
+                meth_d[meth] = dict(delta=float(res[f"{meth}__cluster30"]["auroc"] - res["svm_cksaap__cluster30"]["auroc"]), ci=[float(np.percentile(dd, 2.5)), float(np.percentile(dd, 97.5))], p=float(min(1.0, 2 * (1 + min(int((dd <= 0).sum()), int((dd >= 0).sum()))) / (len(dd) + 1))))
         adj = stats.holm({k: v["p"] for k, v in meth_d.items()}) if meth_d else {}
         for k in meth_d: meth_d[k]["p_holm"] = adj[k]
     R["E2_boot"][t] = dict(auroc=res, protocol_delta=prot_d, delta_vs_svm=meth_d)

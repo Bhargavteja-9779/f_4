@@ -32,3 +32,4 @@
 - 2026-12-02T03:45Z [J.3] literature: DRAGO2/PRGdb3, Paul/Sidorczuk/Bernett (protocol not new), Kourelis & vdHoorn 2018 (non-receptor R genes), Ngou 2022, Wolf 2020 cited; software versions; reference years = print year (R00-10).
 - 2026-12-02T03:47Z [J.3] R00-13/R00-4/R01-6: scripts/error_analysis.py (external hits/misses by architecture; Arabidopsis non-receptor calls by UniProt name) -> Results.
 - 2026-12-02T03:48Z [J.3] R00-11/R02-1/R02-5 scope sentence (why only PRGminer released), R04-15 ESM windows, R04-13 BLAST details, R00-20 NLR expanded (abstract 348 words).
+- 2026-12-02T03:51Z [J.3] R04-6/R03-13: Supp S2 (v1 locked) rebuilt by script with n, clusters, valid resamples; bootstrap p never 0 ((1+k)/(B+1)); E2 stats restricted to primary protocols; run_all order fixed.

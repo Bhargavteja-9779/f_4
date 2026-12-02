@@ -24,7 +24,7 @@ def cluster_boot_auc(y, scores, clusters, B=2000, seed=0):
     return pt, ci, boot
 
 def paired_delta(boot, a, b, pt):
-    d = boot[a] - boot[b]; p = 2 * min((d <= 0).mean(), (d >= 0).mean())
+    d = boot[a] - boot[b]; d = d[~np.isnan(d)]; p = 2 * (1 + min(int((d <= 0).sum()), int((d >= 0).sum()))) / (len(d) + 1)   # never 0 (R03-13)
     return dict(delta=pt[a] - pt[b], lo=float(np.percentile(d, 2.5)), hi=float(np.percentile(d, 97.5)), p=float(min(1.0, p)))
 
 def holm(pvals):

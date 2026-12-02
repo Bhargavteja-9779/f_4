@@ -1,7 +1,7 @@
-method,auroc,ci95
-Length only (LR),0.545,0.079-1.000
-AAC+DPC random forest,0.652,0.125-1.000
-CKSAAP SVM (prPred-style),0.742,0.412-0.920
-ESM2-8M + LR,0.439,0.357-0.833
-ESM2-35M + LR,0.909,0.676-1.000
-BLAST nearest neighbour,0.803,0.712-0.955
+method,auroc,n_immune,n_developmental,n_clusters,boot_ci95,valid_resamples
+Length only (LR),0.545,6,11,5,0.073-1.000,1848/2000
+AAC+DPC random forest,0.652,6,11,5,0.136-1.000,1848/2000
+CKSAAP SVM (prPred-style),0.742,6,11,5,0.412-0.920,1848/2000
+ESM2-8M + LR,0.439,6,11,5,0.357-0.750,1848/2000
+ESM2-35M + LR,0.909,6,11,5,0.676-1.000,1848/2000
+BLAST nearest neighbour,0.803,6,11,5,0.712-0.955,1848/2000
