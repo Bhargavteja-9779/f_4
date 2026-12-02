@@ -218,4 +218,29 @@ R["sets"] = {k: int(v) for k, v in sets.load_benchmark().label.value_counts().it
 if os.path.exists("results/audit/e3_extra.json"):   # R04-3, R11-6, R11-7 (scripts/e3_extra.py)
     R["E3_extra"] = json.load(open("results/audit/e3_extra.json")); _f = R["E3_extra"]["folds_seed0"]
     R["E3_extra"]["largest_fold"] = max(_f, key=lambda r: r["n"]); _o = [r for r in _f if r is not R["E3_extra"]["largest_fold"]]; R["E3_extra"]["clusters_per_fold_range"] = [min(r["clusters"] for r in _o), max(r["clusters"] for r in _o)]
+for _k, _f in (("E6_encoding", "results/audit/e6_encoding.json"), ("ndev_near", "results/audit/ndev_near.json"), ("timing", "results/audit/timing.json")):   # amendment A10 / R06-1
+    if os.path.exists(_f): R[_k] = {k: v for k, v in json.load(open(_f)).items() if k != "pairs"}
+# A10 item 1: larger ESM2 models in E3 (separate Holm family of their own)
+_big = {}
+for _m in ("esm150m_lr", "esm650m_lr"):
+    _p = f"results/runs_v2/E3/{_m}/results.json"
+    if os.path.exists(_p): _big[_m] = json.load(open(_p))
+if _big:
+    import numpy as _np
+    _pv = {(m, pr): v[pr]["p_perm_seed0"] for m, v in _big.items() for pr in ("cluster30", "random") if pr in v}
+    _adj = stats.holm(_pv)
+    for (m, pr), a in _adj.items(): _big[m][pr]["p_perm_holm_a10"] = a
+    _dd = {}
+    for _m in _big:
+        _p = f"results/runs_v2/E3/{_m}/results_dropdom.json"
+        if os.path.exists(_p): _dd[_m] = json.load(open(_p))
+    R["E3_big"] = dict(methods=_big, methods_dropdom=_dd, holm_family_size=len(_pv),
+                       obs_range=[min(v["cluster30"]["obs_seed0"] for v in _big.values()), max(v["cluster30"]["obs_seed0"] for v in _big.values())],
+                       n_pass=int(sum(1 for (m, pr) in _pv if pr == "cluster30" and _big[m][pr]["obs_seed0"] > _big[m][pr]["null_q95"] and _adj[(m, pr)] < 0.05)))
+# A10 item 2: E3 with N_dev_near removed
+_nf = {}
+for _m in ("length_lr", "blast_nn", "esm8m_lr", "esm35m_lr"):
+    _p = f"results/runs_v2/E3/{_m}/results_ndevfar.json"
+    if os.path.exists(_p): _nf[_m] = json.load(open(_p))
+if _nf: R["E3_ndevfar"] = dict(methods=_nf, subset=json.load(open("results/runs_v2/E3/subset_ndevfar.json")) if os.path.exists("results/runs_v2/E3/subset_ndevfar.json") else {})
 json.dump(R, open("results/statistics_v2.json", "w"), indent=1, default=float); print("written statistics_v2.json; keys:", list(R))

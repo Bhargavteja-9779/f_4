@@ -1,0 +1,91 @@
+{
+ "e2_cv_seconds": {
+  "pfam_rule": {
+   "cv_seconds_mean": 0.7698616504669189,
+   "n_seeds": 10
+  },
+  "length_lr": {
+   "cv_seconds_mean": 1.0979536533355714,
+   "n_seeds": 10
+  },
+  "blast_nn": {
+   "cv_seconds_mean": 1.5146401405334473,
+   "n_seeds": 10
+  },
+  "rf_aacdpc": {
+   "cv_seconds_mean": 308.0737305879593,
+   "n_seeds": 10
+  },
+  "svm_cksaap": {
+   "cv_seconds_mean": 64.51008906364441,
+   "n_seeds": 10
+  },
+  "esm8m_lr": {
+   "cv_seconds_mean": 58.09821488857269,
+   "n_seeds": 10
+  },
+  "esm35m_lr": {
+   "cv_seconds_mean": 40.597717475891116,
+   "n_seeds": 10
+  }
+ },
+ "prgminer_per_proteome": {
+  "arabidopsis": {
+   "n_proteins": 27329,
+   "seconds": 169.2,
+   "ms_per_1000": 6191.225438179224
+  },
+  "maize": {
+   "n_proteins": 39312,
+   "seconds": 265.9,
+   "ms_per_1000": 6763.838013838014
+  },
+  "potato": {
+   "n_proteins": 39026,
+   "seconds": 420.4,
+   "ms_per_1000": 10772.30564239225
+  },
+  "rice": {
+   "n_proteins": 43608,
+   "seconds": 324.6,
+   "ms_per_1000": 7443.58833241607
+  },
+  "soybean": {
+   "n_proteins": 55836,
+   "seconds": 447.1,
+   "ms_per_1000": 8007.378752059603
+  },
+  "tomato": {
+   "n_proteins": 34429,
+   "seconds": 409.0,
+   "ms_per_1000": 11879.520171948068
+  }
+ },
+ "prgminer_ms_per_1000_range": [
+  6191.225438179224,
+  11879.520171948068
+ ],
+ "parameters": {
+  "pfam_rule": "0 (untrained domain rule)",
+  "length_lr": "2 (logistic on log length)",
+  "blast_nn": "0 (nearest-neighbour bitscore)",
+  "rf_aacdpc": "500 trees on 800 composition features",
+  "svm_cksaap": "RBF SVM, support vectors on 9,600 CKSAAP features",
+  "esm8m_lr": "7,500,000 (frozen ESM2 encoder) + logistic head",
+  "esm35m_lr": "34,000,000 (frozen ESM2 encoder) + logistic head",
+  "esm150m_lr": "148,000,000 (frozen ESM2 encoder) + logistic head",
+  "esm650m_lr": "650,000,000 (frozen ESM2 encoder) + logistic head"
+ },
+ "prgminer_model_files_mb": {},
+ "esm_throughput_cpu": {
+  "esm8m": {
+   "seconds_for_40": 40.7,
+   "seq_per_sec": 0.98
+  },
+  "esm35m": {
+   "seconds_for_40": 637.3,
+   "seq_per_sec": 0.06
+  }
+ },
+ "esm_note": "ESM2 embeddings are computed once per protein; proteome-scale cost = n_proteins / seq_per_sec on CPU (minutes to a few hours for a 40,000-protein proteome), far above PRGminer's seconds."
+}

@@ -1,0 +1,10 @@
+{
+ "n": 536,
+ "frac_identical_encoding": 0.009328358208955223,
+ "median_l1": 0.52,
+ "max_l1": 1.5099999999999998,
+ "spearman_rho": 0.16793014793166913,
+ "spearman_p": 9.361802392880253e-05,
+ "max_dP_identical": 0.0,
+ "max_dP_changed": 0.08610773999999999
+}
