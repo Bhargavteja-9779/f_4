@@ -1,0 +1,109 @@
+{
+ "phase2_by_group": {
+  "P": {
+   "CNL": 316,
+   "TNL": 90,
+   "LECRK": 22,
+   "RLP": 15,
+   "RLK": 13,
+   "KIN": 7,
+   "LYK": 4,
+   "TIR": 4
+  },
+  "N_dev": {
+   "RLK": 52,
+   "KIN": 9,
+   "RLP": 6,
+   "LECRK": 1,
+   "CNL": 1
+  },
+  "D_dual": {
+   "RLK": 12,
+   "KIN": 2,
+   "LECRK": 2,
+   "RLP": 1
+  }
+ },
+ "N_dev_phase2_receptor_classes": 59,
+ "N_dev_phase2_kin": 9,
+ "N_dev_n": 69,
+ "immune_kinases": {
+  "BIK1": {
+   "called": true,
+   "arch": "cytoplasmic-kinase",
+   "phase2": "KIN"
+  },
+  "PBL1": {
+   "called": true,
+   "arch": "cytoplasmic-kinase",
+   "phase2": "KIN"
+  },
+  "PBL2": {
+   "called": true,
+   "arch": "cytoplasmic-kinase",
+   "phase2": "KIN"
+  },
+  "PBL27": {
+   "called": true,
+   "arch": "cytoplasmic-kinase",
+   "phase2": "KIN"
+  },
+  "PBS1": {
+   "called": true,
+   "arch": "cytoplasmic-kinase",
+   "phase2": "KIN"
+  },
+  "RIPK": {
+   "called": true,
+   "arch": "cytoplasmic-kinase",
+   "phase2": "KIN"
+  },
+  "BSK1": {
+   "called": true,
+   "arch": "cytoplasmic-kinase",
+   "phase2": "KIN"
+  },
+  "MPK3": {
+   "called": true,
+   "arch": "cytoplasmic-kinase",
+   "phase2": "KIN"
+  },
+  "MPK4": {
+   "called": true,
+   "arch": "cytoplasmic-kinase",
+   "phase2": "KIN"
+  },
+  "MPK6": {
+   "called": true,
+   "arch": "cytoplasmic-kinase",
+   "phase2": "KIN"
+  },
+  "CPK5": {
+   "called": true,
+   "arch": "cytoplasmic-kinase",
+   "phase2": "KIN"
+  },
+  "BAK1": {
+   "called": true,
+   "arch": "LRR-RLK",
+   "phase2": "RLK"
+  },
+  "SOBIR1": {
+   "called": true,
+   "arch": "LRR-RLK",
+   "phase2": "RLK"
+  },
+  "CERK1": {
+   "called": true,
+   "arch": "LysM-RLK",
+   "phase2": "LYK"
+  },
+  "LYK5": {
+   "called": true,
+   "arch": "LysM-RLK",
+   "phase2": "LYK"
+  }
+ },
+ "immune_kinases_n": 15,
+ "immune_kinases_called": 15
+}

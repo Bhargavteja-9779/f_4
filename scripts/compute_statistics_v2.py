@@ -173,6 +173,7 @@ if os.path.exists("results/secondary_v2.json"):   # A1 item 8 secondary analyses
                           blast_Ndev_id_range=[min(v["N_dev"] for k, v in _id["blast_nn"].items() if k in ALT_ID), max(v["N_dev"] for k, v in _id["blast_nn"].items() if k in ALT_ID)],
                           length_Ngen_id_range=[min(v["N_gen"] for k, v in _id["length_lr"].items() if k in ALT_ID), max(v["N_gen"] for k, v in _id["length_lr"].items() if k in ALT_ID)],
                           newcombe=_s["newcombe"], implied_precision_upper=_s["implied_precision_upper"])
+if os.path.exists("results/audit/phase2_kinases.json"): R["phase2"] = json.load(open("results/audit/phase2_kinases.json"))   # R01-6
 if os.path.exists("results/audit/e3_dominant_cluster.json"): R["E3_dom"] = json.load(open("results/audit/e3_dominant_cluster.json"))   # V3-5
 if os.path.exists("results/audit/error_analysis.json"):   # R00-13, R00-4 (scripts/error_analysis.py)
     _e = json.load(open("results/audit/error_analysis.json")); _k = _e["keep40"]["by_arch"]
