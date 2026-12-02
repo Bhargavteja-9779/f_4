@@ -1,4 +1,10 @@
-# HANDOFF (updated 2026-12-02, session 4)
+# HANDOFF (updated 2026-12-02, session 5)
+## Session 5 (branch claude/kind-euler-owjek1)
+- C.0: ff-merged claude/lucid-bell-ie00sm (session 4, most advanced). Default env again; `pip install -r requirements.txt && apt-get install -y ncbi-blast+ hmmer` OK; verify_state OK.
+- RUNNING (background, started ~05:45Z): rf_aacdpc E3 A6 and S-A8 (logs/e3_rf.log, logs/e3_rf_dropdom.log; logs/ is gitignored). If the session dies, rerun the two commands under 'Stopped' below.
+- RUNNING: independent verifier cycle 3 on all open/partial issues -> REVIEW/verification_cycle3.{csv,md}.
+- Then: stats/tables/figures/render chain; apply verifier verdicts to issues.csv; fix V3 problems; rebuild docx; rounds never run yet: R06-R10, R13 (minimum 14 rounds), then full review cycle.
+
 ## Session 4 (branch claude/lucid-bell-ie00sm)
 - This account has NO f_4 environment (Default only). pip requirements + `apt-get install ncbi-blast+ hmmer` worked in Default; data/processed is in git, so rf E3 runs need no downloads. ESM/UniProt re-downloads would need the data hosts.
 - rf_aacdpc A6 + S-A8 were restarted, then KILLED on user request at session end (account limit) before finishing; no results.json written. Restart both commands below first (method-level resume only, so they start from scratch).
