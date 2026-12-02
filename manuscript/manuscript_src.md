@@ -172,6 +172,8 @@ REFERENCES_PLACEHOLDER
 
 **Table 3.** AUROCs (fold-weighted, mean ± SD over ten seeds) of all predictors by protocol and negative tier, with cluster-bootstrap intervals in Supplementary Table S2.
 
-**Table 4.** Immune versus developmental LRR receptors trained on that contrast: observed AUROC (mean over ten seeds), label-permutation null mean and 95th percentile, and permutation p-value, by protocol.
+**Table 4.** Immune versus developmental LRR receptors trained on that contrast: observed AUROC (mean over ten seeds), label-permutation null mean and 95th percentile, Holm-adjusted permutation p-value, and three cluster-robustness checks — the AUROC with the dominant cluster removed, the leave-one-cluster-out jackknife range, and the cluster-bootstrap 95% interval — by protocol.
 
 **Table 5.** External PRGdb 5.0 reference R genes (<40% identity): released PRGminer call rate and, for each retrained predictor, sensitivity at the threshold giving 95% specificity on held-out generic proteins.
+
+**Table 6.** Perturbation attribution of the released PRGminer model ({{E5.n|int}} immune and developmental receptors): fraction called R (all proteins and NLRs) and mean probability under each input perturbation. Reordering that preserves dipeptide composition and deletion of the architecture-defining domain leave the call almost unchanged; only scrambling amino-acid composition lowers it.

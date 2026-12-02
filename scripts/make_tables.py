@@ -49,4 +49,12 @@ if "E2_boot" in S:
         for key, a in tb["auroc"].items():
             m, prot = key.split("__"); rows.append(dict(tier=t, method=NAMES.get(m, m), protocol=prot, auroc=round(a["auroc"], 3), ci95=f"{a['ci'][0]:.3f}-{a['ci'][1]:.3f}", n_boot_dropped=a["n_dropped"]))
     pd.DataFrame(rows).to_csv("supplementary/tableS2_bootstrap.csv", index=False)
+# Table 6 (E5 perturbation attribution)
+if "E5" in S:
+    e = S["E5"]; lab = {"orig": "Original", "dpc": "Dipeptide-preserving shuffle", "aa": "Single-residue shuffle",
+                        "deldom": "Delete architecture domain", "delctrl": "Delete non-domain control"}
+    rows = [dict(perturbation=lab[k], frac_called_R=round(e["call_R_frac"][k], 3),
+                 frac_called_R_NLR=round(e["call_R_frac_nlr"][k], 3), mean_probability=round(e["mean_p"][k], 3))
+            for k in ["orig", "dpc", "deldom", "delctrl", "aa"]]
+    pd.DataFrame(rows).to_csv("tables/table6_e5.csv", index=False); open("tables/table6_e5.md", "w").write(pd.DataFrame(rows).to_markdown(index=False))
 print("tables written:", sorted(os.listdir("tables")))
