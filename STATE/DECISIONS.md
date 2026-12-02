@@ -40,3 +40,9 @@
 
 ## 2026-12-02 — Secondary pre-registered analyses computed (V2-16)
 - A1 item 8 promised secondary metrics; computed in scripts/secondary_v2.py (threshold metrics, Brier/ECE, Newcombe, 40/60/90% identity sensitivity for fast methods, implied precision upper bound). Not computed: paired method comparisons beyond those already reported with Holm (Supplementary Table S5 covers bootstrap differences). Alternatives: declare as deviation without computing; rejected because they were cheap.
+
+## 2026-12-02 Title narrowed (R02-1, R02-5; session 5)
+- Old: "Resistance-protein predictors flag developmental receptor kinases as plant immune receptors".
+- New: "The PRGminer resistance-protein predictor and retrained sequence classifiers flag developmental receptor kinases as plant immune receptors" (18 words).
+- Alternatives considered: "Released and retrained R-protein predictors label developmental receptor kinases as immune receptors" (vaguer about which tool); keeping the old title (rejected: generalises from one released tool; DREM, R-Predictor, PlantDRPpred not evaluated).
+- Reason: the only released tool run is PRGminer; the claim is limited to it and to re-implementations. Conclusion sentence narrowed the same way.

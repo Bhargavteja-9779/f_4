@@ -1,4 +1,4 @@
-# Resistance-protein predictors flag developmental receptor kinases as plant immune receptors
+# The PRGminer resistance-protein predictor and retrained sequence classifiers flag developmental receptor kinases as plant immune receptors
 
 Running title: R-protein predictors and receptor architecture
 
@@ -114,7 +114,7 @@ Future work follows from these limits: larger sets of receptors with experimenta
 
 ## Conclusion
 
-Plant R-protein predictors, including the released PRGminer model, label receptor and kinase architecture as resistance genes: they call developmental receptors such as BRI1 and CLAVATA1 R proteins, and against generic proteins they are matched by a domain rule and by protein length. Within one architecture, only homology to known immune receptors separates immune from developmental receptors; the signal is confined to one large cluster of related receptors and does not generalise to distant R genes, and whether a learned signal beyond homology exists is undecided with the receptors labelled today. Predicted R genes from these tools should be treated as receptor inventories, and new predictors should be benchmarked against architecture-matched negatives with identity-controlled splits.
+The plant R-protein predictors we tested, the released PRGminer model and re-implementations of published designs, label receptor and kinase architecture as resistance genes: they call developmental receptors such as BRI1 and CLAVATA1 R proteins, and against generic proteins they are matched by a domain rule and by protein length. Within one architecture, only homology to known immune receptors separates immune from developmental receptors; the signal is confined to one large cluster of related receptors and does not generalise to distant R genes, and whether a learned signal beyond homology exists is undecided with the receptors labelled today. Predicted R genes from these tools should be treated as receptor inventories, and new predictors should be benchmarked against architecture-matched negatives with identity-controlled splits.
 
 ## Data Availability Statement
 
