@@ -1,4 +1,9 @@
-# HANDOFF (updated 2026-12-01, session 3)
+# HANDOFF (updated 2026-12-02, session 4)
+## Session 4 (branch claude/lucid-bell-ie00sm)
+- This account has NO f_4 environment (Default only). pip requirements + `apt-get install ncbi-blast+ hmmer` worked in Default; data/processed is in git, so rf E3 runs need no downloads. ESM/UniProt re-downloads would need the data hosts.
+- rf_aacdpc A6 + S-A8 restarted ~2026-12-02 (logs/e3_rf.log, logs/e3_rf_dd.log). If killed, rerun the two commands below.
+- DONE: S7 citation-order TODO: supp tables renumbered (S4 secondary, S5 E3 without dominant cluster, S6 E3 descriptives, S7 bootstrap).
+
 ## Environment (new session)
 - Use cloud environment **f_4** (personal, recreated in session 3 for the new account; allows UniProt, EBI, Zenodo, PRGdb, Crossref/DataCite/OpenAlex, Hugging Face incl. us.aws.cdn.hf.co which now serves ESM2 weights). Its setup script installs ncbi-blast+, hmmer and requirements. Default env blocks these.
 - Setup: `pip install -r requirements.txt` (torch from PyPI works); `python scripts/get_data_rprot.py` (all checksums OK incl. PRGdb5, Pfam);
@@ -23,7 +28,6 @@ Then: `python scripts/compute_statistics_v2.py && python scripts/secondary_v2.py
 - E5 all 6 species DONE; E3 esm8m/esm35m/svm A6 + S-A8 DONE; Holm: only BLAST passes (ESM2-35M nominal p 0.04, Holm 0.28).
 - Verifier cycle 2 (REVIEW/verification_cycle2.*): 30 closed; 17 new issues V2-1..17 logged and FIXED in author mode (A6-A8 disclosed as non-blind; Table 4/S4 by protocol; FPS audit counts via script; Fig 1 redrawn; citation order; 300-dpi TIFF; secondary analyses S6; identity 40/60/90 sensitivity; run_all covers E5/S-A8/audits; PRGdb audit script).
 - Also fixed: R02-4, R02-2, R02-3, R01-14, R01-6 (text + error analysis), R00-10 (print-year refs), R00-16 versions, R00-13/R00-4 (scripts/error_analysis.py), R04-6/R03-13 (S2 by script, bootstrap p), R04-3/R11-6/R11-7/R01-7 (scripts/e3_extra.py, Supp S7), R02-9, R02-11, R12-3, R00-15 (archive/), R00-20, R04-13, R04-15.
-- KNOWN TODO: Supplementary Table S7 is now cited (Methods, GO sentence) before S2..S6 -> renumber supp tables to citation order (check with the regex in LOG) or move the GO sentence's S7 citation.
 ## Next
 - After rf + render: fix S7 citation order; rebuild docx (scripts/build_docx.py); new verifier subagent on all partially_addressed issues (author may not close); then full review cycle (R0,R2,R3,R5,R7,R10,R11,R12) with 'previous reviewers were too lenient'; benchmark gate re-run.
 - `python scripts/compute_statistics_v2.py && python scripts/make_tables.py && python scripts/make_figures.py && python scripts/render_manuscript.py && python scripts/check_numbers.py && python scripts/style_lint.py`
