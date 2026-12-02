@@ -14,7 +14,7 @@ def folds(d, protocol, seed, k=5):
     from sklearn.model_selection import StratifiedKFold, StratifiedGroupKFold
     strat = d.grp.map({"P": 0, "N_gen": 1, "N_dev": 2, "D_dual": 3}).values
     sp = (StratifiedKFold(k, shuffle=True, random_state=seed).split(d, strat) if protocol == "random"
-          else StratifiedGroupKFold(k, shuffle=True, random_state=seed).split(d, strat, groups=d.clu30.values))
+          else StratifiedGroupKFold(k, shuffle=True, random_state=seed).split(d, strat, groups=d["clu" + protocol[len("cluster"):]].values))   # cluster30 (primary) or cluster40/60/90 (A1 item 8 sensitivity)
     f = np.empty(len(d), int)
     for i, (_, te) in enumerate(sp): f[te] = i
     return f

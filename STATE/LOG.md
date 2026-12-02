@@ -26,3 +26,4 @@
 - 2026-12-02T03:22Z [J.3b] verifier cycle 2: 72 issues checked (30 closed, 4 justified, 34 partial, 1 open, 3 human); 17 new problems logged as V2-1..17 (V2-1 FATAL integrity wording of A7).
 - 2026-12-02T03:25Z [J.3] V2-1 (A6-A8 disclosed as non-blind), V2-3/4/5 (Table 4, S5 both protocols; Fig5/Table4 captions; v1 S1 archived), V2-6 (FPS audit counts via scripts/fps_audit_summary.py), V2-7, V2-12 fixed.
 - 2026-12-02T03:29Z [J.3] V2-8 (run_all full runs E5, S-A8, audits; scripts/audit_prgdb.py reproduces ndev_in_prgdb.json exactly), V2-9 (Arabidopsis fractions from stats), V2-10 (E5 reference unique counts; no cross-class dups), V2-11 (exact values), V2-13 fixed.
+- 2026-12-02T03:35Z [J.3] V2-14 (Fig 1 redrawn, RGB 300-dpi TIFFs, figure/table/supp citation order renumbered, Duhan and Kaundal), V2-15 (cover letter, section, matrix.csv), V2-16 (secondary analyses + identity sensitivity) fixed; restored Table 5/6 code accidentally dropped earlier.

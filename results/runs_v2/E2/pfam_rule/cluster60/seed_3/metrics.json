@@ -1,0 +1,24 @@
+{
+ "auroc_N_gen": 0.9936761785303648,
+ "n_folds_N_gen": 5,
+ "auroc_N_gen_len": 0.9915074309978769,
+ "n_folds_N_gen_len": 5,
+ "auroc_N_dev": 0.5,
+ "n_folds_N_dev": 5,
+ "auroc_D_dual": 0.5,
+ "n_folds_D_dual": 5,
+ "auroc_matched": 0.5,
+ "n_folds_matched": 5,
+ "auprc_N_gen": 0.7956081081081081,
+ "method": "pfam_rule",
+ "protocol": "cluster60",
+ "seed": 3,
+ "seconds": 0.7524576187133789,
+ "configs": [
+  {},
+  {},
+  {},
+  {},
+  {}
+ ]
+}

@@ -163,4 +163,13 @@ if os.path.exists("results/audit/ndev_in_prgdb.json"):
 if os.path.exists("results/release_v2/external_metrics.json"): R["external"] = json.load(open("results/release_v2/external_metrics.json"))
 R["n_test_access"] = int(len(pd.read_csv("results/test_access_log.csv"))) if os.path.exists("results/test_access_log.csv") else 0
 if os.path.exists("results/audit/fps_audit.json"): R["fps_audit"] = json.load(open("results/audit/fps_audit.json"))
+if os.path.exists("results/secondary_v2.json"):   # A1 item 8 secondary analyses (scripts/secondary_v2.py)
+    _s = json.load(open("results/secondary_v2.json")); _t = pd.DataFrame(_s["threshold_metrics"]); _c = _t[(_t.protocol == "cluster30") & (_t.tier == "N_dev")]
+    _learned = _c[_c.method.isin(["blast_nn", "esm8m_lr", "esm35m_lr", "svm_cksaap", "length_lr"])]
+    _id = _s["identity_sensitivity"]
+    R["secondary"] = dict(spec_Ndev_range_excl_rf=[float(_learned.spec.min()), float(_learned.spec.max())],
+                          spec_Ndev_rf=float(_c[_c.method == "rf_aacdpc"].spec.iloc[0]), sens_P_range=[float(_c.sens.min()), float(_c.sens.max())],
+                          blast_Ndev_id_range=[min(v["N_dev"] for k, v in _id["blast_nn"].items() if k.startswith("cluster")), max(v["N_dev"] for k, v in _id["blast_nn"].items() if k.startswith("cluster"))],
+                          length_Ngen_id_range=[min(v["N_gen"] for k, v in _id["length_lr"].items() if k.startswith("cluster")), max(v["N_gen"] for k, v in _id["length_lr"].items() if k.startswith("cluster"))],
+                          newcombe=_s["newcombe"], implied_precision_upper=_s["implied_precision_upper"])
 json.dump(R, open("results/statistics_v2.json", "w"), indent=1, default=float); print("written statistics_v2.json; keys:", list(R))

@@ -1,0 +1,24 @@
+{
+ "auroc_N_gen": 0.9980536455862472,
+ "n_folds_N_gen": 5,
+ "auroc_N_gen_len": 0.9987125626778697,
+ "n_folds_N_gen_len": 5,
+ "auroc_N_dev": 0.8533919210607462,
+ "n_folds_N_dev": 5,
+ "auroc_D_dual": 0.8835847440880046,
+ "n_folds_D_dual": 5,
+ "auroc_matched": 0.5625372023809524,
+ "n_folds_matched": 4,
+ "auprc_N_gen": 0.9915816051367172,
+ "method": "blast_nn",
+ "protocol": "cluster40",
+ "seed": 8,
+ "seconds": 0.9583508968353271,
+ "configs": [
+  {},
+  {},
+  {},
+  {},
+  {}
+ ]
+}

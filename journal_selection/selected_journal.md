@@ -1,7 +1,7 @@
 # Selected journal (D.5) — 2026-11-29
 
 TARGET JOURNAL: Frontiers in Plant Science
-SPECIALTY SECTION: Plant Breeding (alternative: Plant Bioinformatics)
+SPECIALTY SECTION: Plant Bioinformatics (changed from Plant Breeding after topic change to R-protein predictors; see STATE/DECISIONS.md and manuscript/cover_letter.md)
 PUBLISHER: Frontiers Media SA (Lausanne, Switzerland)
 ISSN: 1664-462X (electronic)
 JCR CATEGORY: Plant Sciences (SCIE)

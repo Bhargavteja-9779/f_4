@@ -32,3 +32,11 @@
 ## 2026-12-01 — Response to R11-1 (FATAL): label expansion infeasible; add E5 consequence analysis (amendment A7)
 - Checked: experimental GO (ECO:0000269 descendants, no NOT, no IEP), Viridiplantae, for reproduction, abiotic response, hormone response/signalling, symbiosis (nodulation, AM, symbiotic bacterium/fungus). Swiss-Prot receptors without any defence annotation gained: abiotic 6, hormone 3, hormone signalling 3 (overlapping), reproduction 0 new (all 39 already N_dev), symbiosis 0. Unreviewed UniProtKB entries with any of the experimental annotations (incl. defence/development): 549, of which receptor-architecture by Pfam xref: 16 NLR, 3 LRR-RLK, 3 LRR-RLP, 1 lectin-RLK. Net gain to the matched LRR set < 10 proteins and ~0 new 30%-identity clusters.
 - Alternatives considered: (a) homology-propagated labels (rejected: circular for a homology test); (b) IEA-inclusive labels (rejected: R01 label-quality criticism); (c) reposition as Methods article (kept as fallback); (d) quantify the practical consequence across crop proteomes (chosen: E5) + honest 12-test E3 family with cluster-robustness criterion.
+
+## 2026-12-02 — Specialty section: Plant Bioinformatics (V2-15, R00-14)
+- Decision: submit to Frontiers in Plant Science, section Plant Bioinformatics (not Plant Breeding).
+- Alternatives: Plant Breeding (original choice for the abandoned genomic-selection topic); Plant Pathogen Interactions.
+- Reason: the study evaluates computational predictors and benchmarking practice; the 16-article reference set is dominated by Plant Bioinformatics papers (supplementary/tableS1_fps_reference_set.csv) and PRGminer itself appeared there. Plant Pathogen Interactions is the fallback if the editor judges the immune-receptor biology central.
+
+## 2026-12-02 — Secondary pre-registered analyses computed (V2-16)
+- A1 item 8 promised secondary metrics; computed in scripts/secondary_v2.py (threshold metrics, Brier/ECE, Newcombe, 40/60/90% identity sensitivity for fast methods, implied precision upper bound). Not computed: paired method comparisons beyond those already reported with Holm (Supplementary Table S5 covers bootstrap differences). Alternatives: declare as deviation without computing; rejected because they were cheap.

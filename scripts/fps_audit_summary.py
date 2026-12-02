@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Summarise the full-text reading of the 16-article Frontiers in Plant Science reference set (Supplementary Table S4)
+"""Summarise the full-text reading of the 16-article Frontiers in Plant Science reference set (Supplementary Table S1)
 into results/audit/fps_audit.json. A row counts as a 'sequence classifier' if the article trains a classifier whose
 inputs are biological sequences (DNA, RNA or protein) and evaluates it on held-out sequences; this flag is assigned per DOI
 below from the article descriptions in the table (not from the outcome columns)."""
 import json, os, pandas as pd
-A = pd.read_csv("supplementary/tableS4_fps_predictor_audit.csv"); R = pd.read_csv("supplementary/tableS4_fps_reference_set.csv")
+A = pd.read_csv("supplementary/tableS1_fps_predictor_audit.csv"); R = pd.read_csv("supplementary/tableS1_fps_reference_set.csv")
 SEQ_CLASSIFIER = {"10.3389/fpls.2025.1411525", "10.3389/fpls.2025.1617495", "10.3389/fpls.2025.1629794", "10.3389/fpls.2025.1698951",
                   "10.3389/fpls.2025.1718258", "10.3389/fpls.2025.1618174", "10.3389/fpls.2025.1626539"}
 s = A[A.doi.isin(SEQ_CLASSIFIER)]

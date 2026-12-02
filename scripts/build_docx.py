@@ -17,7 +17,7 @@ def add_runs(p, text):
         else: p.add_run(tok)
 body_words = len(re.sub(r"## (Abstract|References|Figure legends|Tables|Data Availability Statement).*?(?=\n## |\Z)", "", md.split("## Introduction", 1)[1].split("## Data Availability Statement")[0], flags=re.S).split())
 FIG = {f"Figure {i}": f for i, f in enumerate(sorted(glob.glob("figures/fig*_*.png")), 1)}
-TAB = {"Table 1": "tables/table1_benchmark.csv", "Table 2": "tables/table2_prgminer.csv", "Table 3": "tables/table3_e2.csv", "Table 4": "tables/table4_e3.csv", "Table 5": "tables/table5_release.csv"}
+TAB = {"Table 1": "tables/table1_benchmark.csv", "Table 2": "tables/table2_prgminer.csv", "Table 3": "tables/table3_e2.csv", "Table 4": "tables/table4_e3.csv", "Table 5": "tables/table5_crops.csv", "Table 6": "tables/table6_release.csv"}
 lines = md.split("\n"); i = 0; section = ""
 for ln in lines:
     if ln.startswith("# "):

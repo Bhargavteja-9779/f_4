@@ -13,15 +13,30 @@ def save(fig, name):
     fig.savefig(f"figures/{name}.png", dpi=150, bbox_inches="tight")
     fig.savefig(f"figures/{name}.tiff", dpi=300, bbox_inches="tight", pil_kwargs={"compression": "tiff_lzw"}); plt.close(fig)
     im = Image.open(f"figures/{name}.tiff");
-    if im.mode == "RGBA": im.convert("RGB").save(f"figures/{name}.tiff", compression="tiff_lzw")
-# Fig 1 design
-fig, ax = plt.subplots(figsize=(7.1, 2.4)); ax.axis("off")
-for x, t in [(0.01, "Immune positives\nRefPlantNLR +\nSwiss-Prot receptors\nwith defence GO"),
-             (0.21, "Negatives\nN_gen (generic)\nN_gen_len (length-matched)\nN_dev (developmental\nreceptors)"),
-             (0.43, "Dual-function\nreceptors\n(immune + developmental;\nscored, not trained)"),
-             (0.63, "Protocols\n30%-cluster-disjoint\n+ random CV, 10 seeds\nnested tuning"),
-             (0.83, "Predictors\nPRGminer (released);\nCKSAAP-SVM; AAC/DPC-RF;\nESM2+LR; BLAST; Pfam;\nlength")]:
-    ax.add_patch(plt.Rectangle((x, 0.08), 0.17, 0.84, fill=False, lw=1)); ax.text(x + 0.085, 0.5, t, ha="center", va="center", fontsize=6.3)
+    im.convert("RGB").save(f"figures/{name}.tiff", compression="tiff_lzw", dpi=(300, 300))   # RGB, 300 dpi tag (Frontiers)
+# Fig 1 design (counts read from statistics_v2.json)
+from matplotlib.patches import FancyBboxPatch
+E1 = S["E1"]; n = lambda k: f"{E1[k]['n']:,}"
+fig, ax = plt.subplots(figsize=(7.1, 3.5)); ax.set_xlim(-0.005, 1.005); ax.set_ylim(-0.03, 1.0); ax.axis("off")
+def box(x, y, w, h, title, body, col):
+    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.006,rounding_size=0.012", fc=col, ec="#444444", lw=0.6, alpha=0.9))
+    ax.text(x + 0.012, y + h - 0.03, title, ha="left", va="top", fontsize=6.6, fontweight="bold")
+    ax.text(x + 0.012, y + h - 0.085, body, ha="left", va="top", fontsize=5.9, linespacing=1.35)
+def arrow(x0, y0, x1, y1): ax.annotate("", xy=(x1, y1), xytext=(x0, y0), arrowprops=dict(arrowstyle="-|>", lw=0.8, color="#444444"))
+ax.text(0.15, 0.985, "Labelled proteins", ha="center", va="top", fontsize=7.5, fontweight="bold")
+ax.text(0.50, 0.985, "Evaluations", ha="center", va="top", fontsize=7.5, fontweight="bold")
+ax.text(0.85, 0.985, "Questions", ha="center", va="top", fontsize=7.5, fontweight="bold")
+box(0.00, 0.66, 0.30, 0.26, f"Immune positives (n = {n('P')})", "Validated NLRs (RefPlantNLR) and\nplant receptors with experimental\ndefence annotation (Swiss-Prot)", "#D9EAD3")
+box(0.00, 0.20, 0.30, 0.42, "Negatives (three tiers)", f"Generic plant proteins (n = {n('N_gen')})\nLength-matched generic (n = {n('N_gen_len')})\nDevelopmental receptors with the\nsame architectures (n = {n('N_dev')})", "#FCE5CD")
+box(0.00, -0.02, 0.30, 0.19, f"Dual-function (n = {n('D_dual')})", "Immune and developmental\nevidence; scored, never trained", "#EAD1DC")
+box(0.37, 0.70, 0.27, 0.22, "Released PRGminer", "Run unchanged on every set,\nthe external set and six proteomes", "#DDEBF7")
+box(0.37, 0.36, 0.27, 0.30, "Retrained predictors", "Composition RF and SVM, ESM2,\nBLAST, domain rule, length;\ncluster-disjoint and random CV,\nten seeds, nested tuning", "#DDEBF7")
+box(0.37, -0.02, 0.27, 0.34, "Within one architecture", "Immune vs developmental LRR\nreceptors, trained on this\ncontrast; permutation null;\nrefit without largest cluster", "#DDEBF7")
+box(0.71, 0.70, 0.29, 0.22, "Does it flag receptors?", "Call rates on developmental\nreceptors and on crop proteomes", "#F3F3F3")
+box(0.71, 0.36, 0.29, 0.30, "Is accuracy architecture?", "AUROC by negative tier;\ndomain rule and length baselines;\nexternal distant R genes", "#F3F3F3")
+box(0.71, -0.02, 0.29, 0.34, "Is immune function learned?", "AUROC against the null;\nminimum detectable effect", "#F3F3F3")
+for y in (0.81, 0.51, 0.16): arrow(0.645, y, 0.705, y)
+for y0, y1 in ((0.79, 0.81), (0.79, 0.56), (0.41, 0.48), (0.41, 0.16), (0.08, 0.42)): arrow(0.305, y0, 0.365, y1)
 save(fig, "fig1_design")
 # Fig 2 PRGminer calls
 e1 = S["E1"]; keys = ["P", "N_dev", "D_dual", "N_gen", "N_gen_len"]; lab = {"P": "Immune\n(positives)", "N_dev": "Developmental\nreceptors", "D_dual": "Dual-function\nreceptors", "N_gen": "Generic", "N_gen_len": "Length-matched\ngeneric"}

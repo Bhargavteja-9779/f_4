@@ -1,0 +1,564 @@
+{
+ "threshold_metrics": [
+  {
+   "method": "blast_nn",
+   "protocol": "cluster30",
+   "tier": "N_dev",
+   "sens": 0.982,
+   "spec": 0.154,
+   "mcc": 0.244,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "blast_nn",
+   "protocol": "cluster30",
+   "tier": "N_gen",
+   "sens": 0.982,
+   "spec": 0.959,
+   "mcc": 0.714,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "blast_nn",
+   "protocol": "cluster30",
+   "tier": "N_gen_len",
+   "sens": 0.982,
+   "spec": 0.956,
+   "mcc": 0.939,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "blast_nn",
+   "protocol": "random",
+   "tier": "N_dev",
+   "sens": 0.995,
+   "spec": 0.117,
+   "mcc": 0.276,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "blast_nn",
+   "protocol": "random",
+   "tier": "N_gen",
+   "sens": 0.995,
+   "spec": 0.989,
+   "mcc": 0.898,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "blast_nn",
+   "protocol": "random",
+   "tier": "N_gen_len",
+   "sens": 0.995,
+   "spec": 0.986,
+   "mcc": 0.982,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "esm35m_lr",
+   "protocol": "cluster30",
+   "tier": "N_dev",
+   "sens": 0.995,
+   "spec": 0.032,
+   "mcc": 0.09,
+   "brier": 0.118,
+   "ece": 0.114
+  },
+  {
+   "method": "esm35m_lr",
+   "protocol": "cluster30",
+   "tier": "N_gen",
+   "sens": 0.995,
+   "spec": 0.995,
+   "mcc": 0.951,
+   "brier": 0.003,
+   "ece": 0.007
+  },
+  {
+   "method": "esm35m_lr",
+   "protocol": "cluster30",
+   "tier": "N_gen_len",
+   "sens": 0.995,
+   "spec": 0.999,
+   "mcc": 0.994,
+   "brier": 0.003,
+   "ece": 0.009
+  },
+  {
+   "method": "esm35m_lr",
+   "protocol": "random",
+   "tier": "N_dev",
+   "sens": 0.996,
+   "spec": 0.038,
+   "mcc": 0.126,
+   "brier": 0.118,
+   "ece": 0.119
+  },
+  {
+   "method": "esm35m_lr",
+   "protocol": "random",
+   "tier": "N_gen",
+   "sens": 0.996,
+   "spec": 0.998,
+   "mcc": 0.978,
+   "brier": 0.001,
+   "ece": 0.002
+  },
+  {
+   "method": "esm35m_lr",
+   "protocol": "random",
+   "tier": "N_gen_len",
+   "sens": 0.996,
+   "spec": 1.0,
+   "mcc": 0.996,
+   "brier": 0.001,
+   "ece": 0.003
+  },
+  {
+   "method": "esm8m_lr",
+   "protocol": "cluster30",
+   "tier": "N_dev",
+   "sens": 0.984,
+   "spec": 0.055,
+   "mcc": 0.091,
+   "brier": 0.125,
+   "ece": 0.124
+  },
+  {
+   "method": "esm8m_lr",
+   "protocol": "cluster30",
+   "tier": "N_gen",
+   "sens": 0.984,
+   "spec": 0.997,
+   "mcc": 0.959,
+   "brier": 0.003,
+   "ece": 0.004
+  },
+  {
+   "method": "esm8m_lr",
+   "protocol": "cluster30",
+   "tier": "N_gen_len",
+   "sens": 0.984,
+   "spec": 1.0,
+   "mcc": 0.984,
+   "brier": 0.006,
+   "ece": 0.009
+  },
+  {
+   "method": "esm8m_lr",
+   "protocol": "random",
+   "tier": "N_dev",
+   "sens": 0.993,
+   "spec": 0.046,
+   "mcc": 0.124,
+   "brier": 0.122,
+   "ece": 0.121
+  },
+  {
+   "method": "esm8m_lr",
+   "protocol": "random",
+   "tier": "N_gen",
+   "sens": 0.993,
+   "spec": 0.998,
+   "mcc": 0.973,
+   "brier": 0.002,
+   "ece": 0.003
+  },
+  {
+   "method": "esm8m_lr",
+   "protocol": "random",
+   "tier": "N_gen_len",
+   "sens": 0.993,
+   "spec": 1.0,
+   "mcc": 0.993,
+   "brier": 0.003,
+   "ece": 0.005
+  },
+  {
+   "method": "length_lr",
+   "protocol": "cluster30",
+   "tier": "N_dev",
+   "sens": 0.926,
+   "spec": 0.209,
+   "mcc": 0.157,
+   "brier": 0.121,
+   "ece": 0.07
+  },
+  {
+   "method": "length_lr",
+   "protocol": "cluster30",
+   "tier": "N_gen",
+   "sens": 0.926,
+   "spec": 0.886,
+   "mcc": 0.479,
+   "brier": 0.084,
+   "ece": 0.132
+  },
+  {
+   "method": "length_lr",
+   "protocol": "cluster30",
+   "tier": "N_gen_len",
+   "sens": 0.926,
+   "spec": 0.094,
+   "mcc": 0.036,
+   "brier": 0.397,
+   "ece": 0.385
+  },
+  {
+   "method": "length_lr",
+   "protocol": "random",
+   "tier": "N_dev",
+   "sens": 0.928,
+   "spec": 0.226,
+   "mcc": 0.179,
+   "brier": 0.118,
+   "ece": 0.061
+  },
+  {
+   "method": "length_lr",
+   "protocol": "random",
+   "tier": "N_gen",
+   "sens": 0.928,
+   "spec": 0.886,
+   "mcc": 0.48,
+   "brier": 0.084,
+   "ece": 0.133
+  },
+  {
+   "method": "length_lr",
+   "protocol": "random",
+   "tier": "N_gen_len",
+   "sens": 0.928,
+   "spec": 0.093,
+   "mcc": 0.04,
+   "brier": 0.395,
+   "ece": 0.385
+  },
+  {
+   "method": "pfam_rule",
+   "protocol": "cluster30",
+   "tier": "N_dev",
+   "sens": 1.0,
+   "spec": 0.0,
+   "mcc": 0.0,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "pfam_rule",
+   "protocol": "cluster30",
+   "tier": "N_gen",
+   "sens": 1.0,
+   "spec": 0.987,
+   "mcc": 0.886,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "pfam_rule",
+   "protocol": "cluster30",
+   "tier": "N_gen_len",
+   "sens": 1.0,
+   "spec": 0.983,
+   "mcc": 0.983,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "pfam_rule",
+   "protocol": "random",
+   "tier": "N_dev",
+   "sens": 1.0,
+   "spec": 0.0,
+   "mcc": 0.0,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "pfam_rule",
+   "protocol": "random",
+   "tier": "N_gen",
+   "sens": 1.0,
+   "spec": 0.987,
+   "mcc": 0.886,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "pfam_rule",
+   "protocol": "random",
+   "tier": "N_gen_len",
+   "sens": 1.0,
+   "spec": 0.983,
+   "mcc": 0.983,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "rf_aacdpc",
+   "protocol": "cluster30",
+   "tier": "N_dev",
+   "sens": 0.763,
+   "spec": 0.729,
+   "mcc": 0.358,
+   "brier": 0.193,
+   "ece": 0.28
+  },
+  {
+   "method": "rf_aacdpc",
+   "protocol": "cluster30",
+   "tier": "N_gen",
+   "sens": 0.763,
+   "spec": 0.999,
+   "mcc": 0.859,
+   "brier": 0.012,
+   "ece": 0.034
+  },
+  {
+   "method": "rf_aacdpc",
+   "protocol": "cluster30",
+   "tier": "N_gen_len",
+   "sens": 0.763,
+   "spec": 0.991,
+   "mcc": 0.774,
+   "brier": 0.108,
+   "ece": 0.155
+  },
+  {
+   "method": "rf_aacdpc",
+   "protocol": "random",
+   "tier": "N_dev",
+   "sens": 0.854,
+   "spec": 0.622,
+   "mcc": 0.392,
+   "brier": 0.123,
+   "ece": 0.135
+  },
+  {
+   "method": "rf_aacdpc",
+   "protocol": "random",
+   "tier": "N_gen",
+   "sens": 0.854,
+   "spec": 0.999,
+   "mcc": 0.912,
+   "brier": 0.007,
+   "ece": 0.022
+  },
+  {
+   "method": "rf_aacdpc",
+   "protocol": "random",
+   "tier": "N_gen_len",
+   "sens": 0.854,
+   "spec": 0.99,
+   "mcc": 0.852,
+   "brier": 0.064,
+   "ece": 0.069
+  },
+  {
+   "method": "svm_cksaap",
+   "protocol": "cluster30",
+   "tier": "N_dev",
+   "sens": 0.916,
+   "spec": 0.228,
+   "mcc": 0.158,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "svm_cksaap",
+   "protocol": "cluster30",
+   "tier": "N_gen",
+   "sens": 0.916,
+   "spec": 0.998,
+   "mcc": 0.933,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "svm_cksaap",
+   "protocol": "cluster30",
+   "tier": "N_gen_len",
+   "sens": 0.916,
+   "spec": 0.988,
+   "mcc": 0.906,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "svm_cksaap",
+   "protocol": "random",
+   "tier": "N_dev",
+   "sens": 0.967,
+   "spec": 0.18,
+   "mcc": 0.222,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "svm_cksaap",
+   "protocol": "random",
+   "tier": "N_gen",
+   "sens": 0.967,
+   "spec": 0.998,
+   "mcc": 0.959,
+   "brier": NaN,
+   "ece": NaN
+  },
+  {
+   "method": "svm_cksaap",
+   "protocol": "random",
+   "tier": "N_gen_len",
+   "sens": 0.967,
+   "spec": 0.992,
+   "mcc": 0.959,
+   "brier": NaN,
+   "ece": NaN
+  }
+ ],
+ "identity_sensitivity": {
+  "pfam_rule": {
+   "cluster30": {
+    "N_gen": 0.9936761785303648,
+    "N_gen_len": 0.9915074309978771,
+    "N_dev": 0.5,
+    "n_seeds": 10
+   },
+   "cluster40": {
+    "N_gen": 0.9936761785303648,
+    "N_gen_len": 0.9915074309978771,
+    "N_dev": 0.5,
+    "n_seeds": 10
+   },
+   "cluster60": {
+    "N_gen": 0.9936761785303648,
+    "N_gen_len": 0.9915074309978771,
+    "N_dev": 0.5,
+    "n_seeds": 10
+   },
+   "cluster90": {
+    "N_gen": 0.9936761785303648,
+    "N_gen_len": 0.9915074309978771,
+    "N_dev": 0.5,
+    "n_seeds": 10
+   },
+   "random": {
+    "N_gen": 0.9936761785303648,
+    "N_gen_len": 0.9915074309978771,
+    "N_dev": 0.5,
+    "n_seeds": 10
+   }
+  },
+  "length_lr": {
+   "cluster30": {
+    "N_gen": 0.9528456927397523,
+    "N_gen_len": 0.5093184190317235,
+    "N_dev": 0.6933827515133809,
+    "n_seeds": 10
+   },
+   "cluster40": {
+    "N_gen": 0.9541813778489914,
+    "N_gen_len": 0.5133147766421067,
+    "N_dev": 0.6944762808965058,
+    "n_seeds": 10
+   },
+   "cluster60": {
+    "N_gen": 0.9540287020367115,
+    "N_gen_len": 0.5109211299015937,
+    "N_dev": 0.6912756219874384,
+    "n_seeds": 10
+   },
+   "cluster90": {
+    "N_gen": 0.9539172384869555,
+    "N_gen_len": 0.5112148510590747,
+    "N_dev": 0.6861681029585991,
+    "n_seeds": 10
+   },
+   "random": {
+    "N_gen": 0.9539223945554726,
+    "N_gen_len": 0.5104292408755999,
+    "N_dev": 0.6894469058863625,
+    "n_seeds": 10
+   }
+  },
+  "blast_nn": {
+   "cluster30": {
+    "N_gen": 0.9940622480856705,
+    "N_gen_len": 0.9954378594541649,
+    "N_dev": 0.9483249752503367,
+    "n_seeds": 10
+   },
+   "cluster40": {
+    "N_gen": 0.9970612042305278,
+    "N_gen_len": 0.9977482328942019,
+    "N_dev": 0.8758664005063537,
+    "n_seeds": 10
+   },
+   "cluster60": {
+    "N_gen": 0.9986864736950963,
+    "N_gen_len": 0.9990126556396411,
+    "N_dev": 0.9164734570005031,
+    "n_seeds": 10
+   },
+   "cluster90": {
+    "N_gen": 0.9982731659349262,
+    "N_gen_len": 0.9989001623859078,
+    "N_dev": 0.9213970170569811,
+    "n_seeds": 10
+   },
+   "random": {
+    "N_gen": 0.9985157627627913,
+    "N_gen_len": 0.9990052614936176,
+    "N_dev": 0.9410938539688722,
+    "n_seeds": 10
+   }
+  }
+ },
+ "newcombe": {
+  "N_dev_minus_N_gen": {
+   "diff": 0.9419199149249459,
+   "ci": [
+    0.878636694656385,
+    0.9544745913191279
+   ]
+  },
+  "P_minus_N_dev": {
+   "diff": 0.008123326871596004,
+   "ci": [
+    -0.008931427515869495,
+    0.07140139842320045
+   ]
+  },
+  "N_dev_minus_N_gen_len": {
+   "diff": 0.9515369703683191,
+   "ci": [
+    0.8851556171179195,
+    0.9691473808348
+   ]
+  }
+ },
+ "implied_precision_upper": {
+  "0.005": 0.07734784624100811,
+  "0.01": 0.15469569248201623,
+  "0.02": 0.30939138496403246
+ },
+ "mcc_range_cluster30": {
+  "N_gen": [
+   0.479,
+   0.959
+  ],
+  "N_gen_len": [
+   0.036,
+   0.994
+  ],
+  "N_dev": [
+   0.0,
+   0.358
+  ]
+ }
+}
