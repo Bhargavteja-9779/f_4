@@ -76,4 +76,12 @@ if "E3_extra" in S:   # Supplementary Table S6: E3 descriptives (subclass rule, 
     g = X.get("narrow_go")
     if g: rows.append(dict(analysis="BLAST seed-0 cluster-disjoint AUROC, positives limited to GO:0098542", detail=f"{g['n_e3_pos_narrow']} of {g['n_e3_pos']} immune", value=round(g["blast_seed0_auroc_narrow_positives"], 3)))
     pd.DataFrame(rows).to_csv("supplementary/tableS6_e3_descriptives.csv", index=False)
+# Table 7 (E6 perturbation attribution; amendment A9)
+if "E6" in S:
+    e = S["E6"]; lab = {"orig": "Original", "dpc": "Dipeptide-preserving shuffle", "deldom": "Delete architecture domain",
+                        "delctrl": "Delete non-domain control", "aa": "Single-residue shuffle"}
+    rows = [dict(perturbation=lab[k], frac_called_R=round(e["call_R_frac"][k], 3),
+                 frac_called_R_NLR=round(e["call_R_frac_nlr"][k], 3), mean_probability=round(e["mean_p"][k], 3))
+            for k in ["orig", "dpc", "deldom", "delctrl", "aa"]]
+    pd.DataFrame(rows).to_csv("tables/table7_perturbation.csv", index=False); open("tables/table7_perturbation.md", "w").write(pd.DataFrame(rows).to_markdown(index=False))
 print("tables written:", sorted(os.listdir("tables")))

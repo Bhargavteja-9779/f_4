@@ -28,6 +28,8 @@ def main():
                    env={**os.environ, "E3_DROP_DOMINANT": "1", "PYTHONPATH": os.path.join(ROOT, "src")})
     from rprot import e5                                  # E5 crop proteomes (amendment A7)
     for sp in e5.SPECIES: e5.run(sp)
+    from rprot import e6                                  # E6 perturbation attribution of the released model (amendment A9)
+    e6.run()
     sh("scripts/audit_prgdb.py"); sh("scripts/fps_audit_summary.py"); sh("scripts/error_analysis.py"); sh("scripts/make_tableS2_locked.py"); sh("scripts/e3_extra.py"); sh("scripts/e3_dominant_cluster.py"); sh("scripts/phase2_kinases.py"); sh("scripts/e3_strata.py")
     if x.release:
         from rprot import release_v2; release_v2.run(x.reason)

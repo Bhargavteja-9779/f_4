@@ -103,4 +103,18 @@ if "E5" in S:
             ax2.plot([lo, hi], [y, y], c=OI[3] if T == 40 else "#888888", lw=1); ax2.plot(h["frac_dev_among_homolog"], y, mk, c=OI[3] if T == 40 else "#888888", ms=4, label=f"\u2265{T}% identity" if i == 0 else None)
     ax2.set_yticks(range(len(order))); ax2.set_yticklabels([]); ax2.set_xlim(0, 1); ax2.set_xlabel("Share of calls whose nearest characterised\nhomolog is a developmental receptor (95% CI)")
     ax2.set_title("(B) Nearest characterised homolog", fontsize=8); ax2.legend(fontsize=6, frameon=False, loc="lower right"); fig.tight_layout(); save(fig, "fig7_crops")
+# Fig 8 perturbation attribution (E6, amendment A9)
+if os.path.exists("results/runs_v2/E6/predictions.csv.gz"):
+    P6 = pd.read_csv("results/runs_v2/E6/predictions.csv.gz")
+    order = [("dpc", "Dipeptide-preserving\nshuffle"), ("deldom", "Delete architecture\ndomain"),
+             ("delctrl", "Delete non-domain\ncontrol"), ("aa", "Single-residue\nshuffle")]
+    data = [(P6["p_" + k] - P6["p_orig"]).values for k, _ in order]
+    fig, ax = plt.subplots(figsize=(7.1, 3.0))
+    bp = ax.boxplot(data, vert=True, showfliers=False, widths=0.6, patch_artist=True, medianprops=dict(color="black"))
+    for patch, c in zip(bp["boxes"], [OI[2], OI[0], OI[5], OI[3]]): patch.set_facecolor(c); patch.set_alpha(0.8)
+    ax.axhline(0, color="0.4", lw=0.8, ls=":")
+    ax.set_xticks(range(1, len(order) + 1)); ax.set_xticklabels([x for _, x in order], fontsize=7)
+    ax.set_ylabel("Change in released R-probability\n(perturbed \u2212 original)")
+    ax.set_title("Released PRGminer call versus input perturbation", fontsize=8)
+    fig.tight_layout(); save(fig, "fig8_perturbation")
 print(sorted(os.listdir("figures")))

@@ -102,6 +102,8 @@ def control_segment(seq, dom_regions, total_len, rng):
 
 def run():
     os.makedirs(OUT, exist_ok=True)
+    if os.path.exists(os.path.join(OUT, "DONE")):   # resume: scored outputs are committed
+        print("E6 already done (results/runs_v2/E6/DONE); skipping"); return
     from rprot.prgminer_eval import score
     b = sets.load_benchmark()
     df = b[b.label.isin(["P_imm_exp", "P_refplantnlr", "N_dev"])].copy().reset_index(drop=True)
