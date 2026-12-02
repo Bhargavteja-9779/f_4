@@ -3,6 +3,9 @@
 - C.0: ff-merged claude/lucid-bell-ie00sm (session 4, most advanced). Default env again; `pip install -r requirements.txt && apt-get install -y ncbi-blast+ hmmer` OK; verify_state OK.
 - RUNNING (background, started ~05:45Z): rf_aacdpc E3 A6 and S-A8 (logs/e3_rf.log, logs/e3_rf_dropdom.log; logs/ is gitignored). If the session dies, rerun the two commands under 'Stopped' below.
 - RUNNING: independent verifier cycle 3 on all open/partial issues -> REVIEW/verification_cycle3.{csv,md}.
+- DONE: verifier cycle 3 (28/52 closed; V3-1..9 logged). V3-1..9 fixed in author mode; R00-4, R01-6 (scripts/phase2_kinases.py), R04-3 (scripts/e3_strata.py, post hoc), V2-6, R02-1/R02-5 (title narrowed) addressed. Stats rerun with B=2000.
+- Machine rebooted ~07:42Z; rf runs restarted 07:47Z. RUNNING: reviews R06, R07, R09, R13 (REVIEW/reviewer_brief_v3.md).
+- DREM/PlantDRPpred evaluation blocked: Default env cannot reach figshare/zenodo/huggingface (optional upgrade).
 - Then: stats/tables/figures/render chain; apply verifier verdicts to issues.csv; fix V3 problems; rebuild docx; rounds never run yet: R06-R10, R13 (minimum 14 rounds), then full review cycle.
 
 ## Session 4 (branch claude/lucid-bell-ie00sm)
