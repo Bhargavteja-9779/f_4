@@ -43,6 +43,6 @@
 
 ## 2026-12-02 Title narrowed (R02-1, R02-5; session 5)
 - Old: "Resistance-protein predictors flag developmental receptor kinases as plant immune receptors".
-- New: "The PRGminer resistance-protein predictor and retrained sequence classifiers flag developmental receptor kinases as plant immune receptors" (18 words).
+- New: "The PRGminer resistance-protein predictor and retrained sequence classifiers flag developmental receptors as plant immune receptors" (16 words; R13-5: the developmental set includes RLPs).
 - Alternatives considered: "Released and retrained R-protein predictors label developmental receptor kinases as immune receptors" (vaguer about which tool); keeping the old title (rejected: generalises from one released tool; DREM, R-Predictor, PlantDRPpred not evaluated).
 - Reason: the only released tool run is PRGminer; the claim is limited to it and to re-implementations. Conclusion sentence narrowed the same way.

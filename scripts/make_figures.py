@@ -39,9 +39,9 @@ for y in (0.81, 0.51, 0.16): arrow(0.645, y, 0.705, y)
 for y0, y1 in ((0.79, 0.81), (0.79, 0.56), (0.41, 0.48), (0.41, 0.16), (0.08, 0.42)): arrow(0.305, y0, 0.365, y1)
 save(fig, "fig1_design")
 # Fig 2 PRGminer calls
-e1 = S["E1"]; keys = ["P", "N_dev", "D_dual", "N_gen", "N_gen_len"]; lab = {"P": "Immune\n(positives)", "N_dev": "Developmental\nreceptors", "D_dual": "Dual-function\nreceptors", "N_gen": "Generic", "N_gen_len": "Length-matched\ngeneric"}
+e1 = S["E1"]; keys = ["P", "N_dev", "D_dual", "N_gen", "N_gen_len"]; lab = {"P": "Immune\n(positives)", "N_dev": "Developmental\nreceptors", "D_dual": "Dual-\nfunction\nreceptors", "N_gen": "Generic", "N_gen_len": "Length-\nmatched\ngeneric"}
 r = [e1[k]["rate"] for k in keys]; lo = [max(0, e1[k]["rate"] - e1[k]["ci"][0]) for k in keys]; hi = [max(0, e1[k]["ci"][1] - e1[k]["rate"]) for k in keys]
-fig, ax = plt.subplots(figsize=(3.6, 2.6)); ax.bar(range(len(keys)), r, yerr=[lo, hi], color=[OI[2], OI[3], OI[4], OI[0], OI[5]], capsize=3)
+fig, ax = plt.subplots(figsize=(4.4, 2.8)); ax.bar(range(len(keys)), r, yerr=[lo, hi], color=[OI[2], OI[3], OI[4], OI[0], OI[5]], capsize=3)
 for i, k in enumerate(keys): ax.text(i, r[i] + 0.05, f"{e1[k]['called_R']}/{e1[k]['n']}", ha="center", fontsize=6)
 ax.set_xticks(range(len(keys))); ax.set_xticklabels([lab[k] for k in keys], fontsize=6.5); ax.set_ylabel("Fraction called R by PRGminer"); ax.set_ylim(0, 1.18); save(fig, "fig2_prgminer")
 # Fig 3 tiers
@@ -68,9 +68,11 @@ if "E3" in S:
     for i, m in enumerate(ms):
         c = E3[m]["cluster30"]; ax.plot([c["null_q05"], c["null_q95"]], [i, i], color="#999999", lw=5, alpha=0.5, solid_capstyle="butt")
         ax.plot(c["obs_seed0"], i, "o", color=OI[3], ms=6, label="observed" if i == 0 else None)
-        if c.get("drop_dominant") is not None: ax.plot(c["drop_dominant"], i, "x", color=OI[0], ms=7, mew=2, label="drop dominant cluster" if i == 0 else None)
+        if c.get("drop_dominant") is not None: ax.plot(c["drop_dominant"], i, "x", color=OI[0], ms=7, mew=2, label="dominant cluster removed from evaluation" if i == 0 else None)
+        dd = S.get("E3_dropdom", {}).get("methods", {}).get(m, {}).get("cluster30")
+        if dd: ax.plot(dd["obs_seed0"], i, "^", mfc="white", mec=OI[5], mew=1.5, ms=6, label="refitted without dominant cluster" if i == 0 else None)
     ax.axvline(0.5, ls=":", c="k"); ax.set_yticks(range(len(ms))); ax.set_yticklabels([short.get(m, m) for m in ms]); ax.set_xlabel("AUROC (point = observed; band = permutation null 5-95%)"); ax.set_xlim(0, 1)
-    ax.set_title(f"Immune ({S['E3']['subset']['n_pos']}) vs developmental ({S['E3']['subset']['n_neg']}) LRR receptors", fontsize=7); ax.legend(fontsize=6, frameon=False, loc="lower right"); save(fig, "fig5_e3")
+    ax.set_title(f"Immune ({S['E3']['subset']['n_pos']}) vs developmental ({S['E3']['subset']['n_neg']}) LRR receptors", fontsize=7); ax.legend(fontsize=5.5, frameon=False, loc="lower left"); save(fig, "fig5_e3")
 # Fig 6 proteome
 if "E4" in S:
     a = S["E4"]; cats = sorted(a["arch_counts"], key=lambda c: -a["arch_counts"][c]); lab6 = {"none": "No receptor/kinase", "cytoplasmic-kinase": "Cytoplasmic kinase"}

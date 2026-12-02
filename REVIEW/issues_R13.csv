@@ -1,0 +1,7 @@
+id,round,severity,summary,location,needs_experiment
+R13-1,R13,major,"Figure 5 omits the headline refit-without-cluster BLAST result (0.61); its ""drop dominant cluster"" cross shows 0.776 (removal from evaluation) and suggests the signal is robust, opposite to the abstract",Figure 5 and caption vs Abstract/Results within-architecture,no
+R13-2,R13,moderate,"Abstract/title generalise to ""these tools"" though only the released PRGminer was run unchanged; others are re-implementations or not evaluated",Abstract closing sentences; title,no
+R13-3,R13,moderate,"Abstract omits that 36% of Arabidopsis calls (674/1855) are neither receptor nor kinase, central to the base-rate/precision argument",Abstract vs Figure 6 caption/Results,no
+R13-4,R13,minor,"Method-label acronyms (CKSAAP, AAC/DPC, BLAST-NN) undefined in figure captions, unreadable to a captions-only reader",Figure 3 and Figure 5 captions,no
+R13-5,R13,minor,"Title says ""developmental receptor kinases"" but the developmental/dual set includes LRR receptor-like proteins without a kinase domain",Title vs Methods negative tiers,no
+R13-6,R13,minor,Figure 2 x-axis category labels overlap/run together (ImmuneDevelopmental; GenericLength-matched),Figure 2 fig2_prgminer.png,no
