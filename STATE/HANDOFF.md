@@ -12,5 +12,13 @@
 1. After runs: `python3 scripts/compute_statistics_v2.py`; external release (new script: score PRGminer + refit each method on all labelled data, score PRGdb5 new refs; log access); update make_tables/make_figures to statistics_v2.json.
 2. Rewrite manuscript_src.md (placeholders -> statistics_v2.json; render_manuscript must read statistics_v2.json): reframed title/abstract; per REVIEW/revision_plan_R1.md items 13-17 and 18-25; write REVIEW/response_R00..R04.md; verifier subagent closes issues.
 3. Review batch 2 (R05-R13) with fresh subagents; benchmark gate v2.
+
+## Session 2 status (2026-12-02)
+- Environment: new personal cloud environment "f_4" (allows UniProt/EBI/Zenodo/PRGdb/HuggingFace/Crossref). download-r2.pytorch.org still blocked -> torch installed from PyPI (`pip install torch==2.15.0`).
+- E3 A6 rerun was incomplete (feb538b deleted results.json; only length_lr finished). Running now (DONE = results.json; rerun skips finished methods):
+  `PYTHONPATH=src python3 -c 'from rprot import blast_prep; blast_prep.v2_allvsall()' && PYTHONPATH=src python3 -m rprot.e3v2 blast_nn`
+  `PYTHONPATH=src python3 -m rprot.e3v2 rf_aacdpc svm_cksaap`; then `python3 -m rprot.e3v2 esm8m_lr esm35m_lr`.
+- Then: `python3 scripts/compute_statistics_v2.py`; `python3 scripts/render_manuscript.py` (manuscript.md was stale: 14 E3 jackknife keys missing); make_tables/figures; build_docx.
+- issues.csv now includes R05/R11/R12 issues (status open, verifier pending). R11-1 FATAL (novelty: robust findings not novel, novel finding not robust) requires an E.6.5 novelty iteration before further review cycles.
 ## HUMAN BLOCKERS
 - none
