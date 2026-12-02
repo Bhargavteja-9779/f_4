@@ -1,7 +1,8 @@
 # HANDOFF (updated 2026-12-02, session 4)
 ## Session 4 (branch claude/lucid-bell-ie00sm)
 - This account has NO f_4 environment (Default only). pip requirements + `apt-get install ncbi-blast+ hmmer` worked in Default; data/processed is in git, so rf E3 runs need no downloads. ESM/UniProt re-downloads would need the data hosts.
-- rf_aacdpc A6 + S-A8 restarted ~2026-12-02 (logs/e3_rf.log, logs/e3_rf_dd.log). If killed, rerun the two commands below.
+- rf_aacdpc A6 + S-A8 were restarted, then KILLED on user request at session end (account limit) before finishing; no results.json written. Restart both commands below first (method-level resume only, so they start from scratch).
+- Env recipe if no f_4 env: `pip install -r requirements.txt && apt-get install -y ncbi-blast+ hmmer` (worked in Default env).
 - DONE: S7 citation-order TODO: supp tables renumbered (S4 secondary, S5 E3 without dominant cluster, S6 E3 descriptives, S7 bootstrap).
 
 ## Environment (new session)

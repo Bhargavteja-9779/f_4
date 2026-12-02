@@ -19,7 +19,7 @@
     "H",
     "K.3"
   ],
-  "next_action": "Restart rf_aacdpc E3 runs (HANDOFF 'Stopped'), then stats/tables/figures/render; fix S7 citation order; docx; verifier on partial issues; new review cycle.",
+  "next_action": "Restart rf_aacdpc E3 runs (both commands in HANDOFF 'Stopped'; ~2-3 h, no partial results kept), then stats/tables/figures/render; docx; verifier on partial issues; new review cycle.",
   "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
   "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
   "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -41,5 +41,5 @@
   "session_seq": 4,
   "working_branch": "claude/lucid-bell-ie00sm",
   "last_commit": null,
-  "updated_utc": "2026-12-02T04:54:04+00:00"
+  "updated_utc": "2026-12-02T05:12:04+00:00"
 }
