@@ -5,7 +5,7 @@ import numpy as np, pandas as pd
 from scipy.stats import fisher_exact, rankdata
 from sklearn.metrics import roc_auc_score
 from rprot import sets, stats
-B = 1000; R = {"version": "v2"}
+B = 2000; R = {"version": "v2"}   # pre-registered 2,000 cluster-bootstrap resamples (A1 item 3)
 d = sets.load_benchmark(); d = d.set_index("id")
 grp = d.grp; arch = d.arch; clu = d.clu30
 # ---------------- E1 v2
@@ -167,12 +167,13 @@ if os.path.exists("results/audit/fps_audit.json"): R["fps_audit"] = json.load(op
 if os.path.exists("results/secondary_v2.json"):   # A1 item 8 secondary analyses (scripts/secondary_v2.py)
     _s = json.load(open("results/secondary_v2.json")); _t = pd.DataFrame(_s["threshold_metrics"]); _c = _t[(_t.protocol == "cluster30") & (_t.tier == "N_dev")]
     _learned = _c[_c.method.isin(["blast_nn", "esm8m_lr", "esm35m_lr", "svm_cksaap", "length_lr"])]
-    _id = _s["identity_sensitivity"]
+    _id = _s["identity_sensitivity"]; ALT_ID = ("cluster40", "cluster60", "cluster90")   # alternatives to the primary 30% only (V3-8)
     R["secondary"] = dict(spec_Ndev_range_excl_rf=[float(_learned.spec.min()), float(_learned.spec.max())],
                           spec_Ndev_rf=float(_c[_c.method == "rf_aacdpc"].spec.iloc[0]), sens_P_range=[float(_c.sens.min()), float(_c.sens.max())],
-                          blast_Ndev_id_range=[min(v["N_dev"] for k, v in _id["blast_nn"].items() if k.startswith("cluster")), max(v["N_dev"] for k, v in _id["blast_nn"].items() if k.startswith("cluster"))],
-                          length_Ngen_id_range=[min(v["N_gen"] for k, v in _id["length_lr"].items() if k.startswith("cluster")), max(v["N_gen"] for k, v in _id["length_lr"].items() if k.startswith("cluster"))],
+                          blast_Ndev_id_range=[min(v["N_dev"] for k, v in _id["blast_nn"].items() if k in ALT_ID), max(v["N_dev"] for k, v in _id["blast_nn"].items() if k in ALT_ID)],
+                          length_Ngen_id_range=[min(v["N_gen"] for k, v in _id["length_lr"].items() if k in ALT_ID), max(v["N_gen"] for k, v in _id["length_lr"].items() if k in ALT_ID)],
                           newcombe=_s["newcombe"], implied_precision_upper=_s["implied_precision_upper"])
+if os.path.exists("results/audit/e3_dominant_cluster.json"): R["E3_dom"] = json.load(open("results/audit/e3_dominant_cluster.json"))   # V3-5
 if os.path.exists("results/audit/error_analysis.json"):   # R00-13, R00-4 (scripts/error_analysis.py)
     _e = json.load(open("results/audit/error_analysis.json")); _k = _e["keep40"]["by_arch"]
     _rec = [a for a in _k if a not in ("none", "LysM-RLP")]

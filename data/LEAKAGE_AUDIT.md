@@ -2,7 +2,7 @@
 
 - Exact duplicate sequences removed before any split: 508 (first kept; positives before negatives).
 - Labelled proteins 10124: N_gen 9567, P 471, N_dev 69, D_dual 17.
-- Developmental (N_dev) and dual-function (D_dual) receptors are never used for training; they are scored only when their 30%-identity cluster is a test fold.
+- Developmental (N_dev) and dual-function (D_dual) receptors are never used for training; each is scored once, by the model of the outer fold that holds it as test data (under cluster-disjoint CV, the fold that holds its 30%-identity cluster; under random CV, its randomly assigned fold).
 - Residual cross-fold identity (seed-0 cluster-disjoint folds): {"frac_pos_cross_fold_ge_30": 1.0, "frac_dev_cross_fold_ge_30": 1.0, "frac_pos_cross_fold_ge_50": 0.55, "frac_dev_cross_fold_ge_50": 0.478, "note": "MMseqs2 clusters at 30% identity are not a guarantee that every cross-fold pair is <30% identical; this reports the residual."}. MMseqs2 30% clustering controls, but does not eliminate, pairwise identity across folds; this is the honest residual and is why we also report random-CV as an upper bound.
 - Length (aa) by group (25/50/75%): D_dual: 641/855/993; N_dev: 695/881/1013; N_gen: 189/353/507; P: 889/1031/1218. N_gen_len (one length-decile-matched generic per positive, n=471) controls the length shortcut.
 - Features are per-sequence (no fitting across the split); scalers/models fit inside training folds; tuning is nested in outer folds.

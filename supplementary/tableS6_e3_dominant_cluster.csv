@@ -1,0 +1,49 @@
+id,gene_symbol,species,arch,role,length,clu40,clu60
+C0LGF5,RGI5,Arabidopsis thaliana,LRR-RLK,developmental,1072,C0LGV1,C0LGF5
+C0LGQ5,GSO1,Arabidopsis thaliana,LRR-RLK,developmental,1249,C0LGQ5,Q9FIZ3
+C0LGR3,RGI3,Arabidopsis thaliana,LRR-RLK,developmental,1091,C0LGV1,F4K6B8
+C0LGV1,RGI2,Arabidopsis thaliana,LRR-RLK,developmental,1135,C0LGV1,C0LGV1
+C0LGW6,ERL1,Arabidopsis thaliana,LRR-RLK,developmental,966,I1Z695,Q6XAT2
+F4K6B8,RGI4,Arabidopsis thaliana,LRR-RLK,developmental,1090,C0LGV1,F4K6B8
+G9LZD7,,Oryza sativa subsp. japonica,LRR-RLK,developmental,1157,G9LZD7,G9LZD7
+O22476,BRI1,Arabidopsis thaliana,LRR-RLK,developmental,1196,Q8GUQ5,O22476
+O49545,BAM1,Arabidopsis thaliana,LRR-RLK,developmental,1003,F4I2N7,Q9M2Z1
+O65440,BAM3,Arabidopsis thaliana,LRR-RLK,developmental,992,F4I2N7,O65440
+O82318,SKM1,Arabidopsis thaliana,LRR-RLK,developmental,960,O82318,O82318
+Q5Z9N5,,Oryza sativa subsp. japonica,LRR-RLK,developmental,994,F4I2N7,Q5Z9N5
+Q658G7,,Oryza sativa subsp. japonica,LRR-RLK,developmental,980,I1Z695,Q6XAT2
+Q6XAT2,ERL2,Arabidopsis thaliana,LRR-RLK,developmental,967,I1Z695,Q6XAT2
+Q8RZV7,,Oryza sativa subsp. japonica,LRR-RLK,developmental,1294,Q9LYN8,Q8RZV7
+Q942F3,,Oryza sativa subsp. japonica,LRR-RLK,developmental,1121,Q8GUQ5,Q942F3
+Q9C7T7,CEPR2,Arabidopsis thaliana,LRR-RLK,developmental,977,Q9C7T7,Q9C7T7
+Q9FGL5,CEPR1,Arabidopsis thaliana,LRR-RLK,developmental,966,F4I2N7,Q9FGL5
+Q9FII5,TDR,Arabidopsis thaliana,LRR-RLK,developmental,1041,F4I2N7,Q9FII5
+Q9FIZ3,GSO2,Arabidopsis thaliana,LRR-RLK,developmental,1252,C0LGQ5,Q9FIZ3
+Q9FRS6,PXL1,Arabidopsis thaliana,LRR-RLK,developmental,1029,F4I2N7,Q9FRS6
+Q9LHP4,RGI1,Arabidopsis thaliana,LRR-RLK,developmental,1141,C0LGV1,C0LGV1
+Q9LJM4,IKU2,Arabidopsis thaliana,LRR-RLK,developmental,991,F4I2N7,Q9LJM4
+Q9LY03,IRK,Arabidopsis thaliana,LRR-RLK,developmental,964,Q9LY03,Q9LY03
+Q9LYN8,EMS1,Arabidopsis thaliana,LRR-RLK,developmental,1192,Q9LYN8,Q9LYN8
+Q9M0G7,MIK1,Arabidopsis thaliana,LRR-RLK,developmental,1013,F4I2N7,Q9M0G7
+Q9M2Z1,BAM2,Arabidopsis thaliana,LRR-RLK,developmental,1002,F4I2N7,Q9M2Z1
+Q9S7I6,RPK2,Arabidopsis thaliana,LRR-RLK,developmental,1151,Q9S7I6,Q9S7I6
+Q9SGP2,HSL1,Arabidopsis thaliana,LRR-RLK,developmental,996,C0LGX3,Q9SGP2
+Q9SIT1,TMK3,Arabidopsis thaliana,LRR-RLK,developmental,943,P43298,P43298
+Q9SYQ8,CLV1,Arabidopsis thaliana,LRR-RLK,developmental,980,F4I2N7,Q9SYQ8
+Q9ZPS9,BRL2,Arabidopsis thaliana,LRR-RLK,developmental,1143,Q8GUQ5,Q7G768
+F4JTU7,RLP48,Arabidopsis thaliana,LRR-RLP,developmental,813,O48851,Q93YT3
+Q9C9H7,RLP12,Arabidopsis thaliana,LRR-RLP,developmental,847,Q9MA83,Q9C9H6
+Q9LJS2,,Arabidopsis thaliana,LRR-RLP,developmental,881,O48851,O49325
+C0LGT6,EFR,Arabidopsis thaliana,LRR-RLK,immune,1031,Q1MX30,Q9SD62
+Q1MX30,,Oryza sativa subsp. indica,LRR-RLK,immune,1025,Q1MX30,Q1MX30
+Q9FL28,FLS2,Arabidopsis thaliana,LRR-RLK,immune,1173,Q9FL28,Q9FL28
+Q9FZ59,PEPR2,Arabidopsis thaliana,LRR-RLK,immune,1088,P93194,Q9FZ59
+Q9ZVR7,PSKR1,Arabidopsis thaliana,LRR-RLK,immune,1008,Q9FN37,Q9ZVR7
+O48849,RLP23,Arabidopsis thaliana,LRR-RLP,immune,890,O48851,O49325
+P0DO05,,Solanum pimpinellifolium,LRR-RLP,immune,863,P0DO05,O49879
+Q40235,,Solanum pimpinellifolium,LRR-RLP,immune,863,P0DO05,O49879
+Q5MR23,,Solanum pimpinellifolium,LRR-RLP,immune,863,P0DO05,O49879
+Q7FZR1,RLP52,Arabidopsis thaliana,LRR-RLP,immune,811,O48851,Q7FZR1
+Q9LJS0,RLP42,Arabidopsis thaliana,LRR-RLP,immune,890,O48851,O49325
+Q9MA83,RLP30,Arabidopsis thaliana,LRR-RLP,immune,786,Q9MA83,Q9MA83
+Q9ZUK7,RLP18,Arabidopsis thaliana,LRR-RLP,immune,826,O48851,Q9S9U3

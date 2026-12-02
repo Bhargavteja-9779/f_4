@@ -1,0 +1,27 @@
+{
+ "cluster_rep": "Q9LYN8",
+ "n": 48,
+ "immune": 13,
+ "developmental": 35,
+ "by_arch": {
+  "LRR-RLK": {
+   "developmental": 32,
+   "immune": 5
+  },
+  "LRR-RLP": {
+   "developmental": 3,
+   "immune": 8
+  }
+ },
+ "species": {
+  "Arabidopsis thaliana": 39,
+  "Oryza sativa subsp. japonica": 5,
+  "Solanum pimpinellifolium": 3,
+  "Oryza sativa subsp. indica": 1
+ },
+ "n_species": 4,
+ "n_clusters_40": 20,
+ "n_clusters_60": 38,
+ "n_rest": 37,
+ "n_rest_clusters": 10
+}
