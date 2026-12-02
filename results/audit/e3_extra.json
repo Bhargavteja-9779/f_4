@@ -58,5 +58,12 @@
    "auroc": 0.8228183581124757,
    "frac_with_any_hit": 1.0
   }
+ },
+ "narrow_go": {
+  "n_swissprot_pos": 64,
+  "n_swissprot_pos_narrow": 27,
+  "n_e3_pos": 26,
+  "n_e3_pos_narrow": 13,
+  "blast_seed0_auroc_narrow_positives": 0.8722056878306879
  }
 }

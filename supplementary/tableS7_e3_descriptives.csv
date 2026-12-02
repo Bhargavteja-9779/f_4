@@ -10,3 +10,4 @@ seed-0 cluster-disjoint fold,fold 1,"10 proteins (2 immune, 8 developmental), 2 
 seed-0 cluster-disjoint fold,fold 2,"12 proteins (4 immune, 8 developmental), 2 clusters"
 seed-0 cluster-disjoint fold,fold 3,"9 proteins (5 immune, 4 developmental), 2 clusters"
 seed-0 cluster-disjoint fold,fold 4,"6 proteins (2 immune, 4 developmental), 4 clusters"
+"BLAST seed-0 cluster-disjoint AUROC, positives limited to GO:0098542",13 of 26 immune,0.872

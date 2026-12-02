@@ -73,5 +73,7 @@ if "E3_extra" in S:   # Supplementary Table S7: E3 descriptives (subclass rule, 
     X = S["E3_extra"]; rows = [dict(analysis="subclass rule (LRR-RLP indicator)", detail="", value=round(X["subclass_rule_auroc"], 3))]
     rows += [dict(analysis="BLAST seed-0 cluster-disjoint AUROC, hits masked", detail=k, value=round(v["auroc"], 3)) for k, v in X["blast_masked"].items()]
     rows += [dict(analysis="seed-0 cluster-disjoint fold", detail=f"fold {r['fold']}", value=f"{r['n']} proteins ({r['immune']} immune, {r['developmental']} developmental), {r['clusters']} clusters") for r in X["folds_seed0"]]
+    g = X.get("narrow_go")
+    if g: rows.append(dict(analysis="BLAST seed-0 cluster-disjoint AUROC, positives limited to GO:0098542", detail=f"{g['n_e3_pos_narrow']} of {g['n_e3_pos']} immune", value=round(g["blast_seed0_auroc_narrow_positives"], 3)))
     pd.DataFrame(rows).to_csv("supplementary/tableS7_e3_descriptives.csv", index=False)
 print("tables written:", sorted(os.listdir("tables")))

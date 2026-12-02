@@ -13,13 +13,19 @@
 - R11-9 audit: 0/69 N_dev in PRGdb4/5 refs at >=90% id (results/audit/ndev_in_prgdb.json).
 - Manuscript src: Methods (perm counts, Holm family, SVM subsample, E5), E3 Results/Discussion rewritten (signal within one family), new E5 Results subsection, external CIs, PRGdb audit, references fixed. Abstract and title NOT yet updated for E5/E3.
 - issues.csv rebuilt in prescribed schema (scripts/merge_issues.py).
-## Running (session 3, started ~23:00Z; resume at method granularity; results.json / results_dropdom.json = done)
-1. `PYTHONPATH=src python -m rprot.e3v2 rf_aacdpc` (only rf remains; others done)
-2. `E3_DROP_DOMINANT=1 PYTHONPATH=src python -m rprot.e3v2 rf_aacdpc`
-If killed: rerun the same commands (ESM embeddings: run e2_cv.feats for both ESM methods first, single process, to avoid cache-write races).
+## Stopped on user request (session 3 end, account switch) — restart first
+Only random forest remains for E3 (all other methods' results.json / results_dropdom.json exist):
+1. `PYTHONPATH=src OMP_NUM_THREADS=2 python -m rprot.e3v2 rf_aacdpc`  (~2-3 h; resumes at method granularity)
+2. `E3_DROP_DOMINANT=1 PYTHONPATH=src OMP_NUM_THREADS=2 python -m rprot.e3v2 rf_aacdpc`
+Then: `python scripts/compute_statistics_v2.py && python scripts/secondary_v2.py && python scripts/compute_statistics_v2.py && python scripts/make_tables.py && python scripts/make_figures.py && python scripts/render_manuscript.py && python scripts/check_numbers.py && python scripts/style_lint.py` (only missing placeholder now: E3.methods.rf_aacdpc).
 ## Done session 3
-- E5 potato, maize, soybean DONE (all 6 species now done).
+- New env f_4 in new account (data hosts + us.aws.cdn.hf.co; setup script installs blast/hmmer/requirements). If the next account lacks it, recreate (see LOG).
+- E5 all 6 species DONE; E3 esm8m/esm35m/svm A6 + S-A8 DONE; Holm: only BLAST passes (ESM2-35M nominal p 0.04, Holm 0.28).
+- Verifier cycle 2 (REVIEW/verification_cycle2.*): 30 closed; 17 new issues V2-1..17 logged and FIXED in author mode (A6-A8 disclosed as non-blind; Table 4/S4 by protocol; FPS audit counts via script; Fig 1 redrawn; citation order; 300-dpi TIFF; secondary analyses S6; identity 40/60/90 sensitivity; run_all covers E5/S-A8/audits; PRGdb audit script).
+- Also fixed: R02-4, R02-2, R02-3, R01-14, R01-6 (text + error analysis), R00-10 (print-year refs), R00-16 versions, R00-13/R00-4 (scripts/error_analysis.py), R04-6/R03-13 (S2 by script, bootstrap p), R04-3/R11-6/R11-7/R01-7 (scripts/e3_extra.py, Supp S7), R02-9, R02-11, R12-3, R00-15 (archive/), R00-20, R04-13, R04-15.
+- KNOWN TODO: Supplementary Table S7 is now cited (Methods, GO sentence) before S2..S6 -> renumber supp tables to citation order (check with the regex in LOG) or move the GO sentence's S7 citation.
 ## Next
+- After rf + render: fix S7 citation order; rebuild docx (scripts/build_docx.py); new verifier subagent on all partially_addressed issues (author may not close); then full review cycle (R0,R2,R3,R5,R7,R10,R11,R12) with 'previous reviewers were too lenient'; benchmark gate re-run.
 - `python scripts/compute_statistics_v2.py && python scripts/make_tables.py && python scripts/make_figures.py && python scripts/render_manuscript.py && python scripts/check_numbers.py && python scripts/style_lint.py`
 - Rewrite abstract + title (H.2 re-score) with E5 and S-A8; add Fig 7/Table 6 legends; rebuild docx; verifier subagent on R05/R11/R12 issues; reviews R07, R10, R02b, R03b (brief: REVIEW/reviewer_brief_v2.md, update key claims); benchmark gate re-run.
 ## HUMAN BLOCKERS
