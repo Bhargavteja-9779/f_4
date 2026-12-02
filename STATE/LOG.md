@@ -36,3 +36,4 @@
 - 2026-12-02T03:53Z [J.3] R02-11 positives after de-dup from stats; R12-3 ack wording; R00-15 unrelated gpconformal moved to archive/.
 - 2026-12-02T03:56Z [J.3] R04-3/R11-6/R11-7: scripts/e3_extra.py (subclass rule 0.73; BLAST with hits >=40% masked 0.82; seed-0 fold composition) -> Results + Supp S7.
 - 2026-12-02T03:58Z [J.3] R01-7 narrow-GO sensitivity (BLAST 0.87 with 13/26 narrow positives). [stop] rf runs killed on user request (account switch); state + HANDOFF updated.
+- 2026-12-02T04:54Z [resume] session 4: C.0 ff-merged claude/upbeat-allen-bmwqow into claude/lucid-bell-ie00sm
