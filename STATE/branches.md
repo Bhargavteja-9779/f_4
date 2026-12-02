@@ -27,3 +27,6 @@ Choice: **kind-euler-owjek1** as the base manuscript/state line (most completed 
 - its unique experiment as **E6 / Amendment A9** (src/rprot/e6.py, results/runs_v2/E6/), reported as secondary/exploratory-confirmatory (plan and code committed 3 min apart, so not independently time-separated — noted in PREREGISTRATION A9);
 - its divergent manuscript_src.md / PREREGISTRATION / HANDOFF / responses archived under archive/intelligent-euler/ for provenance.
 Its stronger "homology robustly separates immune/developmental receptors" reframing (commit 30e99ca) was NOT adopted: the main line already carries the same fold-count fix (885ec6d) and reports drop-dominant honestly with proper hedging after more review cycles. Merge of intelligent-euler used `-s ours` (its tree superseded); the kept items were cherry-copied as above.
+
+# Branch survey (C.0), session 7, 2026-12-02
+Most advanced: origin/claude/admiring-wright-yprb6r (session_seq 6, 21 completed steps; contains kind-euler, lucid-bell, intelligent-euler, upbeat-allen). Fast-forwarded into claude/upbeat-allen-bmwqow. No other unmerged work.
