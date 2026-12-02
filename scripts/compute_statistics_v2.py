@@ -101,6 +101,33 @@ R["E4"] = dict(n_genes=len(a4), n_called=int(a4.prg_call_R.sum()), n_receptor=in
                n_other=int((a4.arch == "none").sum()), n_other_called=int(((a4.arch == "none") & a4.prg_call_R).sum()),
                called_frac_by_arch=a4.groupby("arch").prg_call_R.mean().round(4).to_dict(), calls_by_arch=a4[a4.prg_call_R].arch.value_counts().to_dict(), arch_counts=a4.arch.value_counts().to_dict())
 R["E4"]["frac_calls_other"] = R["E4"]["n_other_called"] / R["E4"]["n_called"]; R["E4"]["frac_other_called"] = R["E4"]["n_other_called"] / R["E4"]["n_other"]
+# ---------------- E5 v2 (perturbation attribution of the released model; amendment A7)
+if os.path.exists("results/runs_v2/E5/predictions.csv.gz"):
+    from scipy.stats import wilcoxon
+    P5 = pd.read_csv("results/runs_v2/E5/predictions.csv.gz")
+    P5["delfrac"] = P5.del_len / P5.length
+    def _d(a, b): return (P5["p_" + a] - P5["p_" + b])
+    dpc = _d("dpc", "orig"); aa = _d("aa", "orig")
+    mdel = P5.del_len > 0; mctl = mdel & P5.ctrl_ok
+    dd = _d("deldom", "orig")[mdel]; dc = _d("delctrl", "orig")[mctl]
+    pos = P5.label.isin(["P_refplantnlr", "P_imm_exp"]); nlr = P5.label == "P_refplantnlr"
+    wa = wilcoxon(aa[aa != 0], alternative="two-sided") if (aa != 0).any() else None
+    pair = P5[mctl]
+    wdel = wilcoxon((pair.p_deldom - pair.p_orig) - (pair.p_delctrl - pair.p_orig), alternative="two-sided")
+    E5 = dict(
+        n=int(len(P5)), euler_fail=int((~P5.euler_ok).sum()),
+        call_R_frac={k: float((P5["p_" + k] >= 0.5).mean()) for k in ["orig", "dpc", "aa", "deldom", "delctrl"]},
+        call_R_frac_nlr={k: float((P5.loc[nlr, "p_" + k] >= 0.5).mean()) for k in ["orig", "dpc", "aa", "deldom", "delctrl"]},
+        mean_p={k: float(P5["p_" + k].mean()) for k in ["orig", "dpc", "aa", "deldom", "delctrl"]},
+        dpc_dP_median=float(dpc.median()), dpc_dP_absmax=float(dpc.abs().max()),
+        dpc_frac_within_0p01=float((dpc.abs() < 0.01).mean()), dpc_exact0=int((dpc == 0).sum()),
+        aa_dP_median=float(aa.median()), aa_wilcoxon_p=(float(wa.pvalue) if wa else None),
+        del_median_frac=float(P5.delfrac[mdel].median()),
+        del_domain_dP_median=float(dd.median()), del_control_dP_median=float(dc.median()),
+        del_domain_still_R_frac=float((P5.loc[mdel, "p_deldom"] >= 0.5).mean()),
+        nlr_del_domain_still_R_frac=float((P5.loc[nlr & mdel, "p_deldom"] >= 0.5).mean()),
+        del_domain_vs_control_wilcoxon_p=float(wdel.pvalue), n_del=int(mdel.sum()), n_ctl=int(mctl.sum()))
+    R["E5"] = E5
 # ---------------- external (release only)
 if os.path.exists("results/release_v2/external_metrics.json"): R["external"] = json.load(open("results/release_v2/external_metrics.json"))
 R["n_test_access"] = int(len(pd.read_csv("results/test_access_log.csv"))) if os.path.exists("results/test_access_log.csv") else 0
