@@ -1,0 +1,52 @@
+analysis,method,setting,quantity,value
+identity_sensitivity,pfam_rule,cluster30,AUROC N_gen,0.994
+identity_sensitivity,pfam_rule,cluster30,AUROC N_gen_len,0.992
+identity_sensitivity,pfam_rule,cluster30,AUROC N_dev,0.5
+identity_sensitivity,pfam_rule,cluster40,AUROC N_gen,0.994
+identity_sensitivity,pfam_rule,cluster40,AUROC N_gen_len,0.992
+identity_sensitivity,pfam_rule,cluster40,AUROC N_dev,0.5
+identity_sensitivity,pfam_rule,cluster60,AUROC N_gen,0.994
+identity_sensitivity,pfam_rule,cluster60,AUROC N_gen_len,0.992
+identity_sensitivity,pfam_rule,cluster60,AUROC N_dev,0.5
+identity_sensitivity,pfam_rule,cluster90,AUROC N_gen,0.994
+identity_sensitivity,pfam_rule,cluster90,AUROC N_gen_len,0.992
+identity_sensitivity,pfam_rule,cluster90,AUROC N_dev,0.5
+identity_sensitivity,pfam_rule,random,AUROC N_gen,0.994
+identity_sensitivity,pfam_rule,random,AUROC N_gen_len,0.992
+identity_sensitivity,pfam_rule,random,AUROC N_dev,0.5
+identity_sensitivity,length_lr,cluster30,AUROC N_gen,0.953
+identity_sensitivity,length_lr,cluster30,AUROC N_gen_len,0.509
+identity_sensitivity,length_lr,cluster30,AUROC N_dev,0.693
+identity_sensitivity,length_lr,cluster40,AUROC N_gen,0.954
+identity_sensitivity,length_lr,cluster40,AUROC N_gen_len,0.513
+identity_sensitivity,length_lr,cluster40,AUROC N_dev,0.694
+identity_sensitivity,length_lr,cluster60,AUROC N_gen,0.954
+identity_sensitivity,length_lr,cluster60,AUROC N_gen_len,0.511
+identity_sensitivity,length_lr,cluster60,AUROC N_dev,0.691
+identity_sensitivity,length_lr,cluster90,AUROC N_gen,0.954
+identity_sensitivity,length_lr,cluster90,AUROC N_gen_len,0.511
+identity_sensitivity,length_lr,cluster90,AUROC N_dev,0.686
+identity_sensitivity,length_lr,random,AUROC N_gen,0.954
+identity_sensitivity,length_lr,random,AUROC N_gen_len,0.51
+identity_sensitivity,length_lr,random,AUROC N_dev,0.689
+identity_sensitivity,blast_nn,cluster30,AUROC N_gen,0.994
+identity_sensitivity,blast_nn,cluster30,AUROC N_gen_len,0.995
+identity_sensitivity,blast_nn,cluster30,AUROC N_dev,0.948
+identity_sensitivity,blast_nn,cluster40,AUROC N_gen,0.997
+identity_sensitivity,blast_nn,cluster40,AUROC N_gen_len,0.998
+identity_sensitivity,blast_nn,cluster40,AUROC N_dev,0.876
+identity_sensitivity,blast_nn,cluster60,AUROC N_gen,0.999
+identity_sensitivity,blast_nn,cluster60,AUROC N_gen_len,0.999
+identity_sensitivity,blast_nn,cluster60,AUROC N_dev,0.916
+identity_sensitivity,blast_nn,cluster90,AUROC N_gen,0.998
+identity_sensitivity,blast_nn,cluster90,AUROC N_gen_len,0.999
+identity_sensitivity,blast_nn,cluster90,AUROC N_dev,0.921
+identity_sensitivity,blast_nn,random,AUROC N_gen,0.999
+identity_sensitivity,blast_nn,random,AUROC N_gen_len,0.999
+identity_sensitivity,blast_nn,random,AUROC N_dev,0.941
+newcombe_call_rate_difference,prgminer,N_dev_minus_N_gen,difference [95% CI],"0.942 [0.879, 0.954]"
+newcombe_call_rate_difference,prgminer,P_minus_N_dev,difference [95% CI],"0.008 [-0.009, 0.071]"
+newcombe_call_rate_difference,prgminer,N_dev_minus_N_gen_len,difference [95% CI],"0.952 [0.885, 0.969]"
+implied_precision_upper_bound,prgminer,prevalence 0.005,precision upper bound,0.077
+implied_precision_upper_bound,prgminer,prevalence 0.01,precision upper bound,0.155
+implied_precision_upper_bound,prgminer,prevalence 0.02,precision upper bound,0.309
