@@ -25,7 +25,7 @@
   "J.R12",
   "K.4-draft"
  ],
- "next_action": "Restart rf_aacdpc E3 A6 + S-A8 (HANDOFF 'Stopped'; ~2-3 h); meanwhile decide on/integrate E6 (A9 perturbation attribution, results/runs_v2/E6) into manuscript as secondary analysis; then stats/tables/figures/render/docx; rerun reviews R06, R07, R09 (brief REVIEW/reviewer_brief_v3.md), then R08 reproduction + R10 AE; verifier on V3 fixes and R13 fixes.",
+ "next_action": "rf_aacdpc E3 null (A6 + S-A8) running in background (logs/e3_rf_session6.log, ~4-8h); once results.json exists run the stats->tables->figures->render->check_numbers->style_lint->docx chain (HANDOFF 'Next actions'); then verifier on V3/R13/E6(A9) + reviews R06/R07/R09, R08 reproduction, R10 AE; benchmark gate re-run. E6 (A9) perturbation attribution merged from intelligent-euler and integrated as Fig8/Table7 (secondary confirmatory).",
  "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
  "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
  "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -39,7 +39,7 @@
  "open_fatal": 2,
  "open_major": 9,
  "open_moderate": 21,
- "novelty_iteration": 1,
+ "novelty_iteration": 2,
  "benchmark_score": 41,
  "benchmark_gate_passed": true,
  "consecutive_minor_only_rounds": 0,

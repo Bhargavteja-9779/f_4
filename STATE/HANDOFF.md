@@ -1,4 +1,33 @@
-# HANDOFF (updated 2026-12-02, session 5)
+# HANDOFF (updated 2026-12-02, session 6)
+## Session 6 (branch claude/admiring-wright-yprb6r) — merge of two parallel lines + E6 integration
+- C.0: discovered TWO independent session-2 lines both branched from base 631ac7c and never merged:
+  * MAIN = claude/kind-euler-owjek1 (5 sessions; verifier cycles 2+3; reviews through R13; E5 crop proteomes; S-A8). ff-merged into this push branch.
+  * claude/intelligent-euler-lvfov7 (2 sessions; redid E3 A6 -> numerically identical to MAIN = independent reproduction; wrote responses R05/R11/R12; added a NEW experiment: perturbation attribution of the released PRGminer, labelled "E5"/"A7" on that branch). Merged with `-s ours` (its tree superseded); kept items cherry-copied.
+- The two lines pursued DIFFERENT novelty answers to R11-1 (FATAL): MAIN did crop-proteome consequence (E5); intelligent-euler did perturbation attribution. Both kept. Perturbation renumbered E6 / Amendment A9 (its "E5" collided with MAIN's E5=crops). src/rprot/e6.py, results/runs_v2/E6/ (predictions committed), stats block in compute_statistics_v2.py.
+- E6 VALIDATED on this line (reproduces: dpc-shuffle 434/540 exact dP=0, 98.7% within 0.01, max 0.086 -> near-invariance, strict withdrawn; 0th-order shuffle 0.99->0.51 R, Wilcoxon p~1.6e-88; domain deletion barely changes call, NLR 98.5% still R). Integrated into manuscript as **Figure 8 / Table 7** + Methods/Results/abstract/intro/Discussion, framed as secondary CONFIRMATORY (A9 not independently time-separated: plan+run committed 3 min apart). render OK (only [[MISSING]] = rf, as before); style_lint PASS; 5 unit tests PASS.
+- Imported intelligent-euler's divergent manuscript_src.md/PREREGISTRATION/HANDOFF/responses to archive/intelligent-euler/ for provenance. Kept MAIN's conservative E3 framing (rejected intelligent-euler's stronger "homology robustly separates" reframing; MAIN already has the fold-count fix 885ec6d).
+- fig2/fig5 regenerated (pending R13 fixes applied this session).
+
+## RUNNING (session 6, background, started 11:01Z) — THE blocking item
+- rf_aacdpc E3 A6 then S-A8 drop-dominant: `logs/e3_rf_session6.log`; ~4h each (2000 perms x 2 protocols; RF already n_jobs=4). Script: scratchpad/run_rf.sh (A6 then E3_DROP_DOMINANT=1, touches results/runs_v2/E3/rf_aacdpc/ALLDONE). NOTE: every prior session (3,4,5 and lucid/upbeat/brahmagupta) had these KILLED on user request at account limit before finishing. If killed again, restart (method-level resume only, starts from scratch):
+  1. `PYTHONPATH=src OMP_NUM_THREADS=4 python -m rprot.e3v2 rf_aacdpc`
+  2. `E3_DROP_DOMINANT=1 PYTHONPATH=src OMP_NUM_THREADS=4 python -m rprot.e3v2 rf_aacdpc`
+
+## Next actions (after rf results.json exists for rf_aacdpc, both A6 and dropdom)
+1. `python scripts/compute_statistics_v2.py && python scripts/secondary_v2.py && python scripts/compute_statistics_v2.py && python scripts/e3_strata.py && python scripts/compute_statistics_v2.py && python scripts/make_tables.py && python scripts/make_figures.py && python scripts/render_manuscript.py && python scripts/check_numbers.py && python scripts/style_lint.py && python scripts/build_docx.py` (render should then have ZERO [[MISSING]]).
+2. Verifier (fresh subagent) on: V3-1..9, R13, E6/A9 (scrutinise the not-time-separated caveat), and remaining partials. R08 reproduction, R10 AE.
+3. Reviews never run on current manuscript: R06, R07, R09 (brief REVIEW/reviewer_brief_v3.md), then full review cycle. Benchmark gate re-run (H.2) incl. E6.
+4. issues.csv: close R05-1 (corrected), R11-1/R11-5 (now addressed by BOTH E5 crops AND E6 perturbation).
+
+## Environment (session 6)
+- Default env (no f_4 env this account). `pip install -r requirements.txt` OK (torch from PyPI). `apt-get install ncbi-blast+ hmmer` FAILED (exit 100) but not needed for rf (AAC/DPC only); data/processed committed so no downloads needed for the rf chain. verify_state OK.
+
+## HUMAN BLOCKERS
+- none (author placeholders + PRGdb reuse terms to be confirmed by humans before submission). NOTE for humans: the rf E3 compute step is ~4-8h and has been interrupted by account limits in every session; a longer-running environment (or leaving the session alive) would let it finish.
+
+
+---
+# Earlier handoffs (session 5 and before)
 ## Session 5 (branch claude/kind-euler-owjek1) — STOPPED on user request (account limit)
 - STOPPED: rf_aacdpc E3 A6 + S-A8 killed before finishing (no results.json); restart both commands under 'Stopped' below FIRST (start from scratch, ~2-3 h).
 - STOPPED: reviews R06, R07, R09 killed before writing output; relaunch with REVIEW/reviewer_brief_v3.md. R13 DONE (Minor; fixes applied; Fig 5/Fig 2 code changed, figures need regenerating via make_figures.py after rf).
