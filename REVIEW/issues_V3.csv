@@ -1,0 +1,10 @@
+id,round,severity,summary
+V3-1,V3,FATAL,"E5 surface-receptor developmental share and PRGminer score AUROC (Abstract, L59, L95) presented as pre-specified but added after first E5 results (9ef0d42 after 3d18022); not in A7"
+V3-2,V3,FATAL,"E2 bootstrap uses B=1000 (compute_statistics_v2.py:8) while Methods/prereg say 2,000; bootstrap uses seed-0 predictions only, undisclosed (S7 vs Table 3 differ)"
+V3-3,V3,FATAL,"L51 says PlantDRPpred release, DREM and R-Predictor became available after pre-registration; search_log.csv:25 found R-Predictor before prereg commit; DREM preprint 2026-10-21"
+V3-4,V3,MODERATE,E3: SVM under random CV nominally above null (p 0.014; S-A8 0.864 p 0.012 > BLAST) unreported; 'closest' learned method claim selective
+V3-5,V3,MODERATE,'confined to one receptor family' never backed: dominant 48-protein cluster members/subfamily not identified anywhere
+V3-6,V3,MODERATE,Miscitations: WheatRPred cited for making architecture basis explicit (L109); Lin et al. 2023 ESM2 cited for NB-ARC detection claim (L107)
+V3-7,V3,MINOR,"L31 external set accessed 'after all development runs had finished' false: A6 reruns, S-A8, identity runs, E5 came later"
+V3-8,V3,MINOR,Number presentation: BLAST refit 0.62 vs 0.61; null q95 range is cluster-CV only; degenerate 0.95-0.95 and identity range includes 30%; Table S4 cited for outcomes it lacks
+V3-9,V3,MINOR,"Stale data docs: DATASETS.md RefPlantNLR 347 (v2 407), P_imm_exp 101 (64); LEAKAGE_AUDIT.md random-CV wording"

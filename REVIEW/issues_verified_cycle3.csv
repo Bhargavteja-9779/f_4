@@ -1,0 +1,53 @@
+id,verifier_status,fix_commit,note
+R00-4,partially_addressed,,Reviewer asked to run the released model on a published PRGminer example/test set and report agreement with the paper; not done and no sentence compares the observed 99.4% sensitivity / 95.6% generic specificity with the published 95.7% independent accuracy
+R00-8,partially_addressed,,"No search source/query/date, inclusion criteria or rubric/coder description; 'selected as the reference set against which we calibrated this study' (manuscript/manuscript.md:23) is not a reproducible selection method"
+R00-9,partially_addressed,,"Widths still non-standard: fig1 145 mm, fig5 105 mm (1710 and 1245 px at 300 dpi) vs 85/180 mm"
+R00-10,partially_addressed,,"manuscript/manuscript.md:231 Paul et al. 2026 has empty venue '**.'; manuscript/manuscript.md:165 'CLAVATA1Gene' run-together; manuscript/manuscript.md:187 Holm entry in a different format; list is Vancouver-like, not Frontiers Harvard style; NLGenomeSweeper still absent"
+R00-11,partially_addressed,,No released annotation tool (NLRtracker/NLR-Annotator/Resistify) or released prPred/PlantDRPpred was run although the reviewer asked for an experiment; the stated timing reason is contradicted by repository files (V3-3)
+R00-13,partially_addressed,,"No error-analysis table of top-scoring developmental / lowest-scoring immune receptors in E3; the dominant cluster ('one receptor family') is never identified; species composition reported only for the E3 subset, not per set (Table 1)"
+R00-15,justified,,Optionally drop archive/ and journal_selection/timeline_samples/*plant_breeding* from the public deposit; sibling-overlap is an author matter
+R00-16,closed,,
+R00-19,closed,,Optional: deposit pre-registration with a timestamped DOI
+R00-20,closed,,
+R01-6,partially_addressed,,"Phase II class output on N_dev not reported; no immune kinases named among calls (BIK1, PBS1, PBL1); NLRtracker/NLR-Annotator comparison not run"
+R01-7,closed,,
+R01-10,closed,,
+R01-14,partially_addressed,,SERK/BAK1 and BIR co-receptor literature still uncited although BAK1 is discussed (manuscript/manuscript.md:111)
+R02-1,partially_addressed,,"None evaluated; WheatRPred has no stated reason and is miscited (manuscript/manuscript.md:109, V3-6); the stated reason (released after the pre-registration) is contradicted by literature/search_log.csv:25 and :74 (V3-3), and a DREM v1.0.0 release exists; title (manuscript/manuscript.md:1) and Conclusion (manuscript/manuscript.md:117) not restricted to tested methods"
+R02-2,closed,,Fix the empty venue of Paul et al. (R00-10)
+R02-3,closed,,
+R02-4,closed,,
+R02-5,partially_addressed,,"Title (manuscript/manuscript.md:1), Abstract ('these tools', manuscript/manuscript.md:15) and Conclusion ('Plant R-protein predictors ... label', manuscript/manuscript.md:117) still generalise; no second released tool audited"
+R02-6,partially_addressed,,"No inclusion criteria, search date or rubric definition; selection described only as the study's calibration set"
+R02-9,partially_addressed,,"literature/matrix.csv:13 (R-Predictor) gap_it_leaves field holds a corrupted merged string '-,n,n,n,—,—,review,evaluation rigour,abstract,,,' still containing 'review'"
+R02-11,closed,,data/DATASETS.md:6 still says 347 (V3-9)
+R03-5,partially_addressed,,"Pre-registered AUPRC, inference time and parameter counts neither reported nor declared; paired method ΔAUROC with Holm computed (statistics_v2.json E2_boot.*.delta_vs_svm) but reported nowhere; Methods L63 presents a partial list as the pre-registered secondary outcomes"
+R03-11,partially_addressed,,"Pre-registered RQ4 n (32 vs 68, PREREGISTRATION.md:56) not corrected to 28/57 in a dated note"
+R03-13,partially_addressed,,87); tableS7 n_boot_dropped; tableS2 valid_resamples 1848/2000
+R04-3,partially_addressed,,"No length-matched E3 (length model is strongly anti-informative: E3.methods.length_lr.cluster30.obs_seed0 0.27), no LRR-RLK-only stratum reported"
+R04-6,justified,,Rule cannot be made informative; acceptable as written. Consider dropping the 5-cluster percentile intervals from S2
+R04-7,partially_addressed,,"Quick mode (src/rprot/quick.py:10-19) does not run ESM2-35M, any E3 fit, E5, release, statistics, tables, figures or render, so the claim 'a quick mode exercises every code path' (manuscript/manuscript.md:71) is false"
+R04-11,partially_addressed,,"Inference time and parameter counts (pre-registered secondary, PREREGISTRATION.md:45) neither computed nor declared as deviations"
+R04-13,closed,,
+R04-15,closed,,
+R11-1,partially_addressed,,E3 remains underpowered (MDE 0.71-0.79) and BLAST signal fails without the dominant cluster; the title still frames a discovery rather than the methods/guidance repositioning offered as the alternative fix; part of the new E5 consequence (score AUROC) is post-hoc and mislabelled (V3-1); final sufficiency is an editorial judgement
+R11-6,partially_addressed,,Per-fold E3 AUROCs not reported; dominant cluster not identified
+R11-7,closed,,
+R12-3,closed,,
+V2-1,closed,,
+V2-2,closed,,Pending rf only: re-render and confirm L55 reads 12
+V2-3,closed,,rf row pending only
+V2-4,closed,,
+V2-5,closed,,
+V2-6,partially_addressed,,Mischaracterisation fixed; inclusion criteria and search date still absent
+V2-7,closed,,
+V2-8,closed,,
+V2-9,closed,,
+V2-10,closed,,
+V2-11,closed,,
+V2-12,closed,,Discussion manuscript/manuscript.md:107 uses 0.62 (ten-seed mean) for the same quantity (V3-8)
+V2-13,closed,,data/LEAKAGE_AUDIT.md:5 still has the old wording (V3-9)
+V2-14,closed,,
+V2-15,closed,,matrix.csv:13 field corruption (R02-9)
+V2-16,partially_addressed,,A1 item 8 'paired method comparisons with Holm' computed (E2_boot.*.delta_vs_svm) but not reported; identity-sensitivity AUROCs not tabulated (text range only)
+V2-17,closed,,
