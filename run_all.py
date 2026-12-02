@@ -21,6 +21,7 @@ def main():
     blast_prep.v2_allvsall()
     e1e4v2.e1(); e1e4v2.e4()
     for m in (x.methods or E2): e2v2.run(m)
+    for m in ("pfam_rule", "length_lr", "blast_nn"): e2v2.run(m, protocols=("cluster40", "cluster60", "cluster90"))   # A1 item 8 identity sensitivity
     e3v2.run([m for m in (x.methods or E3) if m in E3])
     # S-A8 sensitivity: identical E3 design refitted without the largest clu30 cluster (separate process: flag read at import)
     subprocess.run([sys.executable, "-m", "rprot.e3v2", *[m for m in (x.methods or E3) if m in E3]], check=True, cwd=ROOT,
