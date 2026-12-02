@@ -179,4 +179,5 @@ if os.path.exists("results/audit/error_analysis.json"):   # R00-13, R00-4 (scrip
     R["errors"] = dict(ext40_n_nlr_kinase_rlk=int(sum(_k[a]["n"] for a in _rec)), ext40_called_nlr_kinase_rlk=int(sum(_k[a]["called"] for a in _rec)),
                        ext40_lysm_rlp=_k.get("LysM-RLP", {"n": 0, "called": 0}), ext40_none=_k.get("none", {"n": 0, "called": 0}),
                        ext40_n_missed=len(_e["keep40"]["missed"]), ara_none=_e["arabidopsis_none_calls"])
+R["sets"] = {k: int(v) for k, v in sets.load_benchmark().label.value_counts().items()}   # benchmark label counts after de-duplication (R02-11)
 json.dump(R, open("results/statistics_v2.json", "w"), indent=1, default=float); print("written statistics_v2.json; keys:", list(R))
