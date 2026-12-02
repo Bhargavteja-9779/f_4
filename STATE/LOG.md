@@ -9,3 +9,4 @@
 - 2026-11-29T22:49Z [J.2b] REVIEW/real_reviewer_patterns.md: 30 real peer-review reports (eLife 17, PLOS 6, Nat Commun 7), 35-item checklist.
 - 2026-11-30T03:57Z [G] all development runs complete (E1 dev, E2 8 methods, E3 6 methods).
 - 2026-11-30T09:52Z [J] responses R00-R04 written; manuscript reframed for v2.
+- 2026-12-02T08:25Z [resume] session 2: branches identical (631ac7c); found E3 A6 rerun incomplete (results.json deleted); manuscript.md stale vs src.

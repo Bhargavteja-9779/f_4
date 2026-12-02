@@ -17,9 +17,15 @@
     "G.1",
     "G.exp",
     "H",
-    "K.3"
+    "K.3",
+    "J.R00-R04",
+    "J.3b-batch1",
+    "J.R05",
+    "J.R11",
+    "J.R12",
+    "K.4-draft"
   ],
-  "next_action": "Verifier closes batch-1 issues; review batch 2 (R05 data, R07 competitor, R10 AE, R11 rejector, R12 integrity, R02b novelty, R03b stats) on v2; fix; exit check J.5",
+  "next_action": "Rerun E3 v2 (A6: 2000 perms + jackknife; results.json deleted in feb538b) for all 6 methods; recompute statistics_v2; re-render; merge R05/R11/R12 issues; then batch-2 reviews R06-R10,R13",
   "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
   "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
   "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -38,8 +44,8 @@
   "benchmark_gate_passed": true,
   "consecutive_minor_only_rounds": 0,
   "stall_counter": 0,
-  "session_seq": 1,
-  "working_branch": "pnbt/festive-feynman-mv8x2p",
+  "session_seq": 2,
+  "working_branch": "claude/intelligent-euler-lvfov7",
   "last_commit": null,
-  "updated_utc": "2026-11-30T11:41:04+00:00"
+  "updated_utc": "2026-12-02T08:25:18+00:00"
 }
