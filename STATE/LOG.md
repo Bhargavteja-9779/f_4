@@ -38,3 +38,4 @@
 - 2026-12-02T03:58Z [J.3] R01-7 narrow-GO sensitivity (BLAST 0.87 with 13/26 narrow positives). [stop] rf runs killed on user request (account switch); state + HANDOFF updated.
 - 2026-12-02T04:54Z [resume] session 4: C.0 ff-merged claude/upbeat-allen-bmwqow into claude/lucid-bell-ie00sm
 - 2026-12-02T05:02Z [env] session 4: Default env (no f_4 in account); pip requirements + apt ncbi-blast+/hmmer OK; verify_state OK. [G.E3] rf_aacdpc A6 + S-A8 restarted (logs/e3_rf*.log).
+- 2026-12-02T05:03Z [J.3] Supp tables renumbered to first-citation order (S4 secondary, S5 E3 without dominant cluster, S6 E3 descriptives, S7 bootstrap); Methods GO sentence no longer cites S6 ahead of S2.

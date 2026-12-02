@@ -25,7 +25,7 @@ for m, prots in S["E2"].items():
         for t in T: r[t] = f"{mm[t]['mean']:.3f} ± {mm[t]['sd']:.3f}" if mm[t]["n_seeds"] > 1 else f"{mm[t]['mean']:.3f}"
         rows.append(r)
 t3 = pd.DataFrame(rows).sort_values(["method", "protocol"]); t3.to_csv("tables/table3_e2.csv", index=False); open("tables/table3_e2.md", "w").write(t3.to_markdown(index=False))
-# Table 4 (E3) and Supplementary Table S4 (refit without dominant cluster), both protocols
+# Table 4 (E3) and Supplementary Table S5 (refit without dominant cluster), both protocols
 def e3rows(block, full):
     rows = []
     for m, v in block["methods"].items():
@@ -41,7 +41,7 @@ def e3rows(block, full):
 if "E3" in S:
     t = e3rows(S["E3"], True); t.to_csv("tables/table4_e3.csv", index=False); open("tables/table4_e3.md", "w").write(t.to_markdown(index=False))
 if "E3_dropdom" in S:
-    e3rows(S["E3_dropdom"], False).to_csv("supplementary/tableS4_e3_without_dominant_cluster.csv", index=False)
+    e3rows(S["E3_dropdom"], False).to_csv("supplementary/tableS5_e3_without_dominant_cluster.csv", index=False)
 # Table 5 (E5 crop proteomes)
 if "E5" in S:
     rows = []
@@ -60,7 +60,7 @@ if "external" in S:
     for m in ["length_lr", "rf_aacdpc", "svm_cksaap", "esm8m_lr", "esm35m_lr", "blast_nn"]:
         if m in S["external"]: v = S["external"][m]["keep40"]; rows.append(dict(method=NAMES.get(m, m), sensitivity=round(v["sens"], 3), n=v["n"], ci95=f"{v['ci'][0]:.3f}-{v['ci'][1]:.3f}"))
     pd.DataFrame(rows).to_csv("tables/table6_release.csv", index=False); open("tables/table6_release.md", "w").write(pd.DataFrame(rows).to_markdown(index=False))
-# Supplementary S3 hyperparameter grids, S5 bootstrap CIs
+# Supplementary S3 hyperparameter grids, S7 bootstrap CIs
 s1 = [dict(method=NAMES.get(m, m), grid=json.dumps(g)) for m, g in __import__("rprot.models", fromlist=["GRIDS"]).GRIDS.items()]
 pd.DataFrame(s1).to_csv("supplementary/tableS3_grids.csv", index=False)
 if "E2_boot" in S:
@@ -68,12 +68,12 @@ if "E2_boot" in S:
     for t, tb in S["E2_boot"].items():
         for key, a in tb["auroc"].items():
             m, prot = key.split("__"); rows.append(dict(tier=t, method=NAMES.get(m, m), protocol=prot, auroc=round(a["auroc"], 3), ci95=f"{a['ci'][0]:.3f}-{a['ci'][1]:.3f}", n_boot_dropped=a["n_dropped"]))
-    pd.DataFrame(rows).to_csv("supplementary/tableS5_bootstrap.csv", index=False)
-if "E3_extra" in S:   # Supplementary Table S7: E3 descriptives (subclass rule, per-fold composition, BLAST with masked hits)
+    pd.DataFrame(rows).to_csv("supplementary/tableS7_bootstrap.csv", index=False)
+if "E3_extra" in S:   # Supplementary Table S6: E3 descriptives (subclass rule, per-fold composition, BLAST with masked hits)
     X = S["E3_extra"]; rows = [dict(analysis="subclass rule (LRR-RLP indicator)", detail="", value=round(X["subclass_rule_auroc"], 3))]
     rows += [dict(analysis="BLAST seed-0 cluster-disjoint AUROC, hits masked", detail=k, value=round(v["auroc"], 3)) for k, v in X["blast_masked"].items()]
     rows += [dict(analysis="seed-0 cluster-disjoint fold", detail=f"fold {r['fold']}", value=f"{r['n']} proteins ({r['immune']} immune, {r['developmental']} developmental), {r['clusters']} clusters") for r in X["folds_seed0"]]
     g = X.get("narrow_go")
     if g: rows.append(dict(analysis="BLAST seed-0 cluster-disjoint AUROC, positives limited to GO:0098542", detail=f"{g['n_e3_pos_narrow']} of {g['n_e3_pos']} immune", value=round(g["blast_seed0_auroc_narrow_positives"], 3)))
-    pd.DataFrame(rows).to_csv("supplementary/tableS7_e3_descriptives.csv", index=False)
+    pd.DataFrame(rows).to_csv("supplementary/tableS6_e3_descriptives.csv", index=False)
 print("tables written:", sorted(os.listdir("tables")))
