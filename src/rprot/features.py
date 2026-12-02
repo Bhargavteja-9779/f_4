@@ -1,5 +1,6 @@
 """Sequence features: AAC, DPC (overlapping dipeptides), CKSAAP (k=0..5), length; ESM2 mean embeddings (cached)."""
 import os, hashlib, numpy as np
+os.environ.setdefault("HF_HUB_DISABLE_XET", "1")  # fetch weights over classic LFS CDN (us.aws.cdn.hf.co), not the Xet CAS server
 from rprot import sets
 AAS = "ACDEFGHIKLMNPQRSTVWY"; IDX = {a: i for i, a in enumerate(AAS)}
 CACHE = os.path.join(sets.ROOT, "data", "interim", "features"); os.makedirs(CACHE, exist_ok=True)
