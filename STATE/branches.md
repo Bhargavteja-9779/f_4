@@ -18,3 +18,6 @@ Unmerged: origin/claude/upbeat-allen-bmwqow (parallel session 8b, 9 commits). Me
 
 # Branch survey (session 12, 2026-12-03T10:46Z)
 Most advanced: claude/admiring-allen-x761aa (session 11, 21 steps, updated 10:40Z); every other branch has 0 commits not in it. Fast-forwarded into claude/inspiring-mendel-g323f2.
+
+# Branch survey (session 16, 2026-12-03)
+Most advanced: claude/admiring-allen-x761aa (session 15, 22 steps, 19:18Z); all others contained in it. Merged into claude/inspiring-mendel-g323f2 (only conflict: two stale local rf checkpoint files from session 12, deleted upstream after E3 completed -> took deletion). Tree identical to session 15.

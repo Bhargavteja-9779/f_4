@@ -72,3 +72,4 @@
 2026-12-03T18:54:18Z [resume] session 15: merged session 14 + 8b (identical E3 results); imported AE review as R14 + fixes
 2026-12-03T18:58:24Z [J.verify] cycle 4b: 21/26 FATAL/MAJOR closed; retitle (R11-1), R00-4, R02-1, V2-6 fixed in author mode
 2026-12-03T19:18:45Z [handoff] session 15 stopped on user request (account limit); R08 full review + cycle-4c verify to rerun
+- 2026-12-03T19:37Z [resume] session 16: merged claude/admiring-allen-x761aa (session 15) into claude/inspiring-mendel-g323f2; pip OK; verify_state OK. Open FATAL/MAJOR: R00-4, R02-1, R11-1 (FATAL), V2-6 partially addressed (need verifier); R00-2/R10-5 human.
