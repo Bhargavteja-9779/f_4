@@ -59,3 +59,9 @@
 - Alternatives: keep PRGminer-centred title (rejected: verifier says it frames a discovery about one tool; R11-1/R14-3 ask to centre the benchmark contribution).
 - R00-4: PRGminer repo (commit 15322bf) ships only an unlabelled 298-seq example, so the published independent test split cannot be rerun; stated in Results.
 - R02-1: DREM/R-Predictor not evaluated (post-hoc to pre-registration); stated in Methods. Optional upgrade: evaluate them in a new amendment.
+
+## 2026-12-03 (session 16) — author details and availability (USER INSTRUCTION)
+- Authors: P N Bhargav Teja (first author); second author = placeholder (AUTHOR_2), corresponding author; both Vellore Institute of Technology (VIT), Vellore, Tamil Nadu, India. Corresponding e-mail still a placeholder.
+- Funding: none ("no financial support received"). Competing interests: none.
+- Code availability: "made available by the corresponding author on request" (replaces public repository + Zenodo DOI). All "in the (code) repository" pointers in the manuscript changed accordingly; cover letter and CITATION.cff updated.
+- Note for authors: Frontiers' data policy expects data/code in a public repository where possible; "on request" may be queried at technical check. Source data remain public (listed in the statement).

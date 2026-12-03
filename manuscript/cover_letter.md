@@ -15,11 +15,12 @@ Sequence-based predictors of plant disease-resistance (R) proteins (for example 
 
 The contribution is a pre-registered, experimentally labelled, homology-controlled benchmark and a clear, practical message for the field: predictions from these tools should be read as receptor inventories, and new predictors should be tested against architecture-matched negatives with identity-controlled splits before use. We discuss the recent DREM model and PRGdb 5.0, which pursue the open question of a learned signal beyond homology.
 
-All data are public (UniProt, RefPlantNLR, PRGdb, Pfam) and all code, splits and the exact numbers are available in a repository (DOI to be archived at Zenodo on acceptance). The study used generative AI (Claude) for code and drafting, disclosed in the manuscript; the authors verified all content. This manuscript is original, is not under consideration elsewhere, and all authors approve submission. We declare no conflicts of interest.
+All data are public (UniProt, RefPlantNLR, PRGdb, Pfam) and the code, splits and exact numbers will be made available by the corresponding author on request. The study used generative AI (Claude) for code and drafting, disclosed in the manuscript; the authors verified all content. This manuscript is original, is not under consideration elsewhere, and all authors approve submission. We declare no competing interests and received no funding for this work.
 
 Suggested reviewers (to be completed by the authors, ensuring no conflicts): SUGGESTED_REVIEWER_1, SUGGESTED_REVIEWER_2, SUGGESTED_REVIEWER_3.
 
-Corresponding author: CORRESPONDING_AUTHOR_PLACEHOLDER.
+Corresponding author: AUTHOR_2 (Vellore Institute of Technology, Vellore, India; CORRESPONDING_EMAIL_PLACEHOLDER).
 
 Yours sincerely,
-AUTHOR_PLACEHOLDERS
+P N Bhargav Teja and AUTHOR_2
+Vellore Institute of Technology (VIT), Vellore, Tamil Nadu, India

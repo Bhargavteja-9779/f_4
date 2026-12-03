@@ -9,6 +9,7 @@ md = open("manuscript/manuscript.md").read()
 doc = Document(); st = doc.styles["Normal"]; st.font.name = "Times New Roman"; st.font.size = Pt(12)
 for s in doc.sections: s.left_margin = s.right_margin = Mm(25)
 def add_runs(p, text):
+    text = text.replace("\\*", "\u2217") if "\\*" in text else text   # escaped markdown asterisk -> literal (corresponding-author mark)
     for tok in re.split(r"(\*\*[^*]+\*\*|\*[^*]+\*|\^[^^]+\^)", text):
         if not tok: continue
         if tok.startswith("**"): r = p.add_run(tok[2:-2]); r.bold = True
@@ -17,7 +18,7 @@ def add_runs(p, text):
         else: p.add_run(tok)
 body_words = len(re.sub(r"## (Abstract|References|Figure legends|Tables|Data Availability Statement).*?(?=\n## |\Z)", "", md.split("## Introduction", 1)[1].split("## Data Availability Statement")[0], flags=re.S).split())
 FIG = {f"Figure {i}": f for i, f in enumerate(sorted(glob.glob("figures/fig*_*.png")), 1)}
-TAB = {"Table 1": "tables/table1_benchmark.csv", "Table 2": "tables/table2_prgminer.csv", "Table 3": "tables/table3_e2.csv", "Table 4": "tables/table4_e3.csv", "Table 5": "tables/table5_crops.csv", "Table 6": "tables/table6_release.csv"}
+TAB = {"Table 1": "tables/table1_benchmark.csv", "Table 2": "tables/table2_prgminer.csv", "Table 3": "tables/table3_e2.csv", "Table 4": "tables/table4_e3.csv", "Table 5": "tables/table5_crops.csv", "Table 6": "tables/table6_release.csv", "Table 7": "tables/table7_perturbation.csv"}
 lines = md.split("\n"); i = 0; section = ""
 for ln in lines:
     if ln.startswith("# "):

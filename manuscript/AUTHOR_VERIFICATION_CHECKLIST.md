@@ -19,3 +19,4 @@ The human authors are fully accountable for this manuscript. Each item must be c
 17. (v2) PRGdb 5.0 data reuse terms (prgdb.org) and the DREM model licence (figshare, GPL-3.0; weights by request) — confirm before citing as auditable.
 18. (v2) Confirm the Supplementary audit file benchmark/rubric_scores.csv is included as supplementary material and its method described.
 19. (R10-11) Generative-AI statement: Frontiers asks for the name, version and model of the AI tool. Insert the exact Claude model names/versions used (recorded in the Claude Code session records, not in this repository) in place of "Opus-family models as served during November and December 2026".
+20. (session 16) Second author's name, CRediT roles and corresponding e-mail (AUTHOR_2, CORRESPONDING_EMAIL_PLACEHOLDER) still to be filled in; cover letter date and suggested reviewers too. Frontiers may query "code available on request" at technical check (its policy prefers public deposition).
