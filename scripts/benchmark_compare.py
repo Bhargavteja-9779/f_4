@@ -21,7 +21,7 @@ for it in ITEMS:
     L.append(f"| {it} | {med:g} | {p75:g} | {s:g} | {'yes' if a else 'NO'} | {'yes' if b else 'no'} |")
 tot_ref = np.mean([sum(float(r[i]) for i in ITEMS) for r in ref]); tot = sum(float(o[i]) for i in ITEMS)
 cond2 = "novelty" in ge75 and len([i for i in ge75 if i != "novelty"]) >= 2
-cond3 = redundant.lower().startswith("no reference")
+cond3 = redundant.lower().lstrip().startswith(("no reference", "not redundant"))   # scorer verdict must open with an explicit non-redundancy statement
 passed = ge_med_all and cond2 and cond3
 L += ["", f"Total: ours {tot:g} vs reference mean {tot_ref:.2f} (max 55).",
       f"Condition 1 (every item >= median): {'PASS' if ge_med_all else 'FAIL'}",

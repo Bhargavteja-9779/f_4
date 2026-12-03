@@ -26,7 +26,7 @@
   "K.4-draft",
   "G.E3-rf"
  ],
- "next_action": "Verifier cycle 4d running (REVIEW/issues_verified_cycle4d.csv) on R08-6/7/8, R11-1, R00-4, R02-1; then merge_issues.py, fix any remaining FATAL/MAJOR; benchmark gate re-run (H.2). Human: AUTHOR_2 name/email, cover-letter date, suggested reviewers.",
+ "next_action": "Re-verify R08-8, R11-1, R00-4, R02-1 (verifier-4d follow-ups applied) with a fresh verifier; then remaining human items (AUTHOR_2 name/email/CRediT, cover-letter date, suggested reviewers, PRGdb reuse terms, AI model versions). MODERATE/MINOR issues deferred per user instruction.",
  "target_journal": "Frontiers in Plant Science (Sec. Plant Bioinformatics)",
  "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
  "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -41,12 +41,12 @@
  "open_major": 12,
  "open_moderate": 32,
  "novelty_iteration": 2,
- "benchmark_score": 41,
+ "benchmark_score": 39,
  "benchmark_gate_passed": true,
  "consecutive_minor_only_rounds": 0,
  "stall_counter": 0,
  "session_seq": 16,
  "working_branch": "claude/inspiring-mendel-g323f2",
  "last_commit": null,
- "updated_utc": "2026-12-03T20:37:21+00:00"
+ "updated_utc": "2026-12-03T20:41:19+00:00"
 }
