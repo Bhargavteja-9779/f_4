@@ -63,3 +63,4 @@
 - 2026-12-03T10:52Z [J.R10] AE review R10 done (Reject for Plant Breeding / transfer Plant Bioinformatics, Major); 13 issues merged; R10-8 fixed; R10-1 traced to stale state.json section (fixed); response_R10.md with plan.
 - 2026-12-03T10:56Z [J.R10] R10-7 (E6 framing softened), R10-10 (homolog base rate 8-20% in Abstract/Results; new stat), R10-13 (Crossref: PRGdb 5.0 peer-reviewed, DREM still preprint) addressed; abstract 350 words.
 - 2026-12-03T10:57Z [J.R10] R10-2/R10-3 E3 wording: refit-without-cluster in Abstract, 'adds nothing' -> 'not detected' + MDE; abstract trimmed to 350.
+- 2026-12-03T11:29Z [A10] item 1 DONE: ESM2-150M/650M E3 (A6 + S-A8). Cluster-disjoint 0.730/0.616 (p 0.17/0.70); dropdom 0.554/0.536; only 650M random nominal (p 0.018, Holm-A10 0.07). Results paragraph + Table 4/S6 rows (A10); ESM2-650M embeddings committed.
