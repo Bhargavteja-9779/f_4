@@ -67,3 +67,4 @@
 - 2026-12-03T11:44Z [resume] session 13 (worker of session 9 restarted): merged claude/inspiring-mendel-g323f2 (session 12) into claude/compassionate-tesla-kwwrmo; rf checkpoints taken from session 12 (session-9 cluster30 nulls identical prefix -> deterministic resume confirmed).
 - 2026-12-03T13:16Z [G.E3] rf_aacdpc E3 A6+S-A8 complete; R10-4 fixed (A10 models excluded from A7 Holm family: 16->12); full chain re-run (0 MISSING, check_numbers/style_lint PASS, docx); rf added to random-CV nominal sentence.
 - 2026-12-03T13:38Z [stop] session 13 stopped on user request (account limit). rf E3 + A10 complete, chain rendered; R08 partial draft committed; no runs pending.
+- 2026-12-03T13:46Z [resume] session 14: C.0 ff-merged claude/compassionate-tesla-kwwrmo (session 13; contains all branches) into claude/hopeful-brahmagupta-3ulxjt; env f_4 (HF OK); pip OK; verify_state OK.

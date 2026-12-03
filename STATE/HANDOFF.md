@@ -1,3 +1,5 @@
+# HANDOFF session 14 (branch claude/hopeful-brahmagupta-3ulxjt): resumed from session 13. Doing: R06-2 ESM throughput on idle CPU, then R08 reproduction review.
+
 # HANDOFF (updated 2026-12-03, session 13 STOPPED on user request: account limit; continue in new account)
 ## STOPPED
 - Nothing long-running is pending: rf E3 is COMPLETE, A10 COMPLETE, full chain rendered (see Session 13 status below).
