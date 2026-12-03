@@ -1,4 +1,14 @@
-# HANDOFF (updated 2026-12-03, session 8, branch claude/inspiring-mendel-g323f2)
+# HANDOFF (updated 2026-12-03, session 8 STOPPED on user request: account limit; continue in new account)
+## STOPPED — restart these first (they resume from committed checkpoints; nothing is lost)
+- rf_aacdpc E3 A6: cluster30 1075/2000 perms, random protocol not started. rf_aacdpc S-A8 (dropdom): cluster30 1150/2000, random not started. ~4 s/perm when the CPU is not shared -> ~3 h each.
+- A10 ESM2-150M/650M: 150M embeddings were computed but are gitignored (data/interim/features) -> recomputed on restart; 650M embedding was in progress; no ESM E3 results yet. Needs Hugging Face reachable: in a new account create a personal env (e.g. f_4) allowing huggingface.co, us.aws.cdn.hf.co, cdn-lfs.huggingface.co, cdn-lfs-us-1.hf.co, rest.uniprot.org, www.ebi.ac.uk, ftp.ebi.ac.uk, zenodo.org, api.crossref.org.
+- R08 reproduction review (subagent) was stopped before writing output -> rerun (brief: clean clone, follow README.md only, run_all --mode quick, regeneration chain, diff against committed outputs; output REVIEW/review_R08.md + issues_R08.csv).
+Restart commands (from repo root, after `pip install -r requirements.txt`):
+1. `PYTHONPATH=src OMP_NUM_THREADS=2 nohup python -m rprot.e3v2 rf_aacdpc > logs/e3_rf.log 2>&1 &`
+2. `E3_DROP_DOMINANT=1 PYTHONPATH=src OMP_NUM_THREADS=2 nohup python -m rprot.e3v2 rf_aacdpc > logs/e3_rf_dropdom.log 2>&1 &`
+3. `nohup bash scripts/run_a10_esm.sh > logs/a10_esm.log 2>&1 &`
+4. `nohup bash scripts/autocommit_rf.sh > logs/autocommit.log 2>&1 &` (update its Claude-Session trailer to the new session)
+
 ## Session 8 summary
 - C.0: ff-merged claude/upbeat-allen-bmwqow (session 7, contains all branches) -> STATE/branches.md.
 - New personal cloud env **f_4** created and this session moved onto it (allows huggingface.co, us.aws.cdn.hf.co, cdn-lfs*, rest.uniprot.org, www/ftp.ebi.ac.uk, zenodo.org, api.crossref.org). No setup script yet: `pip install -r requirements.txt` is enough for the E3 runs.
