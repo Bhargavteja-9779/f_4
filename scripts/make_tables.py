@@ -93,4 +93,14 @@ if "timing" in S:   # Supplementary Table S8: pre-registered secondary outcomes 
     pr = T.get("prgminer_per_proteome", {})
     rows2 = [dict(proteome=sp, n_proteins=v["n_proteins"], prgminer_seconds=round(v["seconds"], 1), seconds_per_1000=round(v["ms_per_1000"] / 1000, 2)) for sp, v in pr.items()]
     if rows2: pd.DataFrame(rows2).to_csv("supplementary/tableS9b_prgminer_proteome_time.csv", index=False)
+if "E3_big" in S:   # Supplementary Table S10: larger ESM2 models in E3 (amendment A10 item 1) — R07-2
+    NM = {"esm150m_lr": "ESM2-150M + LR", "esm650m_lr": "ESM2-650M + LR"}; rows = []
+    for m, v in S["E3_big"]["methods"].items():
+        for prot, lab in (("cluster30", "cluster-disjoint"), ("random", "random")):
+            if prot not in v: continue
+            c = v[prot]; dd = S["E3_big"].get("methods_dropdom", {}).get(m, {}).get("cluster30", {})
+            rows.append(dict(method=NM.get(m, m), protocol=lab, obs_seed0=round(c["obs_seed0"], 3), seed_mean=round(c["fold_auroc_mean"], 3),
+                             null_q95=round(c["null_q95"], 3), p_perm=round(c["p_perm_seed0"], 4), p_holm_a10=round(c.get("p_perm_holm_a10", float("nan")), 3),
+                             drop_dominant=round(dd.get("obs_seed0", float("nan")), 3) if prot == "cluster30" else ""))
+    pd.DataFrame(rows).to_csv("supplementary/tableS10_e3_larger_esm.csv", index=False)
 print("tables written:", sorted(os.listdir("tables")))
