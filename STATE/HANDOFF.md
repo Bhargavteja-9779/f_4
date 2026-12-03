@@ -1,7 +1,9 @@
 # HANDOFF (updated 2026-12-03, session 16, branch claude/inspiring-mendel-g323f2)
 ## USER INSTRUCTION (standing): focus on FATAL/MAJOR issues; skip minor/moderate polish; use tokens wisely.
 - C.0: merged claude/admiring-allen-x761aa (session 15; contains all branches). Tree = session 15. pip OK, verify_state OK.
-- RUNNING: one subagent doing (A) full R08 reproduction review in a clean clone -> REVIEW/review_R08.md + issues_R08.csv (R08-6+), and (B) verifier on R11-1, R00-4, R02-1, V2-6 -> REVIEW/issues_verified_cycle4c.csv. If the session dies before it writes output, rerun it with the same brief (see session 15 STOPPED note below).
+- DONE (session 16): R08 full review + verifier 4c; author fixes for R08-6/7/8, R11-1 (retitle 2), R00-4, R02-1; amendment A11 run (no method above null); authors set per user (P N Bhargav Teja + AUTHOR_2 corresponding, VIT Vellore; no funding/COI; code on request); docx Table 7 fix; PDF rebuilt.
+- RUNNING: verifier cycle 4d -> REVIEW/issues_verified_cycle4d.csv (rerun with same scope if missing).
+- (earlier) one subagent doing (A) full R08 reproduction review in a clean clone -> REVIEW/review_R08.md + issues_R08.csv (R08-6+), and (B) verifier on R11-1, R00-4, R02-1, V2-6 -> REVIEW/issues_verified_cycle4c.csv. If the session dies before it writes output, rerun it with the same brief (see session 15 STOPPED note below).
 - Then: python scripts/merge_issues.py; fix any new FATAL/MAJOR; benchmark gate re-run (H.2); rebuild figures + docx if text changes.
 
 # HANDOFF (updated 2026-12-03, session 15 STOPPED on user request: account limit; continue in new account)
