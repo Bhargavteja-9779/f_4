@@ -65,3 +65,8 @@
 - Funding: none ("no financial support received"). Competing interests: none.
 - Code availability: "made available by the corresponding author on request" (replaces public repository + Zenodo DOI). All "in the (code) repository" pointers in the manuscript changed accordingly; cover letter and CITATION.cff updated.
 - Note for authors: Frontiers' data policy expects data/code in a public repository where possible; "on request" may be queried at technical check. Source data remain public (listed in the statement).
+
+## 2026-12-03 (session 16) — retitle 2 (R08-8 / R11-1 verifier cycle 4c)
+- New title: "Plant resistance-protein predictors track receptor architecture: a homology-controlled benchmark with developmental receptor decoys".
+- Why: the session-15 title asserted a negative ("not immune function") that the within-architecture test cannot establish (absence of evidence) and generalised beyond the tools tested. Kept its benchmark-centred framing (R11-1/R14-3).
+- Alternatives: keep session-15 title (rejected, R08-8); PRGminer-only title (rejected earlier by verifier 4b).

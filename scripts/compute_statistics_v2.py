@@ -264,4 +264,8 @@ if os.path.exists("results/runs_v2/E6/predictions.csv.gz"):   # R06-5/R07-6: con
     if len(_c):
         R["E6_ctl"] = dict(n=int(len(_c)), mean_orig=float(_c.p_orig.mean()), mean_deldom=float(_c.p_deldom.mean()), mean_delctrl=float(_c.p_delctrl.mean()),
                            n_nlr=int(_c.arch.astype(str).str.contains("NLR").sum()), n_ndev=int((_c.label == "N_dev").sum()))
+if os.path.exists("results/audit/a11_inner_cluster.json"):   # amendment A11 (R08-7): cluster-disjoint inner tuning folds in E3
+    _a = json.load(open("results/audit/a11_inner_cluster.json"))
+    R["A11"] = dict(methods=_a, n_methods=len(_a), n_exceed=int(sum(v["exceeds_q95"] for v in _a.values())),
+                    obs_range=[min(v["obs_seed0"] for v in _a.values()), max(v["obs_seed0"] for v in _a.values())])
 json.dump(R, open("results/statistics_v2.json", "w"), indent=1, default=float); print("written statistics_v2.json; keys:", list(R))
