@@ -25,7 +25,7 @@
   "J.R12",
   "K.4-draft"
  ],
- "next_action": "Restart (all resume from committed checkpoints): rf_aacdpc E3 A6 (cluster30 1075/2000, random 0/2000) and S-A8 dropdom (cluster30 1150/2000, random 0/2000); A10 ESM2-150M/650M E3 (embeddings must be recomputed: gitignored; needs HF host). Then stats chain -> ESM2-150M/650M text -> render -> docx. Rerun R08 reproduction review (was stopped, no output), then R10, verifier, benchmark gate.",
+ "next_action": "rf_aacdpc E3 A6 (cluster30 1450/2000) + S-A8 (1550/2000) resumed from checkpoints; A10 ESM2-150M/650M running (env f_4). Then stats chain -> ESM2-150M/650M text -> render -> docx; R08 reproduction review, R10, verifier, benchmark gate.",
  "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
  "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
  "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -44,8 +44,8 @@
  "benchmark_gate_passed": true,
  "consecutive_minor_only_rounds": 0,
  "stall_counter": 0,
- "session_seq": 9,
- "working_branch": "claude/compassionate-tesla-kwwrmo",
+ "session_seq": 10,
+ "working_branch": "claude/hopeful-brahmagupta-3ulxjt",
  "last_commit": null,
- "updated_utc": "2026-12-03T06:25:50+00:00"
+ "updated_utc": "2026-12-03T07:29:05+00:00"
 }

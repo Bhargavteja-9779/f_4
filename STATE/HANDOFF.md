@@ -1,3 +1,5 @@
+# HANDOFF session 10 (branch claude/hopeful-brahmagupta-3ulxjt): resumed from compassionate-tesla (session 9). RUNNING: rf A6/S-A8 (logs/e3_rf*_s10.log), A10 ESM (logs/a10_esm_s10.log), autocommit. If killed, use the 4 restart commands in session 8 section. NEXT unchanged.
+
 # HANDOFF (updated 2026-12-03, session 9, branch claude/compassionate-tesla-kwwrmo)
 ## Session 9 status
 - C.0: ff-merged claude/inspiring-mendel-g323f2 (session 8; contains all branches). Session moved onto env f_4 (HF reachable). pip OK, verify_state OK.
