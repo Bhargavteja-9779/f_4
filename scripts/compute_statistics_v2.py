@@ -220,6 +220,13 @@ if os.path.exists("results/audit/e3_extra.json"):   # R04-3, R11-6, R11-7 (scrip
     R["E3_extra"]["largest_fold"] = max(_f, key=lambda r: r["n"]); _o = [r for r in _f if r is not R["E3_extra"]["largest_fold"]]; R["E3_extra"]["clusters_per_fold_range"] = [min(r["clusters"] for r in _o), max(r["clusters"] for r in _o)]
 for _k, _f in (("E6_encoding", "results/audit/e6_encoding.json"), ("ndev_near", "results/audit/ndev_near.json"), ("timing", "results/audit/timing.json")):   # amendment A10 / R06-1
     if os.path.exists(_f): R[_k] = {k: v for k, v in json.load(open(_f)).items() if k != "pairs"}
+if "timing" in R:   # R06-1: pre-registered secondary outcomes (inference time, parameters); derived summaries
+    _t = R["timing"]; _rng = _t.get("prgminer_ms_per_1000_range")
+    if _rng: _t["prgminer_s_per_1000_range"] = [_rng[0] / 1000, _rng[1] / 1000]
+    _et = _t.get("esm_throughput_cpu", {})
+    if _et.get("esm35m"):   # hours to embed the largest proteome (soybean, 55,836 proteins) with ESM2-35M on CPU
+        _np_max = max(v["n_proteins"] for v in _t.get("prgminer_per_proteome", {}).values()) if _t.get("prgminer_per_proteome") else 55836
+        _t["esm35m_hours_largest_proteome"] = _np_max / _et["esm35m"]["seq_per_sec"] / 3600
 # A10 item 1: larger ESM2 models in E3 (separate Holm family of their own)
 _big = {}
 for _m in ("esm150m_lr", "esm650m_lr"):

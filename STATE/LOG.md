@@ -56,3 +56,4 @@
 - 2026-12-03T06:25Z [resume] session 9: C.0 ff-merged claude/inspiring-mendel-g323f2 into claude/compassionate-tesla-kwwrmo; pip requirements OK; verify_state OK; session moved to env f_4 (HF access).
 - 2026-12-03T07:29Z [resume] session 10: C.0 ff-merged claude/compassionate-tesla-kwwrmo into claude/hopeful-brahmagupta-3ulxjt; pip OK; verify_state OK; moved to env f_4. rf E3 resumed (A6 1450/2000, S-A8 1550/2000); A10 ESM restarted.
 - 2026-12-03T08:25Z [stop] session 10 stopped on user request (account limit). rf A6/S-A8 cluster30 2000/2000 done; random 225/2000 and 400/2000 (checkpoints committed); A10 ESM embeddings incomplete; R08 stopped without output.
+2026-12-03T10:06:49Z [resume] session 11: merged hopeful-brahmagupta (ff) + upbeat-allen (manual, see branches.md) into claude/admiring-allen-x761aa

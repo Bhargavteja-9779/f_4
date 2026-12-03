@@ -2,7 +2,7 @@ Altschul SF, Madden TL, Schäffer AA, Zhang J, Zhang Z, Miller W, et al. (1997).
 
 Andolfo G, Dohm JC, Himmelbauer H (2022). Prediction of NB‐LRR resistance genes based on full‐length sequence homology. *Plant Journal* 110, 1592-1602. doi: 10.1111/tpj.15756
 
-Bernett J, Spannagl A, Ås J, List M, Blumenthal DB (2026). Are You Learning Biological Signal or Shortcuts? Auditing and Mitigating Bias in Protein-Protein Interaction Datasets. *arXiv*. doi: 10.48550/arxiv.2609.10193
+Bernett J, Spannagl A, Ås J, List M, Blumenthal DB (2026). Are You Learning Biological Signal or Shortcuts? Auditing and Mitigating Bias in Protein-Protein Interaction Datasets. *arXiv [preprint]*. doi: 10.48550/arxiv.2609.10193
 
 Binns D, Dimmer E, Huntley R, Barrell D, O'Donovan C, Apweiler R (2009). QuickGO: a web-based tool for Gene Ontology searching. *Bioinformatics* 25, 3045-3046. doi: 10.1093/bioinformatics/btp536
 
@@ -40,7 +40,7 @@ Gene Ontology Consortium, Aleksander SA, Balhoff J, Carbon S, Cherry JM, Drabkin
 
 Gómez-Gómez L, Boller T (2000). FLS2: an LRR receptor-like kinase involved in the perception of the bacterial elicitor flagellin in Arabidopsis. *Molecular Cell* 5, 1003-1011. doi: 10.1016/S1097-2765(00)80265-8
 
-Holm S. (1979) A simple sequentially rejective multiple test procedure. Scandinavian Journal of Statistics 6(2):65-70. https://www.jstor.org/stable/4615733
+Holm S (1979). A simple sequentially rejective multiple test procedure. *Scandinavian Journal of Statistics* 6, 65-70. https://www.jstor.org/stable/4615733
 
 Joeres R, Blumenthal DB, Kalinina OV (2025). Data splitting to avoid information leakage with DataSAIL. *Nature Communications* 16, 3337. doi: 10.1038/s41467-025-58606-8
 
@@ -84,7 +84,7 @@ Pandey B, Singh M, Mishra AK (2026). WheatRPred: deep learning framework for pre
 
 Paszke A, Gross S, Massa F, Lerer A, Bradbury J, Chanan G, et al. (2019). PyTorch: An Imperative Style, High-Performance Deep Learning Library. *arXiv*. doi: 10.48550/arXiv.1912.01703
 
-Paul BK, Dip SA, Shehu A, Moni MA, Zhang L (2026). Quantifying Homology and Length Bias in Antimicrobial Peptide Prediction. **. doi: 10.64898/2026.11.18.767483
+Paul BK, Dip SA, Shehu A, Moni MA, Zhang L (2026). Quantifying Homology and Length Bias in Antimicrobial Peptide Prediction. *bioRxiv [preprint]*. doi: 10.64898/2026.11.18.767483
 
 Paysan-Lafosse T, Andreeva A, Blum M, Chuguransky SR, Grego T, Pinto BL, et al. (2025). Pfam protein families database: embracing AI/ML. *Nucleic Acids Research* 53, D523-D534. doi: 10.1093/nar/gkae997
 
