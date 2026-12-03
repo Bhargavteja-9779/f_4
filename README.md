@@ -20,6 +20,18 @@ PYTHONPATH=src python -m rprot.build_sets       # deterministic; outputs already
 ```
 Without root, install the three command-line tools another way and run `pip install -r requirements.txt`.
 
+The BLAST all-vs-all table `data/interim/v2_allvsall.blastp.tsv` (input to the BLAST nearest-neighbour method, `e3_extra.py`,
+`a10_contamination.py` and `leakage_audit.py`) is not committed (size). `--mode full` builds it first; to build it on its own (~15 min):
+```bash
+PYTHONPATH=src python -c "from rprot import blast_prep; blast_prep.v2_allvsall()"
+```
+
+E3 permutation nulls: one random-number stream (seed 20261129) is drawn sequentially across the methods run in a process, so a
+method re-run on its own draws a different null realisation (p-values then agree within Monte Carlo error, not exactly).
+Runs started after checkpointing was added (random forest, ESM2-150M/650M) store the exact generator state and resume to
+identical numbers; their full null vectors are archived in `results{,_dropdom}.json` (`scripts/archive_e3_nulls.py`, which also
+re-derives the committed summaries). Earlier runs kept only null summaries (mean, 5th/95th percentile, p).
+
 ## Run
 ```bash
 python run_all.py --mode quick                  # every code path on a small subsample, < 10 min on 4 CPU -> results/quick/

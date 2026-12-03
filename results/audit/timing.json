@@ -79,13 +79,26 @@
  "prgminer_model_files_mb": {},
  "esm_throughput_cpu": {
   "esm8m": {
-   "seconds_for_40": 40.7,
-   "seq_per_sec": 0.98
+   "seconds_for_40": 7.0,
+   "seq_per_sec": 5.69
   },
   "esm35m": {
-   "seconds_for_40": 637.3,
-   "seq_per_sec": 0.06
+   "seconds_for_40": 13.5,
+   "seq_per_sec": 2.97
+  },
+  "esm150m": {
+   "seconds_for_40": 60.3,
+   "seq_per_sec": 0.66
+  },
+  "esm650m": {
+   "seconds_for_40": 214.1,
+   "seq_per_sec": 0.19
   }
+ },
+ "esm_throughput_conditions": {
+  "cpus": 4,
+  "omp_threads": null,
+  "note": "idle machine, weights pre-downloaded; includes model load from local cache"
  },
  "esm_note": "ESM2 embeddings are computed once per protein; proteome-scale cost = n_proteins / seq_per_sec on CPU (minutes to a few hours for a 40,000-protein proteome), far above PRGminer's seconds."
 }

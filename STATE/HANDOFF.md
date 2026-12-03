@@ -1,3 +1,48 @@
+# HANDOFF (updated 2026-12-03, session 15 STOPPED on user request: account limit; continue in new account)
+## STOPPED — nothing long-running pending; nothing lost
+- The R08 full reproduction review + re-verify agent (Part B: R11-1 retitle, R00-4, R02-1, V2-6 -> REVIEW/issues_verified_cycle4c.csv) was stopped before writing output. Rerun it (brief: clean local clone of this branch, README only, quick mode, regeneration-chain diff; new issues R08-6+; then verify the 4 fixes). Then merge_issues.py, fix FATAL/MAJOR, benchmark gate (H.2).
+- Env: needs personal env f_4 (HF + data hosts) only for ESM downloads; not needed for the remaining review steps.
+
+# HANDOFF (updated 2026-12-03, session 15, branch claude/admiring-allen-x761aa)
+## USER INSTRUCTION: focus on FATAL/MAJOR issues; skip minor/moderate polish; use tokens wisely.
+- C.0: ff-merged claude/hopeful-brahmagupta-3ulxjt (session 14). Parallel line claude/upbeat-allen-bmwqow ("session 8b") had independently finished rf/A10 E3: results BIT-IDENTICAL to ours, so kept our line for all conflicts. Imported 8b's fresh AE review as REVIEW/review_R14.md + issues_R14.csv (ids renamed R10->R14; 3 MAJOR) and its R14-1/2/3 text fixes (headline-negative E3 sentence, conceptual-contribution sentence, hedge on recommendation). 8b's REVIEW/verification_cycle4.* kept for reference only (verified 8b text; not an issues_verified file).
+- render 0 MISSING, check_numbers PASS, style_lint PASS. Figures/docx not rebuilt.
+- Verifier cycle 4b (fresh subagent) -> REVIEW/issues_verified_cycle4b.csv: 21/26 FATAL/MAJOR closed (incl. FATAL V3-1/2/3, R14-1/2/3). Remaining author fixes applied (need re-verify): R11-1 retitled (DECISIONS.md), R00-4 (PRGminer release has no labelled test split), R02-1 (DREM/R-Predictor post-hoc scope statement), V2-6 (Data Availability wording). R10-5/R00-2 human_required (author placeholders).
+- Verifier cosmetic notes (not done, minor): Fig 5 legend overlaps Length row; table4_e3.md prints 'nan'; Discussion:115 PRGminer score result not labelled exploratory.
+## NEXT: see state.json next_action.
+
+# HANDOFF (updated 2026-12-03, session 14 STOPPED on user request: account limit; continue in new account)
+## USER INSTRUCTION: focus on FATAL/MAJOR issues; skip minor/moderate polish.
+## Done in session 14 (branch claude/hopeful-brahmagupta-3ulxjt)
+- C.0: ff-merged claude/compassionate-tesla-kwwrmo (session 13; contained all branches).
+- Partial-R08 issues addressed (author mode, need verifier): R08-1 streamed+resumable downloads, PRGminer cloned even if a file fails; R08-2 README standalone BLAST all-vs-all command; R08-3 run_all --mode full now runs A10 (ESM150/650 E3 A6+S-A8, a10_contamination + ndevfar E3, a10_e6_encoding), leakage_audit, timing; R08-4 Methods/Results now state folds are stratified on permuted labels and the untuned null makes tuned-method p-values anti-conservative (BLAST/length unaffected); R08-5 e3v2 archives full null vectors; README documents shared RNG stream; scripts/archive_e3_nulls.py recovers nulls from committed checkpoints and checks committed summaries.
+- rf_aacdpc A6: null recovered, resumed 1950->2000, summaries reproduced EXACTLY; null archived in results.json. rf dropdom + ESM150/650 not yet archived (rerun scripts/archive_e3_nulls.py; ~10 min for rf dropdom, ESM quick).
+- R06-2: ESM throughput re-measured on idle CPU (8M 5.7, 35M 3.0, 150M 0.66, 650M 0.19 seq/s); Results sentence (soybean proteome: hours vs PRGminer minutes) + Table S8 rows.
+- Chain: stats -> tables -> render (0 MISSING), check_numbers PASS, style_lint PASS. Figures/docx NOT rebuilt this session (run make_figures.py + build_docx.py).
+## NEXT (major-first)
+1. Full R08 reproduction review (fresh subagent; clean clone; README only; quick mode; regeneration diff) -> REVIEW/review_R08.md + issues_R08.csv (partial R08-1..5 already there) -> python scripts/merge_issues.py.
+2. Verifier (fresh subagent) on open/partially_addressed FATAL and MAJOR issues only.
+3. Benchmark gate re-run (H.2). Rebuild figures + docx.
+
+# HANDOFF (updated 2026-12-03, session 13 STOPPED on user request: account limit; continue in new account)
+## STOPPED
+- Nothing long-running is pending: rf E3 is COMPLETE, A10 COMPLETE, full chain rendered (see Session 13 status below).
+- R08 reproduction review was stopped mid-run; its PARTIAL draft is committed (REVIEW/review_R08.md, issues_R08.csv, marked partial). Rerun R08 to completion (fresh subagent, clean clone, README only, quick mode, regeneration diff), then merge its issues into issues.csv.
+- Then: verifier on open/partial issues; benchmark gate re-run; ESM throughput re-measure on idle CPU (R06-2).
+- Env: use personal env f_4 (HF + data hosts); `pip install -r requirements.txt`; verify_state.
+
+# HANDOFF (updated 2026-12-03, session 13, branch claude/compassionate-tesla-kwwrmo)
+## Session 13 status
+- Session 9's worker restarted; C.0 merged claude/inspiring-mendel-g323f2 (session 12). Checkpoint resume confirmed deterministic (session-9 nulls = prefix of session 12's).
+- DONE: rf_aacdpc E3 A6 + S-A8 COMPLETE (2000 perms, both protocols). rf cluster30 0.671 (p 0.32), random 0.822 (p 0.008, Holm 0.08); dropdom cluster30 0.456, random 0.744 (p 0.15).
+- FIXED R10-4 (bug): compute_statistics_v2 globbed A10 models into the A7 family (16 tests). Now A7 family = 12, A10 = own family of 4. BLAST Holm p 0.006 (cluster30), 0.011 (random); only BLAST meets A7.
+- Full chain re-run: stats -> secondary -> strata -> tables -> figures -> render (0 MISSING) -> check_numbers PASS -> style_lint PASS -> docx. Results text: rf added to the random-CV nominal sentence. 6 tests pass. verify_state OK.
+- NOT re-run: scripts/e3_extra.py (needs data/interim/v2_allvsall.blastp.tsv, gitignored; regenerate with `PYTHONPATH=src python -c "from rprot import blast_prep; blast_prep.v2_allvsall()"` after `apt-get install -y ncbi-blast+`). Its outputs do not depend on rf; committed values stand.
+## NEXT
+1. R08 reproduction review (fresh subagent, clean clone; CPU free now). Apply R08 issues.
+2. Verifier (fresh subagent) on all open/partially_addressed issues (R06/R07/R09/R10/A10, R10-4).
+3. Benchmark gate re-run (H.2). R06-2 ESM throughput re-measure on idle CPU (scripts/timing.py).
+
 # HANDOFF (updated 2026-12-03, session 12, branch claude/inspiring-mendel-g323f2)
 ## Session 12 status
 - C.0: ff-merged claude/admiring-allen-x761aa (session 11; contains all branches). Already on env f_4 (HF OK). pip OK, verify_state OK.

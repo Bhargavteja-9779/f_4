@@ -18,6 +18,7 @@ EXPECTED = {
     "F.4": ["data/LEAKAGE_AUDIT.md"],
     "G.1": ["run_all.py", "requirements.txt", "scripts/setup_env.sh", "scripts/get_data.py"],
     "G.exp": ["results/raw_results.csv", "results/statistics.json"],
+    "G.E3-rf": ["results/runs_v2/E3/rf_aacdpc/results.json", "results/runs_v2/E3/rf_aacdpc/results_dropdom.json"],
     "G.v2": ["results/statistics_v2.json", "results/runs_v2/E1/predictions_benchmark_v2.csv.gz", "results/runs_v2/E4/arabidopsis_v2.csv.gz"],
     "H": ["figures/*", "tables/*"],
     "K.3": ["manuscript/Final_Manuscript.docx"],

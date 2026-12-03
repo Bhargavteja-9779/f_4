@@ -30,17 +30,21 @@ def sha(p):
 def main():
     ck = os.path.join(ROOT, "data", "checksums_rprot.sha256")
     known = dict(l.split()[::-1] for l in open(ck)) if os.path.exists(ck) else {}
-    out, bad = {}, []
+    out, bad, missing = {}, [], []
     for rel, (url, hdr) in FILES.items():
         p = os.path.join(RAW, rel); os.makedirs(os.path.dirname(p), exist_ok=True)
         if not os.path.exists(p):
-            for k in range(4):
+            for k in range(6):   # streamed in 1-MB blocks with HTTP Range resume of a partial .part file (R08-1: Pfam-A is ~660 MB)
                 try:
-                    with urllib.request.urlopen(urllib.request.Request(url, headers=hdr), timeout=900) as r, open(p + ".part", "wb") as f:
-                        f.write(r.read())
+                    have = os.path.getsize(p + ".part") if os.path.exists(p + ".part") else 0
+                    h2 = {**hdr, **({"Range": f"bytes={have}-"} if have else {})}
+                    with urllib.request.urlopen(urllib.request.Request(url, headers=h2), timeout=900) as r:
+                        mode = "ab" if have and r.status == 206 else "wb"
+                        with open(p + ".part", mode) as f:
+                            for b in iter(lambda: r.read(1 << 20), b""): f.write(b)
                     os.replace(p + ".part", p); break
                 except Exception as e: print("retry", rel, e); time.sleep(5 * 2 ** k)
-            else: raise SystemExit(f"HUMAN BLOCKER: cannot download {rel}; upload to data/raw/{rel}")
+            else: missing.append(rel); print(f"HUMAN BLOCKER: cannot download {rel}; upload to data/raw/{rel}"); continue
         h = sha(p); out[rel] = h
         status = "OK" if known.get(rel) == h else ("NEW" if rel not in known else ("CHANGED(moving source)" if rel not in VERSIONED else "MISMATCH"))
         if status == "MISMATCH": bad.append(rel)
@@ -52,4 +56,5 @@ def main():
     if "--write-checksums" in sys.argv:
         known.update(out); open(ck, "w").write("".join(f"{known[k]}  {k}\n" for k in sorted(known)))
     if bad: raise SystemExit(f"CHECKSUM MISMATCH {bad}")
+    if missing: raise SystemExit(f"HUMAN BLOCKER: not downloaded {missing} (PRGminer was still cloned); upload them to data/raw/")
 if __name__ == "__main__": main()

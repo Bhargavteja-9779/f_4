@@ -97,6 +97,8 @@ if "timing" in S:
         rows.append(dict(item=NAMES.get(m, m), measure="cluster-disjoint 5-fold CV of the benchmark, s (mean of %d seeds)" % v["n_seeds"] + ("; embeddings precomputed, not included" if m.startswith("esm") else ""), value=round(v["cv_seconds_mean"], 1), parameters=T.get("parameters", {}).get(m, "")))
     for sp, v in T.get("prgminer_per_proteome", {}).items():
         rows.append(dict(item="PRGminer (released)", measure=f"{sp} proteome, {v['n_proteins']:,} proteins: s per 1,000 proteins", value=round(v["ms_per_1000"] / 1000, 1), parameters=""))
+    for tag, v in T.get("esm_throughput_cpu", {}).items():   # R06-2: idle-CPU embedding throughput (weights pre-downloaded)
+        rows.append(dict(item=NAMES.get(tag + "_lr", tag), measure="ESM2 embedding throughput on CPU, sequences per second (40-sequence sample, idle machine)", value=v["seq_per_sec"], parameters=T.get("parameters", {}).get(tag + "_lr", "")))
     for m in ("esm150m_lr", "esm650m_lr"):
         if m in T.get("parameters", {}): rows.append(dict(item=NAMES.get(m, m), measure="parameters only", value="", parameters=T["parameters"][m]))
     pd.DataFrame(rows).to_csv("supplementary/tableS8_running_cost.csv", index=False)

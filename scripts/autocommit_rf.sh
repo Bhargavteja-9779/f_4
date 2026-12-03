@@ -7,7 +7,7 @@ while pgrep -f "rprot.e3v2" >/dev/null; do
       git add results/runs_v2/E3 && git commit -q --no-verify -m "[G.E3] E3 checkpoint (auto) $(date -u +%H:%MZ) | next: continue E3 runs
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01Hw1gvCfwQmWm5pQb22C8vD" -- results/runs_v2/E3 && git push -q origin "$BR" && break
+Claude-Session: https://claude.ai/code/session_01Y77ATzxz16CieFVHp3nEMY" -- results/runs_v2/E3 && git push -q origin "$BR" && break
       sleep $((5*i))
     done
   fi

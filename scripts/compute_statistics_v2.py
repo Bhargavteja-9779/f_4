@@ -89,9 +89,11 @@ for t in T:
         for k in meth_d: meth_d[k]["p_holm"] = adj[k]
     R["E2_boot"][t] = dict(auroc=res, protocol_delta=prot_d, delta_vs_svm=meth_d)
 # ---------------- E3 v2
+A10_METHODS = ("esm150m_lr", "esm650m_lr")   # amendment A10: separate family of 4 tests
 if os.path.exists("results/runs_v2/E3/subset.json"):
     R["E3"] = dict(subset=json.load(open("results/runs_v2/E3/subset.json")), methods={})
-    for f in glob.glob("results/runs_v2/E3/*/results.json"): R["E3"]["methods"][f.split("/")[-2]] = json.load(open(f))
+    for f in glob.glob("results/runs_v2/E3/*/results.json"):
+        if f.split("/")[-2] not in A10_METHODS: R["E3"]["methods"][f.split("/")[-2]] = json.load(open(f))   # A10 models: own Holm family (E3_big), never in the A7 family (R10-4)
     # amendment A7: one Holm family over every E3 test run (methods x protocols)
     pv = {(m, pr): v[pr]["p_perm_seed0"] for m, v in R["E3"]["methods"].items() for pr in ("cluster30", "random") if pr in v}
     adj = stats.holm(pv) if pv else {}
@@ -108,7 +110,8 @@ if os.path.exists("results/runs_v2/E3/subset.json"):
 # ---------------- S-A8: refit without the dominant cluster (sensitivity)
 if os.path.exists("results/runs_v2/E3/subset_dropdom.json"):
     D = dict(subset=json.load(open("results/runs_v2/E3/subset_dropdom.json")), methods={})
-    for f in glob.glob("results/runs_v2/E3/*/results_dropdom.json"): D["methods"][f.split("/")[-2]] = json.load(open(f))
+    for f in glob.glob("results/runs_v2/E3/*/results_dropdom.json"):
+        if f.split("/")[-2] not in A10_METHODS: D["methods"][f.split("/")[-2]] = json.load(open(f))
     pv = {(m, pr): v[pr]["p_perm_seed0"] for m, v in D["methods"].items() for pr in ("cluster30", "random") if pr in v}
     for (m, pr), a in (stats.holm(pv) if pv else {}).items(): D["methods"][m][pr]["p_perm_holm"] = a
     D["holm_family_size"] = len(pv); R["E3_dropdom"] = D
@@ -229,6 +232,10 @@ if "timing" in R:   # R06-1: pre-registered secondary outcomes (inference time, 
     if _et.get("esm35m"):   # hours to embed the largest proteome (soybean, 55,836 proteins) with ESM2-35M on CPU
         _np_max = max(v["n_proteins"] for v in _t.get("prgminer_per_proteome", {}).values()) if _t.get("prgminer_per_proteome") else 55836
         _t["esm35m_hours_largest_proteome"] = _np_max / _et["esm35m"]["seq_per_sec"] / 3600
+    if _et and _t.get("prgminer_per_proteome"):   # R06-2: per-model embedding hours vs PRGminer minutes for the largest proteome
+        _big_sp = max(_t["prgminer_per_proteome"].values(), key=lambda v: v["n_proteins"])
+        _t["largest_proteome_n"] = _big_sp["n_proteins"]; _t["prgminer_minutes_largest_proteome"] = _big_sp["seconds"] / 60
+        _t["esm_hours_largest_proteome"] = {k: _big_sp["n_proteins"] / v["seq_per_sec"] / 3600 for k, v in _et.items()}
 # A10 item 1: larger ESM2 models in E3 (separate Holm family of their own)
 _big = {}
 for _m in ("esm150m_lr", "esm650m_lr"):
