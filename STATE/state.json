@@ -25,7 +25,7 @@
   "J.R12",
   "K.4-draft"
  ],
- "next_action": "rf E3 finishing (resumes from checkpoint); then stats chain, build_docx, verifier on R06/R07/R09+A10, reviews R08/R10, benchmark gate.",
+ "next_action": "Fold verifier cycle4 verdicts into issues.csv; address any residual R10 MODERATEs; benchmark gate re-run (H.2); continue review loop toward MINOR-only exit.",
  "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
  "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
  "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -35,9 +35,9 @@
   "PRGdb reference R genes",
   "published training sets of PRGminer/prPred (raw GitHub)"
  ],
- "review_round": 5,
+ "review_round": 10,
  "open_fatal": 4,
- "open_major": 12,
+ "open_major": 14,
  "open_moderate": 32,
  "novelty_iteration": 2,
  "benchmark_score": 41,
@@ -47,5 +47,5 @@
  "session_seq": 8,
  "working_branch": "claude/upbeat-allen-bmwqow",
  "last_commit": null,
- "updated_utc": "2026-12-03T14:32:50+00:00"
+ "updated_utc": "2026-12-03T18:00:19+00:00"
 }
