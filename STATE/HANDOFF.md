@@ -1,7 +1,8 @@
 # HANDOFF (updated 2026-12-03, session 12, branch claude/inspiring-mendel-g323f2)
 ## Session 12 status
 - C.0: ff-merged claude/admiring-allen-x761aa (session 11; contains all branches). Already on env f_4 (HF OK). pip OK, verify_state OK.
-- RUNNING (logs/*_s12.log; restart = the 4 commands in the session 8 section, all resume): rf_aacdpc E3 A6 + S-A8 (random protocol), run_a10_esm.sh (ESM2-650M embedding then ESM2-150M/650M E3), autocommit_rf.sh (trailer = session 12).
+- RUNNING (logs/*_s12.log; restart = commands 1, 2 and 4 of the session 8 section, all resume): rf_aacdpc E3 A6 + S-A8 (random protocol), autocommit_rf.sh (trailer = session 12).
+- DONE: A10 item 1 (ESM2-150M/650M E3 + dropdom): no pass under cluster-disjoint; only 650M random nominal (p 0.018, Holm-A10 0.07). Written into Results, Table 4, S6. esm650m.npz committed. run_a10_esm.sh no longer needed.
 - DONE: R10 Associate Editor review (Reject for Plant Breeding / Major in Plant Bioinformatics; 13 issues merged). Author fixes: R10-2/3 (E3 claims -> detection limits, refit-without-cluster in Abstract), R10-7 (E6 framing), R10-8 (two Arabidopsis proteomes explained), R10-10 (8-20% homolog base rate), R10-13 (Crossref check), R10-1 (section already Plant Bioinformatics; state.json fixed), R10-11 -> human checklist item 19. See REVIEW/response_R10.md. Open: R10-4 (recheck Holm family = 12 after rf), R10-6 wording check, R10-5 human placeholders.
 - rf runs at ~30 s/perm while the ESM2-650M embedding competes for CPU; faster afterwards.
 - When esm650m.npz exists: force-add it (`git add -f data/interim/features/esm650m.npz`) so it survives a session end, as session 8b did for esm150m.
