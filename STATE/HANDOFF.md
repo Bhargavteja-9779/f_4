@@ -1,3 +1,11 @@
+# HANDOFF (updated 2026-12-03, session 11, branch claude/admiring-allen-x761aa)
+## Session 11 status
+- C.0: ff-merged claude/hopeful-brahmagupta-3ulxjt (session 10); hand-merged parallel session 8b (claude/upbeat-allen-bmwqow): ported R09-3/4/6/7, A10 contamination limitation (R07-1), SVM subsample caveat (R07-4/R06-8), cached esm150m.npz. Details in STATE/branches.md. 8b's Discussion cost sentence (R06-2) NOT ported: it used load-contaminated ESM throughput -> re-measure on idle CPU, then add.
+- This account had no f_4 env -> created personal env **f_4** (HF + data hosts, setup script = pip install -r requirements.txt) and moved session onto it. HF reachable.
+- pip OK, verify_state OK. RUNNING (logs/*_s11.log): rf_aacdpc E3 A6 (random protocol from 225/2000), S-A8 dropdom (random from 400/2000), run_a10_esm.sh (ESM2-150M/650M embeddings then E3), autocommit_rf.sh (trailer = session 11). Restart commands unchanged (session 8 section).
+- R08 reproduction review deferred until E3 finishes (CPU is saturated: 4 cores).
+- NEXT unchanged (session 8 NEXT below).
+
 # HANDOFF (updated 2026-12-03, session 10 STOPPED on user request: account limit; continue in new account)
 ## STOPPED — restart first (all resume from committed checkpoints; nothing lost)
 - rf_aacdpc E3 A6: cluster30 2000/2000 DONE, random 225/2000. S-A8 dropdom: cluster30 2000/2000 DONE, random 400/2000. ~25 perms / 2 min each when run in parallel -> ~2.5 h left for A6.
