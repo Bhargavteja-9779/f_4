@@ -1,3 +1,12 @@
+# HANDOFF (updated 2026-12-03, session 9, branch claude/compassionate-tesla-kwwrmo)
+## Session 9 status
+- C.0: ff-merged claude/inspiring-mendel-g323f2 (session 8; contains all branches). Session moved onto env f_4 (HF reachable). pip OK, verify_state OK.
+- RUNNING (background, resume from checkpoints if killed — same 4 restart commands as below; logs/*_s9.log):
+  rf_aacdpc E3 A6 + S-A8 dropdom; A10 ESM2-150M/650M (embeddings recomputing, then E3); autocommit_rf.sh (trailer updated to session 9).
+- RUNNING: R08 reproduction review (subagent, clean clone in scratchpad) -> REVIEW/review_R08.md + issues_R08.csv. If no output, rerun.
+- NEXT unchanged (see session 8 NEXT below).
+
+---
 # HANDOFF (updated 2026-12-03, session 8 STOPPED on user request: account limit; continue in new account)
 ## STOPPED — restart these first (they resume from committed checkpoints; nothing is lost)
 - rf_aacdpc E3 A6: cluster30 1075/2000 perms, random protocol not started. rf_aacdpc S-A8 (dropdom): cluster30 1150/2000, random not started. ~4 s/perm when the CPU is not shared -> ~3 h each.
