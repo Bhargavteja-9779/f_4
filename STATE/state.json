@@ -24,9 +24,11 @@
   "J.R11",
   "J.R12",
   "K.4-draft",
-  "G.E3-rf"
+  "G.E3-rf",
+  "J.R08-R14",
+  "E.6.4-v3"
  ],
- "next_action": "Re-verify R08-8, R11-1, R00-4, R02-1 (verifier-4d follow-ups applied) with a fresh verifier; then remaining human items (AUTHOR_2 name/email/CRediT, cover-letter date, suggested reviewers, PRGdb reuse terms, AI model versions). MODERATE/MINOR issues deferred per user instruction.",
+ "next_action": "All FATAL/MAJOR closed by independent verifiers (cycle 4e); only human items remain: AUTHOR_2 name/CRediT/email, cover-letter date, suggested reviewers, exact AI model versions, PRGdb reuse terms (manuscript/AUTHOR_VERIFICATION_CHECKLIST.md). Optional, per user: MODERATE/MINOR polish (49 moderate, 28 minor open), public code deposit (raises reproducibility score), evaluate DREM/R-Predictor under a new amendment.",
  "target_journal": "Frontiers in Plant Science (Sec. Plant Bioinformatics)",
  "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
  "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -37,9 +39,9 @@
   "published training sets of PRGminer/prPred (raw GitHub)"
  ],
  "review_round": 5,
- "open_fatal": 4,
- "open_major": 12,
- "open_moderate": 32,
+ "open_fatal": 0,
+ "open_major": 0,
+ "open_moderate": 49,
  "novelty_iteration": 2,
  "benchmark_score": 39,
  "benchmark_gate_passed": true,
@@ -48,5 +50,5 @@
  "session_seq": 16,
  "working_branch": "claude/inspiring-mendel-g323f2",
  "last_commit": null,
- "updated_utc": "2026-12-03T20:41:19+00:00"
+ "updated_utc": "2026-12-03T20:42:31+00:00"
 }

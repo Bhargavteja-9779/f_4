@@ -1,3 +1,10 @@
+# HANDOFF (updated 2026-12-03, session 16, branch claude/inspiring-mendel-g323f2) — MILESTONE
+## All FATAL and MAJOR review issues closed by independent verifiers (cycles 4c-4e). Benchmark gate v3 PASSED (fresh scorer, 39/55).
+- Remaining before submission = HUMAN items only (AUTHOR_VERIFICATION_CHECKLIST.md): AUTHOR_2 name, CRediT roles, corresponding e-mail; cover-letter date; suggested reviewers; exact AI model versions (item 19); PRGdb reuse terms.
+- Deferred per standing user instruction: 49 MODERATE and 28 MINOR open issues (REVIEW/issues.csv).
+- Current deliverables: manuscript/Final_Manuscript.docx and .pdf (rebuilt this session), manuscript/cover_letter_rendered.md.
+- Nothing is running.
+
 # HANDOFF (updated 2026-12-03, session 16, branch claude/inspiring-mendel-g323f2)
 ## USER INSTRUCTION (standing): focus on FATAL/MAJOR issues; skip minor/moderate polish; use tokens wisely.
 - C.0: merged claude/admiring-allen-x761aa (session 15; contains all branches). Tree = session 15. pip OK, verify_state OK.
