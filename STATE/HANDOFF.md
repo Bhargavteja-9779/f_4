@@ -1,4 +1,27 @@
-# HANDOFF (updated 2026-12-02, session 7, branch claude/upbeat-allen-bmwqow)
+# HANDOFF (updated 2026-12-03, session 8, branch claude/inspiring-mendel-g323f2)
+## Session 8 summary
+- C.0: ff-merged claude/upbeat-allen-bmwqow (session 7, contains all branches) -> STATE/branches.md.
+- New personal cloud env **f_4** created and this session moved onto it (allows huggingface.co, us.aws.cdn.hf.co, cdn-lfs*, rest.uniprot.org, www/ftp.ebi.ac.uk, zenodo.org, api.crossref.org). No setup script yet: `pip install -r requirements.txt` is enough for the E3 runs.
+- rf E3 resumed from checkpoints at ~4 s/perm (faster than session 7, which competed with ESM runs).
+- DONE: R09-5 supp tables renumbered to first-citation order (S4 bootstrap, S5 secondary, S6 without dominant cluster, S7 descriptives); R06-1 running-cost paragraph + Supplementary Table S8; A10 item 2 (N_dev_near) written into Results + Methods (descriptive: without near-immune devs ESM2-8M/35M nominally above null, p 0.017/0.013); corrected the unverified 'mostly SERK' description (5/12 nearest BAK1; names in results/audit/ndev_near_names.tsv); AI statement no longer lists model identifiers; top-level README.md written (was missing).
+- RUNNING: R08 reproduction review (subagent, clean clone) -> REVIEW/review_R08.md + issues_R08.csv.
+
+## RUNNING (restart if killed; all resume from checkpoints)
+1. `PYTHONPATH=src OMP_NUM_THREADS=2 nohup python -m rprot.e3v2 rf_aacdpc > logs/e3_rf_s8.log 2>&1 &`
+2. `E3_DROP_DOMINANT=1 PYTHONPATH=src OMP_NUM_THREADS=2 nohup python -m rprot.e3v2 rf_aacdpc > logs/e3_rf_dropdom_s8.log 2>&1 &`
+3. `nohup bash scripts/run_a10_esm.sh > logs/a10_esm_s8.log 2>&1 &` (needs HF host -> env f_4)
+4. `nohup bash scripts/autocommit_rf.sh > logs/autocommit.log 2>&1 &`
+
+## NEXT
+1. After all E3 results exist: compute_statistics_v2 -> secondary_v2 -> compute_statistics_v2 -> e3_strata.py -> e3_extra.py -> compute_statistics_v2 -> make_tables -> make_figures -> render_manuscript (zero MISSING) -> check_numbers -> style_lint -> build_docx.
+2. Write ESM2-150M/650M E3 (A10 item 1; own Holm family of 4) into Results + Table 4/S6; re-measure ESM throughput (timing.py) on an idle CPU (session-7 values: 35M 16x slower than 8M -> contaminated by load; not reported in text).
+3. Apply R08 issues; R10 AE review; verifier (fresh subagent) on all open/partial incl. R06/R07/R09/A10; benchmark gate re-run (H.2).
+
+## HUMAN BLOCKERS
+- none (author placeholders + PRGdb reuse terms to confirm before submission).
+
+---
+# (session 7 handoff follows)
 ## Session 7 summary
 - C.0: ff-merged claude/admiring-wright-yprb6r (session 6; contains every prior branch incl. E6/A9 perturbation experiment).
 - CHECKPOINTING FIX (the recurring blocker): src/rprot/e3v2.py now checkpoints the permutation null with exact RNG state every 25 perms -> results/runs_v2/E3/<method>/checkpoint[_dropdom|_ndevfar].json. Resume reproduces an uninterrupted run EXACTLY (tests/test_e3_checkpoint.py). scripts/autocommit_rf.sh commits+pushes E3 progress every 15 min. So rf no longer restarts from scratch.

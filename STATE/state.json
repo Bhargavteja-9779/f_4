@@ -25,7 +25,7 @@
   "J.R12",
   "K.4-draft"
  ],
- "next_action": "Finish rf_aacdpc E3 (resume from committed checkpoints: 2 cmds in HANDOFF; ~mins-1h left), then ESM2-150M/650M E3 (A10 embeddings may need recaching). Then stats->secondary->stats->tables->figures->render->check_numbers->style_lint->docx. Then fold R06/R07/R09 + A10 results into text; verifier on open issues; reviews R08(reproduction), R10(AE); benchmark gate.",
+ "next_action": "rf_aacdpc E3 (A6 + S-A8) and A10 ESM2-150M/650M E3 running with checkpoints (restart cmds in HANDOFF; they resume). When done: stats chain -> write ESM2-150M/650M E3 results (separate Holm family of 4) into Results/Table 4 -> render (zero MISSING) -> docx. Fold in R08 (reproduction review running as subagent) issues; then R10 (AE), verifier on open issues incl. R06/R07/R09/A10, benchmark gate re-run.",
  "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
  "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
  "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -47,5 +47,5 @@
  "session_seq": 8,
  "working_branch": "claude/inspiring-mendel-g323f2",
  "last_commit": null,
- "updated_utc": "2026-12-03T05:30:41+00:00"
+ "updated_utc": "2026-12-03T05:39:48+00:00"
 }
