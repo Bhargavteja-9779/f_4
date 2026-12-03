@@ -49,3 +49,4 @@
 - 2026-12-02T15:59Z [F.2] amendment A10 (R07 controls: ESM2-150M/650M in E3; N_dev near-immune contamination sensitivity; E6 encoding check) committed before running.
 - 2026-12-02T16:00Z [A10] N_dev_near = 12/69 (mostly SERK relatives of BAK1); E1 rate without them 56/57; E5 crop dev share 24-37% -> 16-29% without them. E3 ndevfar (length, blast, esm8m, esm35m) and ESM2-150M/650M E3 runs started.
 - 2026-12-02T20:55Z [stop] session 7: runs stopped on user request (account switch). Done: e3v2 checkpoint/resume fix; reviews R06/R07/R09; amendment A10 + items 2&3 (N_dev_near, E6 encoding); ndevfar E3; timing/params script; abstract 422->348; E6 Methods/Results corrected (R06-4/5, R07-5/6); Holm family count-agnostic. Restart: rf resumes from checkpoints.
+- 2026-12-03T08:33Z [resume] session 8: GitHub reconnected; HF CDN (us.aws.cdn.hf.co) reachable in this env. rf_aacdpc E3 resumed from checkpoints (475/2000, 500/2000). A10 item 1 (ESM2-150M/650M E3) launched.
