@@ -1,3 +1,10 @@
+# HANDOFF (updated 2026-12-03, session 13, branch claude/compassionate-tesla-kwwrmo)
+## Session 13 status
+- Session 9's worker was restarted (jobs killed). C.0: merged claude/inspiring-mendel-g323f2 (session 12, most advanced). Env f_4. Session-9 cluster30 nulls are an identical prefix of session 12's -> checkpoint resume is deterministic.
+- RUNNING (logs/*_s13.log): rf_aacdpc E3 A6 random protocol (from 750/2000) + S-A8 dropdom random (from 925/2000); autocommit_rf.sh (trailer = this session). Restart = commands 1, 2, 4 of the session 8 section.
+- R08 subagent from session 9 died (API rate limit) without output -> rerun after E3 finishes (CPU).
+- NEXT: unchanged (state.json next_action).
+
 # HANDOFF (updated 2026-12-03, session 12, branch claude/inspiring-mendel-g323f2)
 ## Session 12 status
 - C.0: ff-merged claude/admiring-allen-x761aa (session 11; contains all branches). Already on env f_4 (HF OK). pip OK, verify_state OK.
