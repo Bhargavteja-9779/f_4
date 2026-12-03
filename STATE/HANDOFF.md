@@ -1,3 +1,23 @@
+# HANDOFF (updated 2026-12-03, session 8, branch claude/upbeat-allen-bmwqow)
+## Session 8 summary
+- GitHub reconnected; HF CDN host (us.aws.cdn.hf.co) reachable in THIS env -> A10 item 1 (larger ESM2) CAN run here.
+- rf_aacdpc E3 resumed from committed checkpoints; PAUSED at cluster30 600/650 perms to give A10 ESM embeddings full CPU (checkpoints committed; resume is EXACT). RESTART: `PYTHONPATH=src OMP_NUM_THREADS=2 python -m rprot.e3v2 rf_aacdpc` + the E3_DROP_DOMINANT=1 variant + `bash scripts/autocommit_rf.sh &`.
+- A10 item 1 RUNNING: scripts/run_a10_esm.sh embeds ESM2-150M/650M for the 85-protein E3 set then runs their E3 (logs/a10_esm_s8.log). SLOW on CPU (~12min for 150M, 650M ~4x). NOTE: embeddings cache to data/interim/features/esm150m.npz + esm650m.npz which are GITIGNORED -> if the session ends before esm150m/650m E3 results.json are committed, the embeddings are lost and recompute. Consider `git add -f data/interim/features/esm150m.npz esm650m.npz` once cached (small, <1MB).
+- Review fixes applied + rendered (check_numbers PASS, style_lint PASS, abstract 348w): R06-1 (timing/params Supp S9 + Methods cite), R06-2 (cost sentence in Discussion), R09-1 (abstract), R09-2 (Holm family count-agnostic), R09-3 (two Arabidopsis proteomes signposted), R09-4 (first-page word/fig/table counts auto-rendered), R09-5 (supp tables renumbered to citation order S1-S9), R09-6 (preprint tags, Holm format), R09-7 (split Discussion sentence), E6 Methods/Results corrected (R06-4/5, R07-5/6), A10 item 2 contamination sensitivity in Discussion (rebuts R07-1: BLAST strengthens to 0.92 without the 12 near-immune negatives). Supp S10 table code ready for A10 ESM.
+
+## NEXT
+1. When A10 ESM results.json exist (esm150m_lr, esm650m_lr, both + dropdom), AND rf resumed+finished: run chain compute_statistics_v2 -> secondary_v2 -> compute_statistics_v2 -> e3_strata -> e3_extra -> e3_dominant_cluster -> a10_contamination -> a10_e6_encoding -> timing -> compute_statistics_v2 -> make_tables -> make_figures -> render_manuscript -> check_numbers -> style_lint -> build_docx (ZERO [[MISSING]] once rf done).
+2. Write A10 item 1 into E3 Results (ESM2-150M/650M did/didn't pass; Supp S10) — addresses R07-2 (under-powered claim with only small models).
+3. Reviews not yet run on current ms: R08 (reproduction: clean clone + run_all --mode quick), R10 (AE). Then verifier (fresh subagent) on all open/partial incl R06/R07/R09 + A10. Benchmark gate (H.2).
+4. Open review items still TODO: R07-4/R06-8 (SVM trained on 2000-neg subsample, not like-for-like — either retrain on all negs or justify in text), R07-3 (consider leading E3 with drop-dominant refit as primary).
+
+## Environment
+- This account: has GitHub + HF CDN. If a fresh session lacks HF CDN, A10 item 1 stays blocked (report, don't fabricate). data/processed committed so rf needs no downloads.
+
+## HUMAN BLOCKERS
+- none (author placeholders + PRGdb reuse terms to confirm before submission).
+
+---
 # HANDOFF (updated 2026-12-02, session 7, branch claude/upbeat-allen-bmwqow)
 ## Session 7 summary
 - C.0: ff-merged claude/admiring-wright-yprb6r (session 6; contains every prior branch incl. E6/A9 perturbation experiment).
