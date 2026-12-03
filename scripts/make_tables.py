@@ -32,16 +32,22 @@ def e3rows(block, full):
         for prot, lab in (("cluster30", "cluster-disjoint"), ("random", "random")):
             if prot not in v: continue
             c = v[prot]; r = dict(method=NAMES.get(m, m), protocol=lab, obs_seed0=round(c["obs_seed0"], 3), seed_mean=round(c["fold_auroc_mean"], 3),
-                null_q95=round(c["null_q95"], 3), p_perm=round(c["p_perm_seed0"], 4), p_holm=round(c.get("p_perm_holm", float("nan")), 3))
+                null_q95=round(c["null_q95"], 3), p_perm=round(c["p_perm_seed0"], 4), p_holm=round(c.get("p_perm_holm", c.get("p_perm_holm_a10", float("nan"))), 3))
             if full and prot == "cluster30":
                 r.update(drop_dominant=round(c.get("drop_dominant", float("nan")), 3), jackknife=f"{c.get('jackknife_min', float('nan')):.2f}-{c.get('jackknife_max', float('nan')):.2f}",
                          boot_ci95=f"{c['boot_ci'][0]:.2f}-{c['boot_ci'][1]:.2f}" if 'boot_ci' in c else "")
             rows.append(r)
     return pd.DataFrame(rows)
 if "E3" in S:
-    t = e3rows(S["E3"], True); t.to_csv("tables/table4_e3.csv", index=False); open("tables/table4_e3.md", "w").write(t.to_markdown(index=False))
+    t = e3rows(S["E3"], True)
+    if "E3_big" in S:   # amendment A10 item 1: larger ESM2 models, own Holm family of 4 tests
+        tb = e3rows(dict(methods=S["E3_big"]["methods"]), True); tb["method"] = tb["method"] + " (A10)"; t = pd.concat([t, tb], ignore_index=True)
+    t.to_csv("tables/table4_e3.csv", index=False); open("tables/table4_e3.md", "w").write(t.to_markdown(index=False))
 if "E3_dropdom" in S:
-    e3rows(S["E3_dropdom"], False).to_csv("supplementary/tableS6_e3_without_dominant_cluster.csv", index=False)
+    td = e3rows(S["E3_dropdom"], False)
+    if "E3_big" in S and S["E3_big"].get("methods_dropdom"):
+        tbd = e3rows(dict(methods=S["E3_big"]["methods_dropdom"]), False); tbd["method"] = tbd["method"] + " (A10)"; td = pd.concat([td, tbd], ignore_index=True)
+    td.to_csv("supplementary/tableS6_e3_without_dominant_cluster.csv", index=False)
 # Table 5 (E5 crop proteomes)
 if "E5" in S:
     rows = []

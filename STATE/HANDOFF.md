@@ -1,3 +1,37 @@
+# HANDOFF (updated 2026-12-03, session 12, branch claude/inspiring-mendel-g323f2)
+## Session 12 status
+- C.0: ff-merged claude/admiring-allen-x761aa (session 11; contains all branches). Already on env f_4 (HF OK). pip OK, verify_state OK.
+- RUNNING (logs/*_s12.log; restart = commands 1, 2 and 4 of the session 8 section, all resume): rf_aacdpc E3 A6 + S-A8 (random protocol), autocommit_rf.sh (trailer = session 12).
+- DONE: A10 item 1 (ESM2-150M/650M E3 + dropdom): no pass under cluster-disjoint; only 650M random nominal (p 0.018, Holm-A10 0.07). Written into Results, Table 4, S6. esm650m.npz committed. run_a10_esm.sh no longer needed.
+- DONE: R10 Associate Editor review (Reject for Plant Breeding / Major in Plant Bioinformatics; 13 issues merged). Author fixes: R10-2/3 (E3 claims -> detection limits, refit-without-cluster in Abstract), R10-7 (E6 framing), R10-8 (two Arabidopsis proteomes explained), R10-10 (8-20% homolog base rate), R10-13 (Crossref check), R10-1 (section already Plant Bioinformatics; state.json fixed), R10-11 -> human checklist item 19. See REVIEW/response_R10.md. Open: R10-4 (recheck Holm family = 12 after rf), R10-6 wording check, R10-5 human placeholders.
+- rf runs at ~30 s/perm while the ESM2-650M embedding competes for CPU; faster afterwards.
+- When esm650m.npz exists: force-add it (`git add -f data/interim/features/esm650m.npz`) so it survives a session end, as session 8b did for esm150m.
+- NEXT unchanged (session 8 NEXT below); R08 after E3 finishes (CPU).
+
+# HANDOFF (updated 2026-12-03, session 11 STOPPED on user request: account limit; continue in new account)
+## STOPPED — restart first (all resume from committed checkpoints; nothing lost)
+- rf_aacdpc E3 A6: cluster30 2000/2000 DONE, random 325/2000. S-A8 dropdom: cluster30 2000/2000 DONE, random 500/2000.
+- A10 ESM2-150M/650M: 150M embeddings cached (data/interim/features/esm150m.npz, committed); 650M embedding was in progress, no ESM E3 results yet. Needs Hugging Face: in a new account create personal env f_4 (hosts: huggingface.co, us.aws.cdn.hf.co, cdn-lfs.huggingface.co, cdn-lfs-us-1.hf.co, rest.uniprot.org, www.ebi.ac.uk, ftp.ebi.ac.uk, zenodo.org, api.crossref.org; setup script: `if [ -d f_4 ]; then (cd f_4 && pip install -q -r requirements.txt); fi`) and move the session onto it.
+- Restart = the 4 commands in the session 8 section (new log names; update Claude-Session trailer in scripts/autocommit_rf.sh). Launch with `(cmd &)` from the shell.
+- R08 reproduction review still to rerun (after E3 finishes). R06-2 Discussion cost sentence pending ESM throughput re-measure on idle CPU.
+- NEXT unchanged (session 8 NEXT below).
+
+# HANDOFF (updated 2026-12-03, session 11, branch claude/admiring-allen-x761aa)
+## Session 11 status
+- C.0: ff-merged claude/hopeful-brahmagupta-3ulxjt (session 10); hand-merged parallel session 8b (claude/upbeat-allen-bmwqow): ported R09-3/4/6/7, A10 contamination limitation (R07-1), SVM subsample caveat (R07-4/R06-8), cached esm150m.npz. Details in STATE/branches.md. 8b's Discussion cost sentence (R06-2) NOT ported: it used load-contaminated ESM throughput -> re-measure on idle CPU, then add.
+- This account had no f_4 env -> created personal env **f_4** (HF + data hosts, setup script = pip install -r requirements.txt) and moved session onto it. HF reachable.
+- pip OK, verify_state OK. RUNNING (logs/*_s11.log): rf_aacdpc E3 A6 (random protocol from 225/2000), S-A8 dropdom (random from 400/2000), run_a10_esm.sh (ESM2-150M/650M embeddings then E3), autocommit_rf.sh (trailer = session 11). Restart commands unchanged (session 8 section).
+- R08 reproduction review deferred until E3 finishes (CPU is saturated: 4 cores).
+- NEXT unchanged (session 8 NEXT below).
+
+# HANDOFF (updated 2026-12-03, session 10 STOPPED on user request: account limit; continue in new account)
+## STOPPED — restart first (all resume from committed checkpoints; nothing lost)
+- rf_aacdpc E3 A6: cluster30 2000/2000 DONE, random 225/2000. S-A8 dropdom: cluster30 2000/2000 DONE, random 400/2000. ~25 perms / 2 min each when run in parallel -> ~2.5 h left for A6.
+- A10 ESM2-150M/650M: 150M embeddings computed (gitignored, will recompute), 650M embedding was in progress; no ESM E3 results yet. Needs Hugging Face: move session onto saved env **f_4** (switch_environment network_only) — Default env blocks HF.
+- R08 reproduction review (subagent) stopped before writing output (third time) -> rerun; consider running it only after E3 runs finish so it does not compete for CPU.
+- Restart commands = the 4 commands in the session 8 section below (use new log names; update the Claude-Session trailer in scripts/autocommit_rf.sh). Note: the 15-min autocommit commits checkpoint progress; a Stop hook also asks for commits each turn.
+- NEXT unchanged (session 8 NEXT below).
+
 # HANDOFF (updated 2026-12-03, session 9, branch claude/compassionate-tesla-kwwrmo)
 ## Session 9 status
 - C.0: ff-merged claude/inspiring-mendel-g323f2 (session 8; contains all branches). Session moved onto env f_4 (HF reachable). pip OK, verify_state OK.
