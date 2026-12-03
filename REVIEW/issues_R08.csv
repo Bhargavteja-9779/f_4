@@ -1,0 +1,3 @@
+id,round,severity,summary,location,needs_experiment
+R08-1,R08,MAJOR,"Clean clone: run_all fails (no external/PRGminer; no README of setup order) — fixed (README + run_all auto-clone)",run_all.py;README.md,n
+R08-2,R08,MAJOR,"quick mode needs full all-vs-all BLAST table (gitignored) — fixed (quick.py builds subsample BLAST table)",src/rprot/quick.py,n

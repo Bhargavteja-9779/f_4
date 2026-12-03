@@ -15,6 +15,11 @@ def main():
     a.add_argument("--release", action="store_true"); a.add_argument("--reason", default=""); a.add_argument("--methods", nargs="*")
     x = a.parse_args()
     if x.release and not x.reason: sys.exit("--release requires --reason")
+    ext = os.path.join(ROOT, "external", "PRGminer")   # reproducibility: clone the released model if missing (R08)
+    if not os.path.isdir(ext):
+        subprocess.run(["git", "clone", "-q", "https://github.com/usubioinfo/PRGminer", ext], check=True, env={**os.environ, "GIT_LFS_SKIP_SMUDGE": "1"})
+        subprocess.run(["git", "-C", ext, "checkout", "-q", "15322bf61fc08bc8efcc534a60fc4f134f00981b"], check=True)
+    # ensure_prgminer
     if x.mode == "quick":
         from rprot import quick; quick.run(); return
     from rprot import e1e4v2, e2v2, e3v2, blast_prep
