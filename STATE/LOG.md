@@ -80,3 +80,4 @@
 - 2026-12-03T20:41Z [E.6.4] benchmark gate v3 (fresh subagent scorer): 39/55 vs ref mean 28.25; cond1 PASS, cond2 PASS, cond3 PASS after fixing benchmark_compare.py string match ('Not redundant' was read as FAIL). Weakest: reproducibility 2 (= ref median; code on request), baselines 3. GATE PASSED.
 - 2026-12-03T20:42Z [J.3b] verifier cycle 4e: R08-8, R11-1, R00-4, R02-1 closed. Open FATAL/MAJOR = 0 (except human_required R00-2, R10-5). Milestone recorded in HANDOFF.
 - 2026-12-03T21:38Z [stop] session 16 ended on user request (account limit); all work committed.
+- 2026-12-03T22:19Z [resume] session 17: ff-merged claude/inspiring-mendel-g323f2 (session 16). User: stop reviews, novelty first. A12 pre-registered; E7 started (BLAST done, ESM2 embeddings running).

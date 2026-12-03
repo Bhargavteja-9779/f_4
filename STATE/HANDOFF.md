@@ -1,3 +1,11 @@
+# HANDOFF (2026-12-03, session 17, branch claude/compassionate-tesla-kwwrmo)
+## USER INSTRUCTION (standing, session 17): STOP reviews. Improve novelty: run new experiments (use full CPU), get strong results first, then write the paper.
+- C.0: ff-merged claude/inspiring-mendel-g323f2 (session 16; contains all branches). Env has HF + BLAST.
+- NEW experiment E7 (amendment A12, pre-registered before running; addendum post hoc for domain-resolved embeddings): identity-capped leave-one-out transfer of immune vs developmental function among 125 labelled receptor-kinase/RLP receptors (56 immune). Code: src/rprot/e7.py, src/rprot/e7_analysis.py; outputs results/runs_v2/E7/.
+- Pilot (ESM2-8M, B=30): BLAST stratified AUROC 0.83 at cap 100, ~0.77 to cap 50, chance by 30-35%; ESM2-8M whole-sequence ~0.5 at all caps.
+- RUNNING: logs/e7_prep.log (ESM2 35M/150M/650M embeddings), then scratchpad seg script -> logs/e7_seg.log (ecto/kinase embeddings). If killed, rerun: `PYTHONPATH=src python -m rprot.e7 esm35m esm150m esm650m seg_esm35m seg_esm650m` (cached per id; resumes).
+- Then: `PYTHONPATH=src python -m rprot.e7_analysis cov50` and `... anycov`; segment analysis (to write).
+
 # HANDOFF (2026-12-03, session 16 ENDED on user request: account limit; continue in new account)
 - Branch: claude/inspiring-mendel-g323f2 (contains all other branches). Nothing running; nothing pending except HUMAN items (see milestone below).
 - New session: run C.0 as usual; if the user supplies AUTHOR_2 name/CRediT/e-mail, cover-letter date, suggested reviewers or AI model versions, insert them in manuscript/manuscript_src.md + cover_letter.md, then render_manuscript -> check_numbers -> style_lint -> build_docx -> soffice PDF.
