@@ -1,4 +1,10 @@
-# HANDOFF session 10 (branch claude/hopeful-brahmagupta-3ulxjt): resumed from compassionate-tesla (session 9). RUNNING: rf A6/S-A8 (logs/e3_rf*_s10.log), A10 ESM (logs/a10_esm_s10.log), autocommit. If killed, use the 4 restart commands in session 8 section. NEXT unchanged.
+# HANDOFF (updated 2026-12-03, session 10 STOPPED on user request: account limit; continue in new account)
+## STOPPED — restart first (all resume from committed checkpoints; nothing lost)
+- rf_aacdpc E3 A6: cluster30 2000/2000 DONE, random 225/2000. S-A8 dropdom: cluster30 2000/2000 DONE, random 400/2000. ~25 perms / 2 min each when run in parallel -> ~2.5 h left for A6.
+- A10 ESM2-150M/650M: 150M embeddings computed (gitignored, will recompute), 650M embedding was in progress; no ESM E3 results yet. Needs Hugging Face: move session onto saved env **f_4** (switch_environment network_only) — Default env blocks HF.
+- R08 reproduction review (subagent) stopped before writing output (third time) -> rerun; consider running it only after E3 runs finish so it does not compete for CPU.
+- Restart commands = the 4 commands in the session 8 section below (use new log names; update the Claude-Session trailer in scripts/autocommit_rf.sh). Note: the 15-min autocommit commits checkpoint progress; a Stop hook also asks for commits each turn.
+- NEXT unchanged (session 8 NEXT below).
 
 # HANDOFF (updated 2026-12-03, session 9, branch claude/compassionate-tesla-kwwrmo)
 ## Session 9 status
