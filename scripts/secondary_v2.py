@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Secondary pre-registered analyses (PREREGISTRATION A1 item 8) -> results/secondary_v2.json and supplementary/tableS4_secondary.csv.
+"""Secondary pre-registered analyses (PREREGISTRATION A1 item 8) -> results/secondary_v2.json and supplementary/tableS5_secondary.csv.
 (a) Threshold metrics per method x protocol x tier (positives vs that tier), pooled out-of-fold scores, mean over ten seeds:
     sensitivity, specificity, MCC at the method's natural threshold (0.5 for probabilities and the domain rule; 0 for the SVM decision
     value and the BLAST bitscore difference); Brier score and ECE (10 equal-width bins) for probabilistic models only.
@@ -34,7 +34,7 @@ for f in sorted(glob.glob("results/runs_v2/E2/*/*/seed_*/predictions.csv.gz")):
 T = pd.DataFrame(rows)
 agg = T.groupby(["method", "protocol", "tier"]).mean(numeric_only=True).drop(columns="seed").round(3).reset_index()
 main = agg[agg.protocol.isin(["cluster30", "random"])]
-os.makedirs("supplementary", exist_ok=True); main.to_csv("supplementary/tableS4_secondary.csv", index=False)
+os.makedirs("supplementary", exist_ok=True); main.to_csv("supplementary/tableS5_secondary.csv", index=False)
 idsens = {}
 for m in ["pfam_rule", "length_lr", "blast_nn"]:
     for prot in ["cluster30", "cluster40", "cluster60", "cluster90", "random"]:
@@ -50,10 +50,10 @@ prec = {str(pi): float(min(1.0, pi * E4["n_genes"] * sens / E4["n_called"])) for
 out = dict(threshold_metrics=main.to_dict(orient="records"), identity_sensitivity=idsens, newcombe=newc, implied_precision_upper=prec,
            mcc_range_cluster30={t: [float(main[(main.protocol == "cluster30") & (main.tier == t)].mcc.min()), float(main[(main.protocol == "cluster30") & (main.tier == t)].mcc.max())] for t in TIERS})
 json.dump(out, open("results/secondary_v2.json", "w"), indent=1); print(json.dumps({k: out[k] for k in ["identity_sensitivity", "newcombe", "implied_precision_upper", "mcc_range_cluster30"]}, indent=0)[:2500])
-# V3-8: the remaining secondary outcomes, tabulated as Supplementary Table S4 (part B)
+# V3-8: the remaining secondary outcomes, tabulated as Supplementary Table S5 (part B)
 rowsB = [dict(analysis="identity_sensitivity", method=m, setting=prot, quantity=f"AUROC {t}", value=round(v[t], 3))
          for m, d in idsens.items() for prot, v in d.items() for t in ["N_gen", "N_gen_len", "N_dev"]]
 rowsB += [dict(analysis="newcombe_call_rate_difference", method="prgminer", setting=k, quantity="difference [95% CI]",
                value=f"{v['diff']:.3f} [{v['ci'][0]:.3f}, {v['ci'][1]:.3f}]") for k, v in newc.items()]
 rowsB += [dict(analysis="implied_precision_upper_bound", method="prgminer", setting=f"prevalence {k}", quantity="precision upper bound", value=round(v, 3)) for k, v in prec.items()]
-pd.DataFrame(rowsB).to_csv("supplementary/tableS4_secondary_other.csv", index=False)
+pd.DataFrame(rowsB).to_csv("supplementary/tableS5_secondary_other.csv", index=False)
