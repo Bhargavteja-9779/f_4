@@ -1,3 +1,8 @@
+# HANDOFF (updated 2026-12-03, session 15 STOPPED on user request: account limit; continue in new account)
+## STOPPED — nothing long-running pending; nothing lost
+- The R08 full reproduction review + re-verify agent (Part B: R11-1 retitle, R00-4, R02-1, V2-6 -> REVIEW/issues_verified_cycle4c.csv) was stopped before writing output. Rerun it (brief: clean local clone of this branch, README only, quick mode, regeneration-chain diff; new issues R08-6+; then verify the 4 fixes). Then merge_issues.py, fix FATAL/MAJOR, benchmark gate (H.2).
+- Env: needs personal env f_4 (HF + data hosts) only for ESM downloads; not needed for the remaining review steps.
+
 # HANDOFF (updated 2026-12-03, session 15, branch claude/admiring-allen-x761aa)
 ## USER INSTRUCTION: focus on FATAL/MAJOR issues; skip minor/moderate polish; use tokens wisely.
 - C.0: ff-merged claude/hopeful-brahmagupta-3ulxjt (session 14). Parallel line claude/upbeat-allen-bmwqow ("session 8b") had independently finished rf/A10 E3: results BIT-IDENTICAL to ours, so kept our line for all conflicts. Imported 8b's fresh AE review as REVIEW/review_R14.md + issues_R14.csv (ids renamed R10->R14; 3 MAJOR) and its R14-1/2/3 text fixes (headline-negative E3 sentence, conceptual-contribution sentence, hedge on recommendation). 8b's REVIEW/verification_cycle4.* kept for reference only (verified 8b text; not an issues_verified file).
