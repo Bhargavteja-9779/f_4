@@ -1,3 +1,11 @@
+# HANDOFF (updated 2026-12-03, session 12, branch claude/inspiring-mendel-g323f2)
+## Session 12 status
+- C.0: ff-merged claude/admiring-allen-x761aa (session 11; contains all branches). Already on env f_4 (HF OK). pip OK, verify_state OK.
+- RUNNING (logs/*_s12.log; restart = the 4 commands in the session 8 section, all resume): rf_aacdpc E3 A6 + S-A8 (random protocol), run_a10_esm.sh (ESM2-650M embedding then ESM2-150M/650M E3), autocommit_rf.sh (trailer = session 12).
+- RUNNING: R10 Associate Editor review (subagent) -> REVIEW/review_R10.md + issues_R10.csv. If no output, rerun (read-only, can run while E3 runs).
+- When esm650m.npz exists: force-add it (`git add -f data/interim/features/esm650m.npz`) so it survives a session end, as session 8b did for esm150m.
+- NEXT unchanged (session 8 NEXT below); R08 after E3 finishes (CPU).
+
 # HANDOFF (updated 2026-12-03, session 11 STOPPED on user request: account limit; continue in new account)
 ## STOPPED — restart first (all resume from committed checkpoints; nothing lost)
 - rf_aacdpc E3 A6: cluster30 2000/2000 DONE, random 325/2000. S-A8 dropdom: cluster30 2000/2000 DONE, random 500/2000.
