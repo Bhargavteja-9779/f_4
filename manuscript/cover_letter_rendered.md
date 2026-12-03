@@ -4,7 +4,7 @@ To the Editors, Frontiers in Plant Science (Plant Bioinformatics section)
 
 Dear Editors,
 
-We submit our manuscript, "Resistance-protein predictors flag developmental receptor kinases as plant immune receptors", for consideration as an Original Research article.
+We submit our manuscript, "Plant resistance-protein predictors track receptor architecture: a homology-controlled benchmark with developmental receptor decoys", for consideration as an Original Research article.
 
 Sequence-based predictors of plant disease-resistance (R) proteins (for example PRGminer, prPred and PlantDRPpred) report accuracies near 100% and are offered to prioritise candidate R genes in crops and wild relatives. We asked what they actually recognise, using receptors with experimental functional evidence and an evaluation that holds out whole 30%-identity sequence clusters. Our findings:
 
