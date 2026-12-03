@@ -2,6 +2,8 @@
 ## USER INSTRUCTION: focus on FATAL/MAJOR issues; skip minor/moderate polish; use tokens wisely.
 - C.0: ff-merged claude/hopeful-brahmagupta-3ulxjt (session 14). Parallel line claude/upbeat-allen-bmwqow ("session 8b") had independently finished rf/A10 E3: results BIT-IDENTICAL to ours, so kept our line for all conflicts. Imported 8b's fresh AE review as REVIEW/review_R14.md + issues_R14.csv (ids renamed R10->R14; 3 MAJOR) and its R14-1/2/3 text fixes (headline-negative E3 sentence, conceptual-contribution sentence, hedge on recommendation). 8b's REVIEW/verification_cycle4.* kept for reference only (verified 8b text; not an issues_verified file).
 - render 0 MISSING, check_numbers PASS, style_lint PASS. Figures/docx not rebuilt.
+- Verifier cycle 4b (fresh subagent) -> REVIEW/issues_verified_cycle4b.csv: 21/26 FATAL/MAJOR closed (incl. FATAL V3-1/2/3, R14-1/2/3). Remaining author fixes applied (need re-verify): R11-1 retitled (DECISIONS.md), R00-4 (PRGminer release has no labelled test split), R02-1 (DREM/R-Predictor post-hoc scope statement), V2-6 (Data Availability wording). R10-5/R00-2 human_required (author placeholders).
+- Verifier cosmetic notes (not done, minor): Fig 5 legend overlaps Length row; table4_e3.md prints 'nan'; Discussion:115 PRGminer score result not labelled exploratory.
 ## NEXT: see state.json next_action.
 
 # HANDOFF (updated 2026-12-03, session 14 STOPPED on user request: account limit; continue in new account)

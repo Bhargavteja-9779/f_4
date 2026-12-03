@@ -70,3 +70,4 @@
 - 2026-12-03T13:46Z [resume] session 14: C.0 ff-merged claude/compassionate-tesla-kwwrmo (session 13; contains all branches) into claude/hopeful-brahmagupta-3ulxjt; env f_4 (HF OK); pip OK; verify_state OK.
 - 2026-12-03T14:10Z [stop] session 14 stopped on user request (account limit). Done: partial-R08 fixes (R08-1..5), R06-2 idle-CPU ESM throughput, rf A6 null archived (exact reproduction). User: focus on major issues.
 2026-12-03T18:54:18Z [resume] session 15: merged session 14 + 8b (identical E3 results); imported AE review as R14 + fixes
+2026-12-03T18:58:24Z [J.verify] cycle 4b: 21/26 FATAL/MAJOR closed; retitle (R11-1), R00-4, R02-1, V2-6 fixed in author mode
