@@ -42,11 +42,16 @@ if "--esm-throughput" in sys.argv:
     from rprot import features
     b = sets.load_benchmark(); samp = b.sample(40, random_state=0)
     tp = {}
-    for tag, model in (("esm8m", "facebook/esm2_t6_8M_UR50D"), ("esm35m", "facebook/esm2_t12_35M_UR50D")):
+    MODELS = (("esm8m", "facebook/esm2_t6_8M_UR50D"), ("esm35m", "facebook/esm2_t12_35M_UR50D"),
+              ("esm150m", "facebook/esm2_t30_150M_UR50D"), ("esm650m", "facebook/esm2_t33_650M_UR50D"))
+    from transformers import AutoModel, AutoTokenizer   # pre-load weights so download time is not timed (R06-2)
+    for _, model in MODELS: AutoModel.from_pretrained(model, revision=features.ESM_REVISIONS.get(model)); AutoTokenizer.from_pretrained(model, revision=features.ESM_REVISIONS.get(model))
+    for tag, model in MODELS:
         import shutil; cp = os.path.join(features.CACHE, f"{tag}.npz")
         t0 = time.time(); features.esm_embed(samp.id.tolist(), samp.seq.tolist(), model_name=model, tag=tag + "_timing"); dt = time.time() - t0
         tp[tag] = dict(seconds_for_40=round(dt, 1), seq_per_sec=round(40 / dt, 2))
         for e in glob.glob(os.path.join(features.CACHE, f"{tag}_timing.npz")): os.remove(e)
     T["esm_throughput_cpu"] = tp
+    T["esm_throughput_conditions"] = dict(cpus=os.cpu_count(), omp_threads=os.environ.get("OMP_NUM_THREADS"), note="idle machine, weights pre-downloaded; includes model load from local cache")
     T["esm_note"] = "ESM2 embeddings are computed once per protein; proteome-scale cost = n_proteins / seq_per_sec on CPU (minutes to a few hours for a 40,000-protein proteome), far above PRGminer's seconds."
 os.makedirs("results/audit", exist_ok=True); json.dump(T, open("results/audit/timing.json", "w"), indent=1); print(json.dumps({k: T[k] for k in ("e2_cv_seconds", "prgminer_ms_per_1000_range", "prgminer_model_files_mb")}, indent=1))

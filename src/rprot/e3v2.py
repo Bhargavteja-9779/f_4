@@ -89,7 +89,8 @@ def run(methods=METHODS, n_perm=2000):
                     cp["null"] = null; save_ck(); print(f"E3v2 ckpt {method} {protocol} {len(null)}/{n_perm}", flush=True)
             null = np.array(null, dtype=float); obs0 = aucs[0]
             R[protocol].update(null_mean=float(np.nanmean(null)), null_q95=float(np.nanpercentile(null, 95)), null_q05=float(np.nanpercentile(null, 5)),
-                               p_perm_seed0=float((1 + np.sum(null >= obs0)) / (1 + np.sum(~np.isnan(null)))), n_perm=int(np.sum(~np.isnan(null))))
+                               p_perm_seed0=float((1 + np.sum(null >= obs0)) / (1 + np.sum(~np.isnan(null)))), n_perm=int(np.sum(~np.isnan(null))),
+                               null=[float(v) for v in null])   # R08-5: archive the full null so p-values can be checked
             # robustness of the seed-0 observed AUROC to the cluster composition
             sc0 = preds[0]; cl = s.clu30.values; y = s.y.values
             def fw(mask):
