@@ -1,3 +1,11 @@
+# HANDOFF (updated 2026-12-03, session 11 STOPPED on user request: account limit; continue in new account)
+## STOPPED — restart first (all resume from committed checkpoints; nothing lost)
+- rf_aacdpc E3 A6: cluster30 2000/2000 DONE, random 325/2000. S-A8 dropdom: cluster30 2000/2000 DONE, random 500/2000.
+- A10 ESM2-150M/650M: 150M embeddings cached (data/interim/features/esm150m.npz, committed); 650M embedding was in progress, no ESM E3 results yet. Needs Hugging Face: in a new account create personal env f_4 (hosts: huggingface.co, us.aws.cdn.hf.co, cdn-lfs.huggingface.co, cdn-lfs-us-1.hf.co, rest.uniprot.org, www.ebi.ac.uk, ftp.ebi.ac.uk, zenodo.org, api.crossref.org; setup script: `if [ -d f_4 ]; then (cd f_4 && pip install -q -r requirements.txt); fi`) and move the session onto it.
+- Restart = the 4 commands in the session 8 section (new log names; update Claude-Session trailer in scripts/autocommit_rf.sh). Launch with `(cmd &)` from the shell.
+- R08 reproduction review still to rerun (after E3 finishes). R06-2 Discussion cost sentence pending ESM throughput re-measure on idle CPU.
+- NEXT unchanged (session 8 NEXT below).
+
 # HANDOFF (updated 2026-12-03, session 11, branch claude/admiring-allen-x761aa)
 ## Session 11 status
 - C.0: ff-merged claude/hopeful-brahmagupta-3ulxjt (session 10); hand-merged parallel session 8b (claude/upbeat-allen-bmwqow): ported R09-3/4/6/7, A10 contamination limitation (R07-1), SVM subsample caveat (R07-4/R06-8), cached esm150m.npz. Details in STATE/branches.md. 8b's Discussion cost sentence (R06-2) NOT ported: it used load-contaminated ESM throughput -> re-measure on idle CPU, then add.
