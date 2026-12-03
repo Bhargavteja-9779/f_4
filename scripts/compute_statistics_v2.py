@@ -232,6 +232,10 @@ if "timing" in R:   # R06-1: pre-registered secondary outcomes (inference time, 
     if _et.get("esm35m"):   # hours to embed the largest proteome (soybean, 55,836 proteins) with ESM2-35M on CPU
         _np_max = max(v["n_proteins"] for v in _t.get("prgminer_per_proteome", {}).values()) if _t.get("prgminer_per_proteome") else 55836
         _t["esm35m_hours_largest_proteome"] = _np_max / _et["esm35m"]["seq_per_sec"] / 3600
+    if _et and _t.get("prgminer_per_proteome"):   # R06-2: per-model embedding hours vs PRGminer minutes for the largest proteome
+        _big_sp = max(_t["prgminer_per_proteome"].values(), key=lambda v: v["n_proteins"])
+        _t["largest_proteome_n"] = _big_sp["n_proteins"]; _t["prgminer_minutes_largest_proteome"] = _big_sp["seconds"] / 60
+        _t["esm_hours_largest_proteome"] = {k: _big_sp["n_proteins"] / v["seq_per_sec"] / 3600 for k, v in _et.items()}
 # A10 item 1: larger ESM2 models in E3 (separate Holm family of their own)
 _big = {}
 for _m in ("esm150m_lr", "esm650m_lr"):
