@@ -41,7 +41,7 @@ def e3rows(block, full):
 if "E3" in S:
     t = e3rows(S["E3"], True); t.to_csv("tables/table4_e3.csv", index=False); open("tables/table4_e3.md", "w").write(t.to_markdown(index=False))
 if "E3_dropdom" in S:
-    e3rows(S["E3_dropdom"], False).to_csv("supplementary/tableS5_e3_without_dominant_cluster.csv", index=False)
+    e3rows(S["E3_dropdom"], False).to_csv("supplementary/tableS6_e3_without_dominant_cluster.csv", index=False)
 # Table 5 (E5 crop proteomes)
 if "E5" in S:
     rows = []
@@ -68,14 +68,14 @@ if "E2_boot" in S:
     for t, tb in S["E2_boot"].items():
         for key, a in tb["auroc"].items():
             m, prot = key.split("__"); rows.append(dict(tier=t, method=NAMES.get(m, m), protocol=prot, auroc=round(a["auroc"], 3), ci95=f"{a['ci'][0]:.3f}-{a['ci'][1]:.3f}", n_boot_dropped=a["n_dropped"]))
-    pd.DataFrame(rows).to_csv("supplementary/tableS7_bootstrap.csv", index=False)
+    pd.DataFrame(rows).to_csv("supplementary/tableS4_bootstrap.csv", index=False)
 if "E3_extra" in S:   # Supplementary Table S6: E3 descriptives (subclass rule, per-fold composition, BLAST with masked hits)
     X = S["E3_extra"]; rows = [dict(analysis="subclass rule (LRR-RLP indicator)", detail="", value=round(X["subclass_rule_auroc"], 3))]
     rows += [dict(analysis="BLAST seed-0 cluster-disjoint AUROC, hits masked", detail=k, value=round(v["auroc"], 3)) for k, v in X["blast_masked"].items()]
     rows += [dict(analysis="seed-0 cluster-disjoint fold", detail=f"fold {r['fold']}", value=f"{r['n']} proteins ({r['immune']} immune, {r['developmental']} developmental), {r['clusters']} clusters") for r in X["folds_seed0"]]
     g = X.get("narrow_go")
     if g: rows.append(dict(analysis="BLAST seed-0 cluster-disjoint AUROC, positives limited to GO:0098542", detail=f"{g['n_e3_pos_narrow']} of {g['n_e3_pos']} immune", value=round(g["blast_seed0_auroc_narrow_positives"], 3)))
-    pd.DataFrame(rows).to_csv("supplementary/tableS6_e3_descriptives.csv", index=False)
+    pd.DataFrame(rows).to_csv("supplementary/tableS8_e3_descriptives.csv", index=False)
 # Table 7 (E6 perturbation attribution; amendment A9)
 if "E6" in S:
     e = S["E6"]; lab = {"orig": "Original", "dpc": "Dipeptide-preserving shuffle", "deldom": "Delete architecture domain",
@@ -84,4 +84,13 @@ if "E6" in S:
                  frac_called_R_NLR=round(e["call_R_frac_nlr"][k], 3), mean_probability=round(e["mean_p"][k], 3))
             for k in ["orig", "dpc", "deldom", "delctrl", "aa"]]
     pd.DataFrame(rows).to_csv("tables/table7_perturbation.csv", index=False); open("tables/table7_perturbation.md", "w").write(pd.DataFrame(rows).to_markdown(index=False))
+if "timing" in S:   # Supplementary Table S8: pre-registered secondary outcomes (inference time, parameters) — R06-1
+    T = S["timing"]; NM = {"pfam_rule": "Pfam domain rule", "length_lr": "Length only (LR)", "blast_nn": "BLAST nearest neighbour",
+          "rf_aacdpc": "AAC+DPC random forest", "svm_cksaap": "CKSAAP SVM (prPred-style)", "esm8m_lr": "ESM2-8M + LR", "esm35m_lr": "ESM2-35M + LR"}
+    rows = [dict(method=NM.get(m, m), e2_cv_seconds=round(T["e2_cv_seconds"][m]["cv_seconds_mean"], 1) if m in T.get("e2_cv_seconds", {}) else "",
+                 parameters=T.get("parameters", {}).get(m, "")) for m in NM]
+    pd.DataFrame(rows).to_csv("supplementary/tableS9_timing.csv", index=False)
+    pr = T.get("prgminer_per_proteome", {})
+    rows2 = [dict(proteome=sp, n_proteins=v["n_proteins"], prgminer_seconds=round(v["seconds"], 1), seconds_per_1000=round(v["ms_per_1000"] / 1000, 2)) for sp, v in pr.items()]
+    if rows2: pd.DataFrame(rows2).to_csv("supplementary/tableS9b_prgminer_proteome_time.csv", index=False)
 print("tables written:", sorted(os.listdir("tables")))

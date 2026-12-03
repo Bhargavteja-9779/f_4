@@ -1,0 +1,7 @@
+proteome,n_proteins,prgminer_seconds,seconds_per_1000
+arabidopsis,27329,169.2,6.19
+maize,39312,265.9,6.76
+potato,39026,420.4,10.77
+rice,43608,324.6,7.44
+soybean,55836,447.1,8.01
+tomato,34429,409.0,11.88
