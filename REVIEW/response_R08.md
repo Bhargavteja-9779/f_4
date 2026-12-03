@@ -10,3 +10,9 @@ Author statuses; closure needs the independent verifier. Per standing user instr
 | R00-4 v1 PRGdb 4.0 result dropped; "no sign" overclaims | Results now report the v1 result (38/64, 59%) and why the revision used only never-evaluated PRGdb 5.0 refs; "no sign" restricted to "on these sets" and qualified by the lower recall on PRGdb references (78% / 59% vs 99%). |
 | R02-1 weak reason for not running DREM etc. | Reason replaced by the real barrier: DREM trained weights only on request; R-Predictor and PlantDRPpred not evaluated; statements about released tools rest on PRGminer alone. Running them remains future work (checklist 15). |
 | V2-6 | closed by verifier 4c. |
+
+## Round 2 (after verifier cycle 4d) — author mode
+- R08-8 / R11-1: remaining "minimum/smallest detectable" wording replaced at Methods (iii), Results E3, Discussion and Figure 5 legend by "threshold for significance" with ~50% power at the threshold; abstract now gives the full threshold range; Discussion "current predictors answer only the first" -> "the predictors we tested answer the first, while for the second we found no signal beyond close homology".
+- R00-4: unsupported explanation removed; text now says recall on PRGdb references was lower than the reported accuracy, so we could not confirm the released model performs as published.
+- R02-1: reason for R-Predictor / PlantDRPpred given (identified after all analyses; adding a released tool needs a new amendment; left to future work).
+- R08-7 minor: A11 added to the amendment list in Methods; permutation p available only for rf (full null archived) now disclosed.
