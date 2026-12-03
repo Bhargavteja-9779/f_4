@@ -30,6 +30,11 @@ def sub(m):
     except Exception as e: missing.append(path); return f"[[MISSING {path}]]"
 out = re.sub(r"\{\{([^}]+)\}\}", sub, src)
 out = out.replace("REFERENCES_PLACEHOLDER", open("manuscript/references/references.md").read().strip())
+import glob as _glob, os
+if "FRONTMATTER_COUNTS" in out:   # R09-4: first-page word/figure/table count statement (Introduction..Conclusion)
+    _body = re.sub(r"## (Abstract|References|Figure legends|Tables|Data Availability Statement|Ethics|Author Contributions|Funding|Acknowledgments|Conflict).*?(?=\n## |\Z)", "", out.split("## Introduction", 1)[1].split("## Data Availability Statement")[0], flags=re.S)
+    _nfig = len(_glob.glob("figures/fig*_*.png")); _ntab = len({re.match(r"table(\d+)", os.path.basename(f)).group(1) for f in _glob.glob("tables/table*.csv")})
+    out = out.replace("FRONTMATTER_COUNTS", f"Main-text word count (Introduction to Conclusion): {len(_body.split()):,}. Figures: {_nfig}. Tables: {_ntab}.")
 open("manuscript/manuscript.md", "w").write(out)
 import os as _os
 if _os.path.exists("manuscript/cover_letter.md"):
