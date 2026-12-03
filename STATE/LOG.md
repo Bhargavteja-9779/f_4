@@ -68,3 +68,4 @@
 - 2026-12-03T13:16Z [G.E3] rf_aacdpc E3 A6+S-A8 complete; R10-4 fixed (A10 models excluded from A7 Holm family: 16->12); full chain re-run (0 MISSING, check_numbers/style_lint PASS, docx); rf added to random-CV nominal sentence.
 - 2026-12-03T13:38Z [stop] session 13 stopped on user request (account limit). rf E3 + A10 complete, chain rendered; R08 partial draft committed; no runs pending.
 - 2026-12-03T13:46Z [resume] session 14: C.0 ff-merged claude/compassionate-tesla-kwwrmo (session 13; contains all branches) into claude/hopeful-brahmagupta-3ulxjt; env f_4 (HF OK); pip OK; verify_state OK.
+- 2026-12-03T14:10Z [stop] session 14 stopped on user request (account limit). Done: partial-R08 fixes (R08-1..5), R06-2 idle-CPU ESM throughput, rf A6 null archived (exact reproduction). User: focus on major issues.

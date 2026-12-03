@@ -1,4 +1,15 @@
-# HANDOFF session 14 (branch claude/hopeful-brahmagupta-3ulxjt): resumed from session 13. Doing: R06-2 ESM throughput on idle CPU, then R08 reproduction review.
+# HANDOFF (updated 2026-12-03, session 14 STOPPED on user request: account limit; continue in new account)
+## USER INSTRUCTION: focus on FATAL/MAJOR issues; skip minor/moderate polish.
+## Done in session 14 (branch claude/hopeful-brahmagupta-3ulxjt)
+- C.0: ff-merged claude/compassionate-tesla-kwwrmo (session 13; contained all branches).
+- Partial-R08 issues addressed (author mode, need verifier): R08-1 streamed+resumable downloads, PRGminer cloned even if a file fails; R08-2 README standalone BLAST all-vs-all command; R08-3 run_all --mode full now runs A10 (ESM150/650 E3 A6+S-A8, a10_contamination + ndevfar E3, a10_e6_encoding), leakage_audit, timing; R08-4 Methods/Results now state folds are stratified on permuted labels and the untuned null makes tuned-method p-values anti-conservative (BLAST/length unaffected); R08-5 e3v2 archives full null vectors; README documents shared RNG stream; scripts/archive_e3_nulls.py recovers nulls from committed checkpoints and checks committed summaries.
+- rf_aacdpc A6: null recovered, resumed 1950->2000, summaries reproduced EXACTLY; null archived in results.json. rf dropdom + ESM150/650 not yet archived (rerun scripts/archive_e3_nulls.py; ~10 min for rf dropdom, ESM quick).
+- R06-2: ESM throughput re-measured on idle CPU (8M 5.7, 35M 3.0, 150M 0.66, 650M 0.19 seq/s); Results sentence (soybean proteome: hours vs PRGminer minutes) + Table S8 rows.
+- Chain: stats -> tables -> render (0 MISSING), check_numbers PASS, style_lint PASS. Figures/docx NOT rebuilt this session (run make_figures.py + build_docx.py).
+## NEXT (major-first)
+1. Full R08 reproduction review (fresh subagent; clean clone; README only; quick mode; regeneration diff) -> REVIEW/review_R08.md + issues_R08.csv (partial R08-1..5 already there) -> python scripts/merge_issues.py.
+2. Verifier (fresh subagent) on open/partially_addressed FATAL and MAJOR issues only.
+3. Benchmark gate re-run (H.2). Rebuild figures + docx.
 
 # HANDOFF (updated 2026-12-03, session 13 STOPPED on user request: account limit; continue in new account)
 ## STOPPED

@@ -1,0 +1,8 @@
+{
+ "rf_aacdpc": {
+  "status": "reproduced exactly from committed checkpoint (resumed 1950->2000 random); null archived"
+ },
+ "rf_aacdpc_dropdom": "not finished (stopped at session end; rerun scripts/archive_e3_nulls.py)",
+ "esm150m_lr": "pending",
+ "esm650m_lr": "pending"
+}
