@@ -268,4 +268,19 @@ if os.path.exists("results/audit/a11_inner_cluster.json"):   # amendment A11 (R0
     _a = json.load(open("results/audit/a11_inner_cluster.json"))
     R["A11"] = dict(methods=_a, n_methods=len(_a), n_exceed=int(sum(v["exceeds_q95"] for v in _a.values())),
                     obs_range=[min(v["obs_seed0"] for v in _a.values()), max(v["obs_seed0"] for v in _a.values())])
+# E7 (amendment A12): function-transfer horizon
+import glob as _glob
+_e7 = {}
+for _f in sorted(_glob.glob("results/runs_v2/E7/results_*.json")):
+    _tag = os.path.basename(_f)[len("results_"):-len(".json")]
+    _e7[_tag] = json.load(open(_f))
+if _e7:
+    R["E7"] = _e7
+    # headline from the primary (cov50) whole-sequence run and the strict (anycov) run
+    def _hz(tag, m): return _e7.get(tag, {}).get("horizon", {}).get(m)
+    R["E7_summary"] = dict(
+        n=_e7[list(_e7)[0]]["n"], n_immune=_e7[list(_e7)[0]]["n_immune"], n_clusters=_e7[list(_e7)[0]]["n_clusters30"],
+        blast_horizon_cov50=_hz("cov50", "blast_nn"), blast_horizon_anycov=_hz("anycov", "blast_nn"),
+        esm650_knn_horizon_cov50=_hz("cov50", "esm650m_knn"), esm650_knn_horizon_anycov=_hz("anycov", "esm650m_knn"))
+
 json.dump(R, open("results/statistics_v2.json", "w"), indent=1, default=float); print("written statistics_v2.json; keys:", list(R))
