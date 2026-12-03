@@ -1,3 +1,10 @@
+# HANDOFF (updated 2026-12-03, session 13 STOPPED on user request: account limit; continue in new account)
+## STOPPED
+- Nothing long-running is pending: rf E3 is COMPLETE, A10 COMPLETE, full chain rendered (see Session 13 status below).
+- R08 reproduction review was stopped mid-run; its PARTIAL draft is committed (REVIEW/review_R08.md, issues_R08.csv, marked partial). Rerun R08 to completion (fresh subagent, clean clone, README only, quick mode, regeneration diff), then merge its issues into issues.csv.
+- Then: verifier on open/partial issues; benchmark gate re-run; ESM throughput re-measure on idle CPU (R06-2).
+- Env: use personal env f_4 (HF + data hosts); `pip install -r requirements.txt`; verify_state.
+
 # HANDOFF (updated 2026-12-03, session 13, branch claude/compassionate-tesla-kwwrmo)
 ## Session 13 status
 - Session 9's worker restarted; C.0 merged claude/inspiring-mendel-g323f2 (session 12). Checkpoint resume confirmed deterministic (session-9 nulls = prefix of session 12's).

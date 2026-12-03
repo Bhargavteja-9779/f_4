@@ -26,7 +26,7 @@
   "K.4-draft",
   "G.E3-rf"
  ],
- "next_action": "R08 reproduction review (subagent; CPU now free) -> apply R08; verifier (fresh subagent) on all open/partial incl. R06/R07/R09/R10/A10 (R10-4 fixed: Holm family 12, A10 own family 4); benchmark gate re-run (H.2). e3_extra needs data/interim/v2_allvsall.blastp.tsv (regenerate via blast_prep.v2_allvsall, needs ncbi-blast+) before a full run_all.",
+ "next_action": "Finish R08 reproduction review (partial draft committed; rerun fresh subagent) -> merge issues_R08 into issues.csv and fix; verifier (fresh subagent) on all open/partial issues (R06/R07/R09/R10/A10, R10-4 fixed pending verification); benchmark gate re-run (H.2); R06-2 ESM throughput on idle CPU. e3_extra needs data/interim/v2_allvsall.blastp.tsv (blast_prep.v2_allvsall, ncbi-blast+) before full run_all.",
  "target_journal": "Frontiers in Plant Science (Sec. Plant Bioinformatics)",
  "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
  "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -48,5 +48,5 @@
  "session_seq": 13,
  "working_branch": "claude/compassionate-tesla-kwwrmo",
  "last_commit": null,
- "updated_utc": "2026-12-03T13:16:26+00:00"
+ "updated_utc": "2026-12-03T13:38:31+00:00"
 }
