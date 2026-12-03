@@ -65,3 +65,4 @@
 - 2026-12-03T10:57Z [J.R10] R10-2/R10-3 E3 wording: refit-without-cluster in Abstract, 'adds nothing' -> 'not detected' + MDE; abstract trimmed to 350.
 - 2026-12-03T11:29Z [A10] item 1 DONE: ESM2-150M/650M E3 (A6 + S-A8). Cluster-disjoint 0.730/0.616 (p 0.17/0.70); dropdom 0.554/0.536; only 650M random nominal (p 0.018, Holm-A10 0.07). Results paragraph + Table 4/S6 rows (A10); ESM2-650M embeddings committed.
 - 2026-12-03T11:44Z [resume] session 13 (worker of session 9 restarted): merged claude/inspiring-mendel-g323f2 (session 12) into claude/compassionate-tesla-kwwrmo; rf checkpoints taken from session 12 (session-9 cluster30 nulls identical prefix -> deterministic resume confirmed).
+- 2026-12-03T13:16Z [G.E3] rf_aacdpc E3 A6+S-A8 complete; R10-4 fixed (A10 models excluded from A7 Holm family: 16->12); full chain re-run (0 MISSING, check_numbers/style_lint PASS, docx); rf added to random-CV nominal sentence.
