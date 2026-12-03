@@ -22,6 +22,7 @@ def fmt(v, f):
     if f == "ci1s": lo, hi = (v[-2] / 1000, v[-1] / 1000); return f"{lo:.1f}–{hi:.1f}"   # ms -> s (R06-1 timing)
     if f == "ci2": lo, hi = (v[-2], v[-1]); return f"≈{lo:.2f}" if f"{lo:.2f}" == f"{hi:.2f}" else f"{lo:.2f}–{hi:.2f}"
     if f == "pt3": return f"{v[0]:.3f}"
+    if f == "pt2lo": return f"{v[0]:.2f}"   # lower end of a range (R10-3 abstract)
     if f == "p": return "<0.001" if v < 0.001 else f"{v:.3f}"
     return str(v)
 src = open("manuscript/manuscript_src.md").read(); missing = []
