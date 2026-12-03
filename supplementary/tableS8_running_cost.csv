@@ -1,0 +1,16 @@
+item,measure,value,parameters
+Pfam architecture rule,"cluster-disjoint 5-fold CV of the benchmark, s (mean of 10 seeds)",0.8,0 (untrained domain rule)
+Length only (LR),"cluster-disjoint 5-fold CV of the benchmark, s (mean of 10 seeds)",1.1,2 (logistic on log length)
+BLAST nearest neighbour,"cluster-disjoint 5-fold CV of the benchmark, s (mean of 10 seeds)",1.5,0 (nearest-neighbour bitscore)
+AAC+DPC random forest,"cluster-disjoint 5-fold CV of the benchmark, s (mean of 10 seeds)",308.1,500 trees on 800 composition features
+CKSAAP SVM (prPred-style),"cluster-disjoint 5-fold CV of the benchmark, s (mean of 10 seeds)",64.5,"RBF SVM, support vectors on 9,600 CKSAAP features"
+ESM2-8M + LR,"cluster-disjoint 5-fold CV of the benchmark, s (mean of 10 seeds); embeddings precomputed, not included",58.1,"7,500,000 (frozen ESM2 encoder) + logistic head"
+ESM2-35M + LR,"cluster-disjoint 5-fold CV of the benchmark, s (mean of 10 seeds); embeddings precomputed, not included",40.6,"34,000,000 (frozen ESM2 encoder) + logistic head"
+PRGminer (released),"arabidopsis proteome, 27,329 proteins: s per 1,000 proteins",6.2,
+PRGminer (released),"maize proteome, 39,312 proteins: s per 1,000 proteins",6.8,
+PRGminer (released),"potato proteome, 39,026 proteins: s per 1,000 proteins",10.8,
+PRGminer (released),"rice proteome, 43,608 proteins: s per 1,000 proteins",7.4,
+PRGminer (released),"soybean proteome, 55,836 proteins: s per 1,000 proteins",8.0,
+PRGminer (released),"tomato proteome, 34,429 proteins: s per 1,000 proteins",11.9,
+ESM2-150M + LR,parameters only,,"148,000,000 (frozen ESM2 encoder) + logistic head"
+ESM2-650M + LR,parameters only,,"650,000,000 (frozen ESM2 encoder) + logistic head"

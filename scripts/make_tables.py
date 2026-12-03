@@ -84,4 +84,14 @@ if "E6" in S:
                  frac_called_R_NLR=round(e["call_R_frac_nlr"][k], 3), mean_probability=round(e["mean_p"][k], 3))
             for k in ["orig", "dpc", "deldom", "delctrl", "aa"]]
     pd.DataFrame(rows).to_csv("tables/table7_perturbation.csv", index=False); open("tables/table7_perturbation.md", "w").write(pd.DataFrame(rows).to_markdown(index=False))
+# Supplementary Table S8 (R06-1): pre-registered running-cost outcomes (scripts/timing.py -> results/audit/timing.json)
+if "timing" in S:
+    T = S["timing"]; rows = []
+    for m, v in T.get("e2_cv_seconds", {}).items():
+        rows.append(dict(item=NAMES.get(m, m), measure="cluster-disjoint 5-fold CV of the benchmark, s (mean of %d seeds)" % v["n_seeds"] + ("; embeddings precomputed, not included" if m.startswith("esm") else ""), value=round(v["cv_seconds_mean"], 1), parameters=T.get("parameters", {}).get(m, "")))
+    for sp, v in T.get("prgminer_per_proteome", {}).items():
+        rows.append(dict(item="PRGminer (released)", measure=f"{sp} proteome, {v['n_proteins']:,} proteins: s per 1,000 proteins", value=round(v["ms_per_1000"] / 1000, 1), parameters=""))
+    for m in ("esm150m_lr", "esm650m_lr"):
+        if m in T.get("parameters", {}): rows.append(dict(item=NAMES.get(m, m), measure="parameters only", value="", parameters=T["parameters"][m]))
+    pd.DataFrame(rows).to_csv("supplementary/tableS8_running_cost.csv", index=False)
 print("tables written:", sorted(os.listdir("tables")))
