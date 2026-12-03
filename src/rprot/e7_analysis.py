@@ -36,9 +36,11 @@ def scores(s, ID, BIT, E, cap):
     for i in range(n):
         allowed = ID[i] < cap; allowed[i] = False
         bi = BIT[i] * allowed
-        S["blast_nn"][i] = (bi[y == 1].max() if (y == 1).any() else 0) - (bi[y == 0].max() if (y == 0).any() else 0)
+        amask = allowed & (y == 1); dmask = allowed & (y == 0)
+        S["blast_nn"][i] = (bi[amask].max() if amask.any() else 0) - (bi[dmask].max() if dmask.any() else 0)
         tr = allowed
-        lr = LogisticRegression(C=1.0, class_weight="balanced", max_iter=2000).fit(L[tr, None], y[tr]); S["length"][i] = lr.decision_function(L[[i], None])[0]
+        if len(np.unique(y[tr])) == 2:
+            lr = LogisticRegression(C=1.0, class_weight="balanced", max_iter=2000).fit(L[tr, None], y[tr]); S["length"][i] = lr.decision_function(L[[i], None])[0]
         for t in E:
             S[f"{t}_knn"][i] = knn(SIM[t][i], allowed, y)
             if len(np.unique(y[tr])) == 2:
