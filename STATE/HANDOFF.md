@@ -1,3 +1,9 @@
+# HANDOFF (updated 2026-12-03, session 16, branch claude/inspiring-mendel-g323f2)
+## USER INSTRUCTION (standing): focus on FATAL/MAJOR issues; skip minor/moderate polish; use tokens wisely.
+- C.0: merged claude/admiring-allen-x761aa (session 15; contains all branches). Tree = session 15. pip OK, verify_state OK.
+- RUNNING: one subagent doing (A) full R08 reproduction review in a clean clone -> REVIEW/review_R08.md + issues_R08.csv (R08-6+), and (B) verifier on R11-1, R00-4, R02-1, V2-6 -> REVIEW/issues_verified_cycle4c.csv. If the session dies before it writes output, rerun it with the same brief (see session 15 STOPPED note below).
+- Then: python scripts/merge_issues.py; fix any new FATAL/MAJOR; benchmark gate re-run (H.2); rebuild figures + docx if text changes.
+
 # HANDOFF (updated 2026-12-03, session 15 STOPPED on user request: account limit; continue in new account)
 ## STOPPED — nothing long-running pending; nothing lost
 - The R08 full reproduction review + re-verify agent (Part B: R11-1 retitle, R00-4, R02-1, V2-6 -> REVIEW/issues_verified_cycle4c.csv) was stopped before writing output. Rerun it (brief: clean local clone of this branch, README only, quick mode, regeneration-chain diff; new issues R08-6+; then verify the 4 fixes). Then merge_issues.py, fix FATAL/MAJOR, benchmark gate (H.2).
