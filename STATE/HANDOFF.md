@@ -1,3 +1,9 @@
+# HANDOFF (updated 2026-12-03, session 15, branch claude/admiring-allen-x761aa)
+## USER INSTRUCTION: focus on FATAL/MAJOR issues; skip minor/moderate polish; use tokens wisely.
+- C.0: ff-merged claude/hopeful-brahmagupta-3ulxjt (session 14). Parallel line claude/upbeat-allen-bmwqow ("session 8b") had independently finished rf/A10 E3: results BIT-IDENTICAL to ours, so kept our line for all conflicts. Imported 8b's fresh AE review as REVIEW/review_R14.md + issues_R14.csv (ids renamed R10->R14; 3 MAJOR) and its R14-1/2/3 text fixes (headline-negative E3 sentence, conceptual-contribution sentence, hedge on recommendation). 8b's REVIEW/verification_cycle4.* kept for reference only (verified 8b text; not an issues_verified file).
+- render 0 MISSING, check_numbers PASS, style_lint PASS. Figures/docx not rebuilt.
+## NEXT: see state.json next_action.
+
 # HANDOFF (updated 2026-12-03, session 14 STOPPED on user request: account limit; continue in new account)
 ## USER INSTRUCTION: focus on FATAL/MAJOR issues; skip minor/moderate polish.
 ## Done in session 14 (branch claude/hopeful-brahmagupta-3ulxjt)
