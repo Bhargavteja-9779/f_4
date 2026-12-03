@@ -145,6 +145,8 @@ if E5:
         R["E5"][f"frac_dev_id{T}_crop_range"] = [min(vals), max(vals)]
     vals = [E5[k]["surface"]["frac_dev"] for k in crops if E5[k]["surface"]["frac_dev"] is not None] or [0.0]
     R["E5"]["surface_frac_dev_crop_range"] = [min(vals), max(vals)]
+    vals = [E5[k]["id40"]["frac_with_homolog"] for k in crops]   # R10-10: share of calls that have any >=40% characterised homolog
+    R["E5"]["frac_with_homolog_id40_crop_range"] = [min(vals), max(vals)]
     vals = [E5[k]["surface_score_auroc_imm_vs_dev"] for k in E5 if E5[k]["surface_score_auroc_imm_vs_dev"] is not None] or [0.0]
     R["E5"]["score_auroc_range"] = [min(vals), max(vals)]
     R["E5"]["n_called_total_crops"] = int(sum(E5[k]["n_called"] for k in crops))
