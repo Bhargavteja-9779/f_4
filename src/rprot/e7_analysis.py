@@ -29,7 +29,7 @@ def knn(sim_row, allowed, y, k=5):
 def scores(s, ID, BIT, E, cap):
     n = len(s); y = s.y.values; arch = s.arch.values; L = np.log(s.seq.str.len().values)
     S = {}
-    Z = {t: e / np.linalg.norm(e, axis=1, keepdims=True) for t, e in E.items()}
+    Z = {t: e / np.maximum(np.linalg.norm(e, axis=1, keepdims=True), 1e-9) for t, e in E.items()}
     SIM = {t: z @ z.T for t, z in Z.items()}
     for name in ["blast_nn", "length", "nonrd"] + [f"{t}_knn" for t in E] + [f"{t}_lr" for t in E]: S[name] = np.zeros(n)
     nr = np.array([e7.nonrd(q) for q in s.seq]); S["nonrd"] = np.nan_to_num(nr, nan=0.5)
@@ -81,7 +81,15 @@ if __name__ == "__main__":
     idmode = sys.argv[1] if len(sys.argv) > 1 else "cov50"
     s = e7.receptor_set(); z = np.load(os.path.join(OUT, "identity.npz"), allow_pickle=True); BIT = z["BIT"]
     ID = z["ID"] if idmode == "cov50" else anycov_identity(s)
-    E = {t: e7.embeddings(s, t) for t in e7.ESM if os.path.exists(os.path.join(sets.ROOT, "data", "interim", "features", f"e7_{t}.npz"))}
+    FEAT = os.path.join(sets.ROOT, "data", "interim", "features")
+    E = {t: e7.embeddings(s, t) for t in e7.ESM if os.path.exists(os.path.join(FEAT, f"e7_{t}.npz"))}
+    for t in ("esm35m", "esm650m"):   # A12 addendum: domain-resolved embeddings
+        if os.path.exists(os.path.join(FEAT, f"e7seg_{t}.npz")):
+            try:
+                Ee, Ek, has = e7.segment_embeddings(s, t)
+                E[f"ecto{t[3:]}"] = Ee; E[f"kin{t[3:]}"] = Ek
+            except KeyError: pass   # segments not fully cached yet
+    if os.environ.get("E7_ONLY"): E = {k: v for k, v in E.items() if k in os.environ["E7_ONLY"].split(",")}
     y, arch, clu = s.y.values, s.arch.values, s.clu30.values
     res = {"n": int(len(s)), "n_immune": int(y.sum()), "n_clusters30": int(len(np.unique(clu))), "idmode": idmode, "esm": list(E), "methods": {}}
     allsc = {}
@@ -96,6 +104,6 @@ if __name__ == "__main__":
         print(cap, {m: round(res["methods"][m][str(cap)]["strat_auc"], 3) for m in S}, flush=True)
     res["horizon"] = {m: horizon(res["methods"], m) for m in res["methods"]}
     res["max_identity_to_any"] = {"median": float(np.median(ID.max(1))), "frac_lt30": float((ID.max(1) < 30).mean())}
-    json.dump(res, open(os.path.join(OUT, f"results_{idmode}.json"), "w"), indent=1)
-    pd.DataFrame({f"{m}@{c}": v for (m, c), v in allsc.items()}).assign(id=s.id.values, y=y, arch=arch).to_csv(os.path.join(OUT, f"scores_{idmode}.csv.gz"), index=False)
+    tag = os.environ.get("E7_TAG", ""); json.dump(res, open(os.path.join(OUT, f"results_{idmode}{tag}.json"), "w"), indent=1)
+    pd.DataFrame({f"{m}@{c}": v for (m, c), v in allsc.items()}).assign(id=s.id.values, y=y, arch=arch).to_csv(os.path.join(OUT, f"scores_{idmode}{tag}.csv.gz"), index=False)
     print("horizons", res["horizon"])
