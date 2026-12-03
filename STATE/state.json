@@ -1,6 +1,6 @@
 {
  "phase": "P_novelty3",
- "step": "E7",
+ "step": "E7_written",
  "status": "in_progress",
  "completed_steps": [
   "C.1",
@@ -28,7 +28,7 @@
   "J.R08-R14",
   "E.6.4-v3"
  ],
- "next_action": "USER (session 17): stop reviews; improve novelty with new experiments using full CPU; get strong results, THEN write. Running E7 (A12 function-transfer horizon): ESM2 embeddings -> python -m rprot.e7_analysis cov50 / anycov; domain-resolved (ecto/kinase) embeddings via python -m rprot.e7 seg_esm35m seg_esm650m, then segment analysis.",
+ "next_action": "E7 (A12) done and written (Fig9, Results 'How far immune function transfers', Methods, abstract, Discussion). OPTIONAL next: supplementary horizon table; regenerate PDF (soffice); re-score benchmark gate with E7; author placeholders remain (AUTHOR_VERIFICATION_CHECKLIST.md). Headline E7: transfer horizon ~40-50% identity for all methods; ESM2-650M reaches 40% vs BLAST 50% under strict identity.",
  "target_journal": "Frontiers in Plant Science (Sec. Plant Bioinformatics)",
  "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
  "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -50,5 +50,5 @@
  "session_seq": 17,
  "working_branch": "claude/compassionate-tesla-kwwrmo",
  "last_commit": null,
- "updated_utc": "2026-12-03T22:19:07+00:00"
+ "updated_utc": "2026-12-03T23:06:19+00:00"
 }

@@ -70,3 +70,8 @@
 - New title: "Plant resistance-protein predictors track receptor architecture: a homology-controlled benchmark with developmental receptor decoys".
 - Why: the session-15 title asserted a negative ("not immune function") that the within-architecture test cannot establish (absence of evidence) and generalised beyond the tools tested. Kept its benchmark-centred framing (R11-1/R14-3).
 - Alternatives: keep session-15 title (rejected, R08-8); PRGminer-only title (rejected earlier by verifier 4b).
+
+## 2026-12-03 (session 17) — novelty iteration 3: E7 function-transfer horizon (amendment A12)
+- User directed: stop reviews, improve novelty with new experiments, get strong results first, then write.
+- Chose a POSITIVE, quantitative experiment that extends the paper's negative thesis: measure how far immune-vs-developmental function transfers as sequence identity falls, and whether ESM2 (to 650M) beats homology. Pre-registered A12 before running; addendum (domain-resolved embeddings, strict identity) added before that sub-analysis.
+- Result: transfer horizon ~40-50% identity for ALL methods (architecture-stratified AUROC, 2000x cluster bootstrap). ESM2-650M whole-sequence transfers one identity step further than BLAST (40% vs 50%) ONLY under the strict ('anycov') identity definition; domain-resolved embeddings did not help. Honest, modest positive + a clean quantitative limit. Alternative considered (train a new bigger-labelled-set predictor to claim a win) rejected: not supported by data and would be the very overclaim the paper criticises.
