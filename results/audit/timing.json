@@ -76,5 +76,16 @@
   "esm150m_lr": "148,000,000 (frozen ESM2 encoder) + logistic head",
   "esm650m_lr": "650,000,000 (frozen ESM2 encoder) + logistic head"
  },
- "prgminer_model_files_mb": {}
+ "prgminer_model_files_mb": {},
+ "esm_throughput_cpu": {
+  "esm8m": {
+   "seconds_for_40": 51.4,
+   "seq_per_sec": 0.78
+  },
+  "esm35m": {
+   "seconds_for_40": 19.0,
+   "seq_per_sec": 2.1
+  }
+ },
+ "esm_note": "ESM2 embeddings are computed once per protein; proteome-scale cost = n_proteins / seq_per_sec on CPU (minutes to a few hours for a 40,000-protein proteome), far above PRGminer's seconds."
 }
