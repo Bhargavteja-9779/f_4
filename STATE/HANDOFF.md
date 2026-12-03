@@ -1,3 +1,7 @@
+# HANDOFF (2026-12-03, session 16 ENDED on user request: account limit; continue in new account)
+- Branch: claude/inspiring-mendel-g323f2 (contains all other branches). Nothing running; nothing pending except HUMAN items (see milestone below).
+- New session: run C.0 as usual; if the user supplies AUTHOR_2 name/CRediT/e-mail, cover-letter date, suggested reviewers or AI model versions, insert them in manuscript/manuscript_src.md + cover_letter.md, then render_manuscript -> check_numbers -> style_lint -> build_docx -> soffice PDF.
+
 # HANDOFF (updated 2026-12-03, session 16, branch claude/inspiring-mendel-g323f2) — MILESTONE
 ## All FATAL and MAJOR review issues closed by independent verifiers (cycles 4c-4e). Benchmark gate v3 PASSED (fresh scorer, 39/55).
 - Remaining before submission = HUMAN items only (AUTHOR_VERIFICATION_CHECKLIST.md): AUTHOR_2 name, CRediT roles, corresponding e-mail; cover-letter date; suggested reviewers; exact AI model versions (item 19); PRGdb reuse terms.

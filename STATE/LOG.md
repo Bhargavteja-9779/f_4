@@ -79,3 +79,4 @@
 - 2026-12-03T20:40Z [J.3b] verifier 4d merged (R08-6, R08-7 closed); remaining wording for R08-8, R11-1, R00-4, R02-1 fixed; docx+PDF rebuilt.
 - 2026-12-03T20:41Z [E.6.4] benchmark gate v3 (fresh subagent scorer): 39/55 vs ref mean 28.25; cond1 PASS, cond2 PASS, cond3 PASS after fixing benchmark_compare.py string match ('Not redundant' was read as FAIL). Weakest: reproducibility 2 (= ref median; code on request), baselines 3. GATE PASSED.
 - 2026-12-03T20:42Z [J.3b] verifier cycle 4e: R08-8, R11-1, R00-4, R02-1 closed. Open FATAL/MAJOR = 0 (except human_required R00-2, R10-5). Milestone recorded in HANDOFF.
+- 2026-12-03T21:38Z [stop] session 16 ended on user request (account limit); all work committed.
