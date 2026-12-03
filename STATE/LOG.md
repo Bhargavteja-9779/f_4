@@ -60,3 +60,4 @@
 2026-12-03T10:34:28Z [env] created personal env f_4 (HF reachable); restarted rf A6/S-A8 random protocol + A10 ESM E3 + autocommit
 2026-12-03T10:40:13Z [handoff] session 11 stopped on user request (account limit); rf random 325/2000 (A6), 500/2000 (S-A8) checkpointed
 - 2026-12-03T10:46Z [resume] session 12: C.0 ff-merged claude/admiring-allen-x761aa (session 11) into claude/inspiring-mendel-g323f2; env f_4 (HF OK); pip OK; verify_state OK. Restarted rf A6/S-A8 random protocol, A10 ESM E3, autocommit.
+- 2026-12-03T10:52Z [J.R10] AE review R10 done (Reject for Plant Breeding / transfer Plant Bioinformatics, Major); 13 issues merged; R10-8 fixed; R10-1 traced to stale state.json section (fixed); response_R10.md with plan.

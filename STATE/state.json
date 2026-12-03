@@ -26,7 +26,7 @@
   "K.4-draft"
  ],
  "next_action": "Restart (resume from checkpoints): rf_aacdpc E3 A6 (random 325/2000) + S-A8 dropdom (random 500/2000); A10 ESM2-150M/650M E3 (150M cached; needs env f_4 for HF). Then stats chain -> ESM2-150M/650M text -> render -> docx; R08, R10, verifier, benchmark gate.",
- "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
+ "target_journal": "Frontiers in Plant Science (Sec. Plant Bioinformatics)",
  "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
  "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
  "datasets": [
