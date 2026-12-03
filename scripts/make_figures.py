@@ -117,4 +117,30 @@ if os.path.exists("results/runs_v2/E6/predictions.csv.gz"):
     ax.set_ylabel("Change in released R-probability\n(perturbed \u2212 original)")
     ax.set_title("Released PRGminer call versus input perturbation", fontsize=8)
     fig.tight_layout(); save(fig, "fig8_perturbation")
+# Fig 9 E7 function-transfer horizon
+if "E7" in S:
+    caps = [100, 90, 80, 70, 60, 50, 40, 35, 30, 25, 20]
+    panels = [("cov50", "Identity defined by aligned region (>=50% coverage)"),
+              ("anycov", "Identity defined by any homologous region (strict)")]
+    methplot = [("blast_nn", "BLAST homology", OI[3], "-"),
+                ("esm650m_knn", "ESM2-650M (kNN)", OI[0], "-"),
+                ("esm35m_knn", "ESM2-35M (kNN)", OI[5], "--"),
+                ("nonrd", "non-RD kinase motif", OI[2], ":")]
+    fig, axes = plt.subplots(1, 2, figsize=(7.1, 3.2), sharey=True)
+    for ax, (tag, sub) in zip(axes, panels):
+        E = S["E7"].get(tag, {}).get("methods", {})
+        for m, lab, col, ls in methplot:
+            if m not in E: continue
+            xs = [c for c in caps if str(c) in E[m]]
+            ys = [E[m][str(c)]["strat_auc"] for c in xs]
+            lo = [E[m][str(c)]["lo"] for c in xs]; hi = [E[m][str(c)]["hi"] for c in xs]
+            ax.plot(xs, ys, ls, color=col, lw=1.3, label=lab, marker="o", ms=2.5)
+            if m in ("blast_nn", "esm650m_knn"): ax.fill_between(xs, lo, hi, color=col, alpha=0.12, lw=0)
+        ax.axhline(0.5, color="0.4", lw=0.8, ls=":")
+        ax.set_xlim(102, 18); ax.invert_xaxis()
+        ax.set_xlabel("Maximum reference identity allowed (%)"); ax.set_title(sub, fontsize=6.8)
+    axes[0].set_ylabel("Architecture-stratified AUROC\n(immune vs developmental)")
+    axes[0].legend(fontsize=5.8, frameon=False, loc="lower left")
+    fig.suptitle("Function-transfer horizon: immune vs developmental receptors", fontsize=8.5)
+    fig.tight_layout(); save(fig, "fig9_horizon")
 print(sorted(os.listdir("figures")))
