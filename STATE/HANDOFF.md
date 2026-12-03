@@ -2,7 +2,8 @@
 ## Session 12 status
 - C.0: ff-merged claude/admiring-allen-x761aa (session 11; contains all branches). Already on env f_4 (HF OK). pip OK, verify_state OK.
 - RUNNING (logs/*_s12.log; restart = the 4 commands in the session 8 section, all resume): rf_aacdpc E3 A6 + S-A8 (random protocol), run_a10_esm.sh (ESM2-650M embedding then ESM2-150M/650M E3), autocommit_rf.sh (trailer = session 12).
-- RUNNING: R10 Associate Editor review (subagent) -> REVIEW/review_R10.md + issues_R10.csv. If no output, rerun (read-only, can run while E3 runs).
+- DONE: R10 Associate Editor review (Reject for Plant Breeding / Major in Plant Bioinformatics; 13 issues merged). Author fixes: R10-2/3 (E3 claims -> detection limits, refit-without-cluster in Abstract), R10-7 (E6 framing), R10-8 (two Arabidopsis proteomes explained), R10-10 (8-20% homolog base rate), R10-13 (Crossref check), R10-1 (section already Plant Bioinformatics; state.json fixed), R10-11 -> human checklist item 19. See REVIEW/response_R10.md. Open: R10-4 (recheck Holm family = 12 after rf), R10-6 wording check, R10-5 human placeholders.
+- rf runs at ~30 s/perm while the ESM2-650M embedding competes for CPU; faster afterwards.
 - When esm650m.npz exists: force-add it (`git add -f data/interim/features/esm650m.npz`) so it survives a session end, as session 8b did for esm150m.
 - NEXT unchanged (session 8 NEXT below); R08 after E3 finishes (CPU).
 
