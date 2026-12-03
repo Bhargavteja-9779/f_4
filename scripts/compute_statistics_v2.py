@@ -91,7 +91,10 @@ for t in T:
 # ---------------- E3 v2
 if os.path.exists("results/runs_v2/E3/subset.json"):
     R["E3"] = dict(subset=json.load(open("results/runs_v2/E3/subset.json")), methods={})
-    for f in glob.glob("results/runs_v2/E3/*/results.json"): R["E3"]["methods"][f.split("/")[-2]] = json.load(open(f))
+    for f in glob.glob("results/runs_v2/E3/*/results.json"):
+        _m = f.split("/")[-2]
+        if _m in ("esm150m_lr", "esm650m_lr"): continue   # A10: separate Holm family (E3_big)
+        R["E3"]["methods"][_m] = json.load(open(f))
     # amendment A7: one Holm family over every E3 test run (methods x protocols)
     pv = {(m, pr): v[pr]["p_perm_seed0"] for m, v in R["E3"]["methods"].items() for pr in ("cluster30", "random") if pr in v}
     adj = stats.holm(pv) if pv else {}
@@ -108,7 +111,10 @@ if os.path.exists("results/runs_v2/E3/subset.json"):
 # ---------------- S-A8: refit without the dominant cluster (sensitivity)
 if os.path.exists("results/runs_v2/E3/subset_dropdom.json"):
     D = dict(subset=json.load(open("results/runs_v2/E3/subset_dropdom.json")), methods={})
-    for f in glob.glob("results/runs_v2/E3/*/results_dropdom.json"): D["methods"][f.split("/")[-2]] = json.load(open(f))
+    for f in glob.glob("results/runs_v2/E3/*/results_dropdom.json"):
+        _m = f.split("/")[-2]
+        if _m in ("esm150m_lr", "esm650m_lr"): continue   # A10 separate family
+        D["methods"][_m] = json.load(open(f))
     pv = {(m, pr): v[pr]["p_perm_seed0"] for m, v in D["methods"].items() for pr in ("cluster30", "random") if pr in v}
     for (m, pr), a in (stats.holm(pv) if pv else {}).items(): D["methods"][m][pr]["p_perm_holm"] = a
     D["holm_family_size"] = len(pv); R["E3_dropdom"] = D
