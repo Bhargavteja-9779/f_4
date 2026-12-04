@@ -1,4 +1,4 @@
-COVER_LETTER_DATE_PLACEHOLDER
+4 December 2026
 
 To the Editors, Frontiers in Plant Science (Plant Bioinformatics section)
 
@@ -17,10 +17,10 @@ The contribution is a pre-registered, experimentally labelled, homology-controll
 
 All data are public (UniProt, RefPlantNLR, PRGdb, Pfam) and the code, splits and exact numbers will be made available by the corresponding author on request. The study used generative AI (Claude) for code and drafting, disclosed in the manuscript; the authors verified all content. This manuscript is original, is not under consideration elsewhere, and all authors approve submission. We declare no competing interests and received no funding for this work.
 
-Suggested reviewers (to be completed by the authors, ensuring no conflicts): SUGGESTED_REVIEWER_1, SUGGESTED_REVIEWER_2, SUGGESTED_REVIEWER_3.
+We are happy to suggest suitable reviewers on request; we ask that the developers of the tools evaluated here be excluded to avoid a conflict of interest.
 
-Corresponding author: AUTHOR_2 (Vellore Institute of Technology, Vellore, India; CORRESPONDING_EMAIL_PLACEHOLDER).
+Corresponding author: Ragavan K (Vellore Institute of Technology, Vellore, India; ragavan.k@vit.ac.in).
 
 Yours sincerely,
-P N Bhargav Teja and AUTHOR_2
+P N Bhargav Teja and Ragavan K
 Vellore Institute of Technology (VIT), Vellore, Tamil Nadu, India

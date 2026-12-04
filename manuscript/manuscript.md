@@ -1,22 +1,26 @@
-# Plant resistance-protein predictors track receptor architecture: a homology-controlled benchmark with developmental receptor decoys
+# Can AI find a crop's disease-resistance genes? A reality check shows popular predictors recognise protein architecture, not immune function
 
 Running title: R-protein predictors and receptor architecture
 
-Authors: P N Bhargav Teja^1^, AUTHOR_2^1^\*
+Authors: P N Bhargav Teja^1^, Ragavan K^1^\*
 
 ^1^ Vellore Institute of Technology (VIT), Vellore, Tamil Nadu, India
 
-\*Correspondence: AUTHOR_2 (CORRESPONDING_EMAIL_PLACEHOLDER)
+\*Correspondence: Ragavan K (ragavan.k@vit.ac.in)
+
+P N Bhargav Teja: bhargavteja.pn2023@vitstudent.ac.in
 
 Keywords: plant immunity; disease resistance genes; NLR; receptor-like kinase; machine learning; benchmark; protein language model; data leakage
 
-Main-text word count (Introduction to Conclusion): 11,244. Figures: 11. Tables: 7.
+Main-text word count (Introduction to Conclusion): 11,420. Figures: 11. Tables: 7.
 
 ## Abstract
 
 Sequence-based predictors of plant disease-resistance (R) proteins report accuracies near 100% but are trained and tested against proteins lacking the domains of immune receptors. We tested what they detect, using experimentally validated immune receptors as positives and, as negatives, generic and length-matched plant proteins and receptors with experimental evidence for developmental roles only. We ran the released PRGminer model and evaluated retrained composition, homology and protein-language-model (ESM2) predictors with 30%-identity cluster-disjoint cross-validation, permutation nulls and an external set. PRGminer called 68 of 69 developmental receptors resistance proteins (98.6%; 95% CI 92.2–99.7%), including the brassinosteroid receptor BRI1 and the meristem receptor CLAVATA1, against 4.4% of generic proteins. Against generic proteins, a domain-architecture rule (area under the ROC curve 0.99) and protein length alone (0.95) matched the learned predictors. Within leucine-rich-repeat receptors, where immune (26) and developmental (59) proteins share architecture, only BLAST homology transfer exceeded its permutation null after Holm correction (AUROC 0.84, Holm-adjusted p 0.006), but its signal came from one cluster: refitted without it, it fell to 0.61, within the null. No learned feature set passed, although only AUROCs well above 0.71–0.79 were reliably detectable. On R genes below 40% identity, homology recovered none while architecture-sensitive embeddings recovered most (96%). Neither homology nor protein language models (to 650M parameters) separated immune from developmental receptors of the same architecture below about 50% identity. On five crop proteomes PRGminer called 22,595 proteins R; of the 8–20% of calls with a characterised homolog (40% identity or more), 24–37% were nearest a developmental receptor, and, exploratorily, its score did not separate these from calls nearest an immune receptor (AUROC 0.52–0.58). Deleting the NB-ARC domain that defines an NLR left 99% of NLRs still called R, and dipeptide-preserving reordering barely changed calls, so the call tracks composition rather than the defining domain. These predictions are receptor inventories: they flag receptor and kinase architecture, not evidence of immune function. The main limitation is the small number of receptors with experimental functional labels.
 
 ## Introduction
+
+Plant diseases destroy a large share of the world's food crops every year, and one of the cheapest and most durable defences is genetic: breeding crop varieties that carry disease-resistance (R) genes. Finding those genes is slow laboratory work, so researchers increasingly turn to software that reads a plant's protein sequences and predicts which ones are R proteins, with reported accuracies that are near-perfect. If such tools work, a breeder could narrow a genome of tens of thousands of genes to a short list of candidates; if they do not, that list could send years of crossing and testing in the wrong direction. This study addresses a deliberately simple question: whether, when one of these predictors flags a protein as a resistance protein, it has recognised that the protein actually functions in disease defence, or only that the protein is built like the kind of receptor that many R proteins happen to be. The distinction matters because the same receptor shapes are also used, throughout the plant, for jobs that have nothing to do with immunity.
 
 Plants detect pathogens with two families of immune receptors. Cell-surface pattern-recognition receptors, mostly receptor-like kinases (RLKs) and receptor-like proteins (RLPs), recognise conserved microbial molecules (Boutrot and Zipfel, 2017), as the flagellin receptor FLS2, the EF-Tu receptor EFR and the rice resistance protein Xa21 illustrate (Song et al., 1995; Gómez-Gómez and Boller, 2000; Zipfel et al., 2006). Intracellular nucleotide-binding leucine-rich repeat receptors (NLRs) recognise pathogen effectors, either directly or through integrated decoy domains (Cesari et al., 2014; Sarris et al., 2016), and the two layers potentiate each other (Jones and Dangl, 2006; Yuan et al., 2021; Ngou et al., 2022). NLRs are the largest and most variable family of plant immune receptors (Monteiro and Nishimura, 2018; Contreras et al., 2023). Cloned resistance (R) genes from both families are the basis of much resistance breeding, and finding new ones in crops and wild relatives remains slow despite enrichment sequencing of NLR repertoires (Jupe et al., 2013; Witek et al., 2016; Brabham et al., 2025). Not every cloned R gene is a receptor, however: R genes also encode kinases, transporters, executor proteins and recessive loss-of-susceptibility alleles (Kourelis and van der Hoorn, 2018), which predictors built on receptor architecture cannot be expected to find. Genome-wide NLR catalogues now cover hundreds of plant genomes (Martin et al., 2023; Li et al., 2023; Smith et al., 2025), which raises the question of which of these receptors are functional R proteins. Computational prioritisation of candidate R genes is therefore attractive, and sequence-based machine-learning predictors have been published for a decade, from early support-vector and random-forest tools (Kushwaha et al., 2016; Pal et al., 2016; Kushwaha et al., 2021; Simón et al., 2022) and a receptor-like-protein predictor (Silva et al., 2022) to recent deep-learning models, including prPred (Wang et al., 2021), prPred-DRLF (Wang et al., 2022), a pairwise-energy stacking model (Chen et al., 2022), PlantDRPpred (Gahlot et al., 2025) and PRGminer (Duhan and Kaundal, 2025), the last two reporting accuracies or AUROCs between 0.95 and 0.99, and the wheat-focused WheatRPred (Pandey et al., 2026).
 
@@ -174,7 +178,7 @@ This study used only publicly available protein sequences and annotations; no hu
 
 ## Author Contributions
 
-PNBT: Conceptualization, Methodology, Software, Formal analysis, Writing – original draft. AUTHOR_2: Validation, Writing – review and editing, Supervision.
+PNBT: Conceptualization, Methodology, Software, Formal analysis, Writing – original draft. Ragavan K: Conceptualization, Validation, Writing – review and editing, Supervision.
 
 ## Funding
 
