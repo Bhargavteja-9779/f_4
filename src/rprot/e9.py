@@ -46,6 +46,8 @@ def labels(s):
 def run(idmode="cov50"):
     s = e7.receptor_set()
     z = np.load(os.path.join(OUT, "identity.npz"), allow_pickle=True); ID, BIT = z["ID"], z["BIT"]
+    if idmode == "anycov":   # R15-3: the strict definition was requested but never applied (output duplicated cov50)
+        from rprot.e7_analysis import anycov_identity; ID = anycov_identity(s)
     E = {t: e7.embeddings(s, t) for t in ("esm650m",) if os.path.exists(os.path.join(sets.ROOT, "data", "interim", "features", f"e7_{t}.npz"))}
     arch = s.arch.values; clu = s.clu30.values
     res = {"idmode": idmode, "labels": {}}
@@ -73,4 +75,5 @@ def run(idmode="cov50"):
 
 
 if __name__ == "__main__":
-    run("cov50")
+    import sys
+    for _m in (sys.argv[1:] or ["cov50", "anycov"]): run(_m)

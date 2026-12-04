@@ -292,6 +292,8 @@ if os.path.exists("results/runs_v2/E8/results.json"):
 for _m in ("cov50", "anycov"):
     _p = f"results/runs_v2/E7/e9_{_m}.json"
     if os.path.exists(_p): R.setdefault("E9", {})[_m] = json.load(open(_p))
+    for _l in R.get("E9", {}).get(_m, {}).get("labels", {}).values():
+        if "n" in _l: _l["n_neg"] = _l["n"] - _l["n_pos"]
 if os.path.exists("results/runs_v2/E10/results.json"):
     R["E10"] = json.load(open("results/runs_v2/E10/results.json"))
 
