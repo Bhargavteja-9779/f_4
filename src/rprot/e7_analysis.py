@@ -67,6 +67,7 @@ def boot(sc, y, arch, clu, fn):
     for _ in range(B):
         cnt = np.bincount(RNG.integers(0, len(uc), len(uc)), minlength=len(uc)); vals.append(fn(sc, y, arch, cnt[inv].astype(float)))
     v = np.array(vals); v = v[~np.isnan(v)]
+    if len(v) == 0: return [float("nan"), float("nan")]
     return [float(np.quantile(v, .025)), float(np.quantile(v, .975))]
 
 
