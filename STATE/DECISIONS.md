@@ -75,3 +75,10 @@
 - User directed: stop reviews, improve novelty with new experiments, get strong results first, then write.
 - Chose a POSITIVE, quantitative experiment that extends the paper's negative thesis: measure how far immune-vs-developmental function transfers as sequence identity falls, and whether ESM2 (to 650M) beats homology. Pre-registered A12 before running; addendum (domain-resolved embeddings, strict identity) added before that sub-analysis.
 - Result: transfer horizon ~40-50% identity for ALL methods (architecture-stratified AUROC, 2000x cluster bootstrap). ESM2-650M whole-sequence transfers one identity step further than BLAST (40% vs 50%) ONLY under the strict ('anycov') identity definition; domain-resolved embeddings did not help. Honest, modest positive + a clean quantitative limit. Alternative considered (train a new bigger-labelled-set predictor to claim a win) rejected: not supported by data and would be the very overclaim the paper criticises.
+
+## 2026-12-04 (session 17 cont.) — three more novelty experiments (A13/A14/A15), different kinds
+- User: do more experiments, different kinds, to secure reviewer interest.
+- E8 (A13) representational geometry: ESM2 embeddings organise receptors ~6x more by architecture than by immune function (ESM2-650M distance-R2 0.49 vs 0.08; kNN purity 0.88 vs 0.77). Fig 10 (t-SNE + R2 bars).
+- E9 (A14) positive-control transfer: same E7 framework detects kinase presence to 20% id, LRR to 30%, RD/non-RD catalytic motif to 40% -> the flat immune-function horizon (E7) is biology, not low power.
+- E10 (A15) calibration: PRGminer gives 99% of developmental receptors p>0.9 (mean 0.985); ESM2 ~85%; composition RF least overconfident (0.34). The best architecture detectors are the most confidently wrong. Fig 11.
+- All three reinforce the central dissociation (architecture vs function) from new, independent angles (geometry, power control, reliability). Honest; no overclaim.

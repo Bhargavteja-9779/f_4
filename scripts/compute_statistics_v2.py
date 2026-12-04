@@ -283,4 +283,16 @@ if _e7:
         blast_horizon_cov50=_hz("cov50", "blast_nn"), blast_horizon_anycov=_hz("anycov", "blast_nn"),
         esm650_knn_horizon_cov50=_hz("cov50", "esm650m_knn"), esm650_knn_horizon_anycov=_hz("anycov", "esm650m_knn"))
 
+# E8/E9/E10 (amendments A13/A14/A15)
+if os.path.exists("results/runs_v2/E8/results.json"):
+    R["E8"] = json.load(open("results/runs_v2/E8/results.json"))
+    _e = R["E8"]["reps"].get("ESM2-650M", {})
+    if _e: R["E8"]["headline"] = dict(model="ESM2-650M", r2_arch=_e["r2_arch"], r2_func=_e["r2_func"],
+                                      ratio=_e["r2_arch"] / max(_e["r2_func"], 1e-9), knn_arch=_e["knn_arch"], knn_func=_e["knn_func"])
+for _m in ("cov50", "anycov"):
+    _p = f"results/runs_v2/E7/e9_{_m}.json"
+    if os.path.exists(_p): R.setdefault("E9", {})[_m] = json.load(open(_p))
+if os.path.exists("results/runs_v2/E10/results.json"):
+    R["E10"] = json.load(open("results/runs_v2/E10/results.json"))
+
 json.dump(R, open("results/statistics_v2.json", "w"), indent=1, default=float); print("written statistics_v2.json; keys:", list(R))

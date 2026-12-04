@@ -82,3 +82,4 @@
 - 2026-12-03T21:38Z [stop] session 16 ended on user request (account limit); all work committed.
 - 2026-12-03T22:19Z [resume] session 17: ff-merged claude/inspiring-mendel-g323f2 (session 16). User: stop reviews, novelty first. A12 pre-registered; E7 started (BLAST done, ESM2 embeddings running).
 - 2026-12-03T23:06Z [E7] A12 complete: transfer-horizon ~40-50% id all methods; ESM2-650M horizon 40% vs BLAST 50% under strict identity (modest). Fig9 + Results/Methods/abstract/Discussion written; render 0 MISSING, check_numbers/style_lint PASS, docx 10115w; 6 tests pass.
+- 2026-12-04T05:08Z [E8/E9/E10] three new experiments: representational geometry (arch 6x > function), positive-control transfer (framework detects seq-encoded labels to 20-40% id), calibration (PRGminer 99% of dev receptors p>0.9). Figs 10-11, Methods+Results+Discussion written; render 0 MISSING, check_numbers/style_lint PASS, docx 10899w; 6 tests pass.

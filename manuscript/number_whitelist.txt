@@ -34,3 +34,4 @@
 95.7 published PRGminer independent-test accuracy (Duhan and Kaundal, 2025; literature/matrix.csv)
 1.5 Tukey box-plot whisker reach in interquartile ranges (matplotlib default; Figure 8 legend)
 400 number of dipeptide features (20x20; PRGminer DPC vector length)
+0.9 E10 confidence threshold ('above 0.9'); E8/E9 report; fixed cutoff, not a result

@@ -143,4 +143,45 @@ if "E7" in S:
     axes[0].legend(fontsize=5.8, frameon=False, loc="lower left")
     fig.suptitle("Function-transfer horizon: immune vs developmental receptors", fontsize=8.5)
     fig.tight_layout(); save(fig, "fig9_horizon")
+# Fig 10 E8 representational geometry
+if "E8" in S and os.path.exists("results/runs_v2/E8/projection.csv"):
+    import pandas as _pd
+    pr = _pd.read_csv("results/runs_v2/E8/projection.csv")
+    fig, axes = plt.subplots(1, 3, figsize=(7.1, 2.6))
+    archs = sorted(pr.arch.unique())
+    cmap = {a: OI[i % len(OI)] for i, a in enumerate(archs)}
+    for a in archs:
+        q = pr[pr.arch == a]; axes[0].scatter(q.x, q.y, s=9, c=cmap[a], label=a, alpha=0.8, linewidths=0)
+    axes[0].set_title("Coloured by architecture", fontsize=7); axes[0].legend(fontsize=4.6, frameon=False, markerscale=0.8, loc="best")
+    for f, c in [("immune", OI[3]), ("developmental", OI[0])]:
+        q = pr[pr.func == f]; axes[1].scatter(q.x, q.y, s=9, c=c, label=f, alpha=0.8, linewidths=0)
+    axes[1].set_title("Coloured by function", fontsize=7); axes[1].legend(fontsize=5.5, frameon=False, loc="best")
+    for ax in axes[:2]: ax.set_xticks([]); ax.set_yticks([]); ax.set_xlabel("t-SNE 1", fontsize=6); ax.set_ylabel("t-SNE 2", fontsize=6)
+    reps = [r for r in ["ESM2-8M", "ESM2-35M", "ESM2-150M", "ESM2-650M", "AAC+DPC", "CKSAAP"] if r in S["E8"]["reps"]]
+    ra = [S["E8"]["reps"][r]["r2_arch"] for r in reps]; rf = [S["E8"]["reps"][r]["r2_func"] for r in reps]
+    xp = np.arange(len(reps)); axes[2].bar(xp - 0.2, ra, 0.4, color=OI[1], label="architecture"); axes[2].bar(xp + 0.2, rf, 0.4, color=OI[4], label="function")
+    axes[2].set_xticks(xp); axes[2].set_xticklabels(reps, rotation=40, ha="right", fontsize=5.2)
+    axes[2].set_ylabel("Variance explained (R²)", fontsize=6.5); axes[2].set_title("Architecture vs function", fontsize=7); axes[2].legend(fontsize=5.5, frameon=False)
+    fig.suptitle("Embeddings organise receptors by architecture, not immune function", fontsize=8.2)
+    fig.tight_layout(); save(fig, "fig10_geometry")
+# Fig 11 E10 calibration
+if "E10" in S:
+    M = S["E10"]["models"]; names = [n for n in ["PRGminer", "AAC/DPC-RF", "ESM2-8M", "ESM2-35M"] if n in M]
+    fig, axes = plt.subplots(1, 2, figsize=(7.1, 3.0))
+    for i, n in enumerate(names):
+        rel = M[n]["reliability"]
+        if rel: axes[0].plot([b["conf"] for b in rel], [b["acc"] for b in rel], "-o", ms=3, lw=1.1, color=OI[i], label=n)
+    axes[0].plot([0, 1], [0, 1], ":", color="0.5", lw=0.8)
+    axes[0].set_xlabel("Predicted R-probability"); axes[0].set_ylabel("Fraction truly immune (positives vs developmental)")
+    axes[0].set_title("Reliability", fontsize=7.5); axes[0].legend(fontsize=5.8, frameon=False, loc="upper left")
+    tiers = ["generic", "generic_len", "developmental"]; tlab = ["generic", "length-matched", "developmental"]
+    xp = np.arange(len(tiers))
+    for i, n in enumerate(names):
+        mp = [M[n]["tiers"].get(t, {}).get("mean_p", np.nan) for t in tiers]
+        axes[1].bar(xp + (i - 1.5) * 0.2, mp, 0.2, color=OI[i], label=n)
+    axes[1].set_xticks(xp); axes[1].set_xticklabels(tlab, fontsize=6.5)
+    axes[1].set_ylabel("Mean predicted R-probability"); axes[1].axhline(0.5, color="0.5", ls=":", lw=0.8)
+    axes[1].set_title("Confidence on true negatives", fontsize=7.5); axes[1].legend(fontsize=5.8, frameon=False)
+    fig.suptitle("Models are confidently wrong on developmental receptors", fontsize=8.2)
+    fig.tight_layout(); save(fig, "fig11_calibration")
 print(sorted(os.listdir("figures")))
