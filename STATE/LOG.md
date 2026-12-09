@@ -9,3 +9,10 @@
 - 2026-11-29T22:49Z [J.2b] REVIEW/real_reviewer_patterns.md: 30 real peer-review reports (eLife 17, PLOS 6, Nat Commun 7), 35-item checklist.
 - 2026-11-30T03:57Z [G] all development runs complete (E1 dev, E2 8 methods, E3 6 methods).
 - 2026-11-30T09:52Z [J] responses R00-R04 written; manuscript reframed for v2.
+
+## 2026-12-09 (session resume)
+- Completed E3 rf_aacdpc/svm_cksaap permutation nulls (200 perms): rf p=0.279, svm p=0.154 (cluster30); neither separates immune vs developmental within LRR.
+- Applied correct RETRAIN leave-one-cluster-out jackknife to all 6 E3 methods (scripts/e3_jackknife_retrain.py); removed score-level bootstrap CI. BLAST 0.845 -> drop_dominant 0.609 (48/85 dominant cluster), jackknife 0.61-0.89.
+- Recomputed statistics_v2 (48s), re-rendered manuscript (100 placeholders, 0 missing), CHECK_NUMBERS PASS (38 traceable), STYLE_LINT PASS (novel=0, robust=3).
+- Rebuilt tables (dropped empty boot_ci95 col from Table 4, fixed caption), figures, DOCX (4844 words), PDF (456 KB).
+- Committed + pushed (b11c16c). Launched cycle-2 batch-2 reviewers: R14 statistician, R07 competitor, R10 associate editor.
