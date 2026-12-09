@@ -87,7 +87,7 @@ def run(methods=METHODS, n_perm=2000):
             dom = max(sizes, key=sizes.get)
             # cluster bootstrap CI of the seed-0 fold-weighted AUROC
             ucl = np.unique(cl); rngb = np.random.default_rng(11); bss = []
-            for _ in range(2000):
+            for _ in range(1000):
                 pick = rngb.choice(ucl, len(ucl)); idx = np.concatenate([np.where(cl == c)[0] for c in pick])
                 dfb=s.iloc[idx].reset_index(drop=True); ff = folds(dfb, protocol, 0, k=max(2, min(5, dfb.clu30.nunique()))); yy = y[idx]; ss = sc0[idx]
                 num = den = 0.0

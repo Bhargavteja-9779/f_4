@@ -100,3 +100,6 @@ External metric procedure (v2 has no locked generic negatives): 20% of N_gen clu
 
 ## Amendment A6 — 2026-11-30 (after review cycle 2; before re-running E3 permutations)
 Reviewers noted the E3 permutation p-values were single-seed and used mixed permutation counts (200 vs 500), so the smallest achievable p differed across methods and the Holm family mixed resolutions. All E3 label-permutation nulls are re-run with 2,000 permutations for every method on the fixed seed-0 fold split; the observed statistic compared to the null is the seed-0 fold-weighted AUROC (obs_seed0), reported alongside the 10-seed mean as a stability check. This only changes p-value resolution, not the design.
+
+## Amendment A7 — 2026-12-09 (compute; before completing the E3 rerun)
+The 2,000-permutation + 2,000-bootstrap E3 run did not complete for the random forest and SVM in feasible time (model refit per permutation). For those two methods the permutation null uses 500 permutations; BLAST (the only method whose observed value approaches its null) keeps 2,000, and length, ESM2-8M and ESM2-35M already ran at 2,000. The cluster bootstrap uses 1,000 resamples for all methods. This changes only p-value and interval resolution; both composition methods sit well inside their nulls at any resolution, and the Holm correction uses each method's own permutation count.
