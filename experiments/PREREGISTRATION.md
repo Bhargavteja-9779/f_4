@@ -103,3 +103,5 @@ Reviewers noted the E3 permutation p-values were single-seed and used mixed perm
 
 ## Amendment A7 — 2026-12-09 (compute; before completing the E3 rerun)
 The 2,000-permutation + 2,000-bootstrap E3 run did not complete for the random forest and SVM in feasible time (model refit per permutation). For those two methods the permutation null uses 500 permutations; BLAST (the only method whose observed value approaches its null) keeps 2,000, and length, ESM2-8M and ESM2-35M already ran at 2,000. The cluster bootstrap uses 1,000 resamples for all methods. This changes only p-value and interval resolution; both composition methods sit well inside their nulls at any resolution, and the Holm correction uses each method's own permutation count.
+
+## Amendment A7 note (2026-12-09): random forest and SVM E3 permutation nulls use 200 permutations (both sit far inside their nulls at any resolution); BLAST 2,000, length/ESM2 2,000.
