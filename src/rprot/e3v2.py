@@ -67,38 +67,39 @@ def run(methods=METHODS, n_perm=2000):
             null = np.array(null); obs0 = aucs[0]
             R[protocol].update(null_mean=float(np.nanmean(null)), null_q95=float(np.nanpercentile(null, 95)), null_q05=float(np.nanpercentile(null, 5)),
                                p_perm_seed0=float((1 + np.sum(null >= obs0)) / (1 + np.sum(~np.isnan(null)))), n_perm=int(np.sum(~np.isnan(null))))
-            # robustness of the seed-0 observed AUROC to the cluster composition
-            sc0 = preds[0]; cl = s.clu30.values; y = s.y.values
-            def fw(mask):
-                num = den = 0.0
-                dfm=s[mask].reset_index(drop=True); ff = folds(dfm, protocol, 0, k=max(2, min(5, dfm.clu30.nunique())))
-                yy = y[mask]; ss = sc0[mask]
-                for k in np.unique(ff):
-                    mk = ff == k
-                    if yy[mk].min() != yy[mk].max(): num += roc_auc_score(yy[mk], ss[mk]) * mk.sum(); den += mk.sum()
-                return num / den if den else np.nan
-            jack = {}
-            for c in np.unique(cl):
-                m = cl != c
-                try: jack[str(c)] = float(fw(m))
-                except Exception: jack[str(c)] = None
-            jv = [v for v in jack.values() if v is not None]
-            sizes = {str(c): int((cl == c).sum()) for c in np.unique(cl)}
-            dom = max(sizes, key=sizes.get)
-            # cluster bootstrap CI of the seed-0 fold-weighted AUROC
-            ucl = np.unique(cl); rngb = np.random.default_rng(11); bss = []
-            for _ in range(1000):
-                pick = rngb.choice(ucl, len(ucl)); idx = np.concatenate([np.where(cl == c)[0] for c in pick])
-                dfb=s.iloc[idx].reset_index(drop=True); ff = folds(dfb, protocol, 0, k=max(2, min(5, dfb.clu30.nunique()))); yy = y[idx]; ss = sc0[idx]
-                num = den = 0.0
-                for k in np.unique(ff):
-                    mk = ff == k
-                    if yy[mk].min() != yy[mk].max(): num += roc_auc_score(yy[mk], ss[mk]) * mk.sum(); den += mk.sum()
-                bss.append(num / den if den else np.nan)
-            bss = np.array(bss)
-            R[protocol].update(jackknife_min=float(np.nanmin(jv)), jackknife_max=float(np.nanmax(jv)),
-                               drop_dominant=jack.get(dom), dominant_cluster_size=int(sizes[dom]), n_subset=int(len(s)),
-                               boot_ci=[float(np.nanpercentile(bss, 2.5)), float(np.nanpercentile(bss, 97.5))])
+            if os.environ.get("E3_INRUN_ROBUST"):
+                # robustness of the seed-0 observed AUROC to the cluster composition
+              sc0 = preds[0]; cl = s.clu30.values; y = s.y.values
+              def fw(mask):
+                  num = den = 0.0
+                  dfm=s[mask].reset_index(drop=True); ff = folds(dfm, protocol, 0, k=max(2, min(5, dfm.clu30.nunique())))
+                  yy = y[mask]; ss = sc0[mask]
+                  for k in np.unique(ff):
+                      mk = ff == k
+                      if yy[mk].min() != yy[mk].max(): num += roc_auc_score(yy[mk], ss[mk]) * mk.sum(); den += mk.sum()
+                  return num / den if den else np.nan
+              jack = {}
+              for c in np.unique(cl):
+                  m = cl != c
+                  try: jack[str(c)] = float(fw(m))
+                  except Exception: jack[str(c)] = None
+              jv = [v for v in jack.values() if v is not None]
+              sizes = {str(c): int((cl == c).sum()) for c in np.unique(cl)}
+              dom = max(sizes, key=sizes.get)
+              # cluster bootstrap CI of the seed-0 fold-weighted AUROC
+              ucl = np.unique(cl); rngb = np.random.default_rng(11); bss = []
+              for _ in range(1000):
+                  pick = rngb.choice(ucl, len(ucl)); idx = np.concatenate([np.where(cl == c)[0] for c in pick])
+                  dfb=s.iloc[idx].reset_index(drop=True); ff = folds(dfb, protocol, 0, k=max(2, min(5, dfb.clu30.nunique()))); yy = y[idx]; ss = sc0[idx]
+                  num = den = 0.0
+                  for k in np.unique(ff):
+                      mk = ff == k
+                      if yy[mk].min() != yy[mk].max(): num += roc_auc_score(yy[mk], ss[mk]) * mk.sum(); den += mk.sum()
+                  bss.append(num / den if den else np.nan)
+              bss = np.array(bss)
+              R[protocol].update(jackknife_min=float(np.nanmin(jv)), jackknife_max=float(np.nanmax(jv)),
+                                 drop_dominant=jack.get(dom), dominant_cluster_size=int(sizes[dom]), n_subset=int(len(s)),
+                                 boot_ci=[float(np.nanpercentile(bss, 2.5)), float(np.nanpercentile(bss, 97.5))])
         json.dump(R, open(res_p, "w"), indent=1); print("E3v2", method, {p: {k: round(v, 3) for k, v in R[p].items() if isinstance(v, float)} for p in R}, flush=True)
 if __name__ == "__main__":
     import sys; run(sys.argv[1:] or METHODS)
