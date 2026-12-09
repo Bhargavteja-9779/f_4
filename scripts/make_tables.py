@@ -31,8 +31,7 @@ if "E3" in S:
     for m, v in S["E3"]["methods"].items():
         c = v["cluster30"]; rows.append(dict(method=NAMES.get(m, m), obs_seed0=round(c["obs_seed0"], 3), seed_mean=round(c["fold_auroc_mean"], 3),
             null_q95=round(c["null_q95"], 3), p_perm=round(c["p_perm_seed0"], 4), p_holm=round(c.get("p_perm_holm", float("nan")), 3),
-            drop_dominant=round(c.get("drop_dominant", float("nan")), 3), jackknife=f"{c.get('jackknife_min', float('nan')):.2f}-{c.get('jackknife_max', float('nan')):.2f}",
-            boot_ci95=f"{c['boot_ci'][0]:.2f}-{c['boot_ci'][1]:.2f}" if 'boot_ci' in c else ""))
+            drop_dominant=round(c.get("drop_dominant", float("nan")), 3), jackknife=f"{c.get('jackknife_min', float('nan')):.2f}-{c.get('jackknife_max', float('nan')):.2f}"))
     pd.DataFrame(rows).to_csv("tables/table4_e3.csv", index=False); open("tables/table4_e3.md", "w").write(pd.DataFrame(rows).to_markdown(index=False))
 # Table 5 (external)
 if "external" in S:
