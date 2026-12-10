@@ -20,7 +20,7 @@ Clark SE, Williams RW, Meyerowitz EM (1997). CLAVATA1Gene Encodes a Putative Rec
 
 Contreras MP, Lüdke D, Pai H, Toghani A, Kamoun S (2023). NLR receptors in plant immunity: making sense of the alphabet soup. *EMBO Reports* 24, EMBR202357495. doi: 10.15252/embr.202357495
 
-Dublino R, Carandente V, Sperlì G, Ercolano M (2026a). DREM: integrating resistance and domain probabilities to prioritize plant immune receptors. **. doi: 10.64898/2026.10.21.760626
+Dublino R, Carandente V, Sperlì G, Ercolano M (2026a). DREM: integrating resistance and domain probabilities to prioritize plant immune receptors. Preprint. doi: 10.64898/2026.10.21.760626
 
 Dublino R, Paytuví-Gallart A, Martínez MR, Vigilante F, Carandente V, Sperlì G, et al. (2026b). PRGdb 5.0: a multi-layered resource for plant resistance gene discovery and exploration. *Nucleic Acids Research*, gkag1217. doi: 10.1093/nar/gkag1217
 
@@ -72,7 +72,7 @@ Paysan-Lafosse T, Andreeva A, Blum M, Chuguransky SR, Grego T, Pinto BL, et al. 
 
 Pedregosa F, Varoquaux G, Gramfort A, Michel V, Thirion B, Grisel O, et al. (2011). Scikit-learn: machine learning in Python. *Journal of Machine Learning Research* 12, 2825-2830. https://jmlr.org/papers/v12/pedregosa11a.html
 
-Rafailidis N, Hallee L, Peleg T, Horger C, Haviland L, Gleghorn JP (2026). Protify: A Benchmarking Platform Revealing Task Dependence and Homology Leakage in Protein Language Model Evaluation. **. doi: 10.64898/2026.11.04.764373
+Rafailidis N, Hallee L, Peleg T, Horger C, Haviland L, Gleghorn JP (2026). Protify: A Benchmarking Platform Revealing Task Dependence and Homology Leakage in Protein Language Model Evaluation. Preprint. doi: 10.64898/2026.11.04.764373
 
 Sarris PF, Cevik V, Dagdas G, Jones JDG, Krasileva KV (2016). Comparative analysis of plant immune receptor architectures uncovers host proteins likely targeted by pathogens. *BMC Biology* 14, 8. doi: 10.1186/s12915-016-0228-7
 
