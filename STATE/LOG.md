@@ -20,3 +20,9 @@
 ## 2026-12-10 (R10 associate-editor review applied)
 - R10 (MAJOR REVISION): fixed 2 MAJOR + 4 MODERATE + 3 MINOR. R10-1: corrected false "learned methods stayed inside nulls" (ESM2-35M exceeds null at seed-0 p=0.042, not after Holm 0.21) across abstract/Results/Discussion. R10-2: added PRGdb5 ref set to download script (verified URL) + checksum (repro restored). R10-3: reconciled permutation counts (2000/200) Methods+Results+prereg A7/A7b. R10-5: regenerated DATASETS.md for v2. R10-6: DOCX title-page section+counts, guidelines scope fix. R10-7/8/9: citation/mojibake/preprint/numeric fixes.
 - All checks GREEN; DOCX 4,972 words; PDF 453 KB. Response in REVIEW/response_R10.md.
+
+## 2026-12-10 (R14 statistician + R07 competitor, inline)
+- Independent R14/R07 subagents died on 5-hour limit; conducted both inline (recorded as such in review files).
+- R14 (statistician): statistics sound after R10-1 fix; MINOR only (single-seed perm p, small-sample jackknife width, both disclosed). Rec: Minor.
+- R07 (competitor): labels/baselines/PRGminer-run fair; one MODERATE = only smallest ESM2 (8M/35M) tested -> added limitation 9 (model-capacity scope, ties to 'undecided not closed'). Rec: Minor.
+- Re-rendered/checked GREEN; DOCX 5,037 words; PDF rebuilt.
