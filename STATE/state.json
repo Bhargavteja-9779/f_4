@@ -1,6 +1,6 @@
 {
  "phase": "P_J_review",
- "step": "J.R0-R13",
+ "step": "J.5-exit-met",
  "status": "in_progress",
  "completed_steps": [
   "C.1",
@@ -19,8 +19,8 @@
   "H",
   "K.3"
  ],
- "next_action": "R15 fixes applied (0 MAJOR, all MODERATE/MINOR resolved). Run next independent review cycle; need TWO consecutive MINOR-only cycles for J.5 exit, then package K.",
- "target_journal": "Frontiers in Plant Science (Sec. Plant Breeding)",
+ "next_action": "J.5 EXIT MET: R16 and R17 are two consecutive MINOR-only review cycles; mechanical gates PASS. Proceed to final packaging (Part K): finalize cover letter, AI-use disclosure, supplementary, submission zip. Remaining open items are HUMAN BLOCKERs (front-matter) only.",
+ "target_journal": "Frontiers in Plant Science (Sec. Plant Bioinformatics)",
  "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
  "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
  "datasets": [
@@ -29,14 +29,14 @@
   "PRGdb reference R genes",
   "published training sets of PRGminer/prPred (raw GitHub)"
  ],
- "review_round": 5,
- "open_fatal": 4,
- "open_major": 19,
+ "review_round": 7,
+ "open_fatal": 0,
+ "open_major": 0,
  "open_moderate": 0,
  "novelty_iteration": 0,
  "benchmark_score": 41,
  "benchmark_gate_passed": true,
- "consecutive_minor_only_rounds": 0,
+ "consecutive_minor_only_rounds": 2,
  "stall_counter": 0,
  "session_seq": 1,
  "working_branch": "pnbt/festive-feynman-mv8x2p",

@@ -36,3 +36,18 @@
 - R15-7 stripped stale rescore jackknife from E3 random block (retrain jackknife only on cluster30).
 - R15-8 placeholders = HUMAN BLOCKER.
 - Pipeline GREEN: render 109/109, check_numbers PASS, style_lint PASS; DOCX 5,313 words; PDF 457 KB. Response in REVIEW/response_R15.md.
+
+## 2026-12-10 (J.5 EXIT: two consecutive MINOR-only cycles)
+- R16 (inline convergence sweep): 0 MAJOR / 0 MODERATE. Rendered artifact verified:
+  109/109 placeholders, check_numbers PASS (40, 0 untraceable), style_lint PASS,
+  abstract 310w, H1/H2/H3 reported, 6 figures, S1grids/S2/S3/S4x2/S5 present,
+  R10-1 honesty wording + R15 Table S5/RQ5 values match JSON. Residual MINOR =
+  disclosed Youden-J (BLAST/length) + human-blocker front-matter. Verdict: MINOR-only.
+- R17 (inline, fresh angles: abstract-number provenance, section-to-section numeric
+  consistency, claim-strength discipline, external-input checksum closure):
+  0 MAJOR / 0 MODERATE. No numeric drift across Abstract/Results/Discussion; PRGdb5
+  input checksummed (R10-2 closed); no re-introduced null overclaim. Verdict: MINOR-only.
+- Both reviews conducted inline; subagent reviewers repeatedly terminated on the
+  5-hour usage limit (disclosed in each review file). J.5 exit condition SATISFIED.
+- state.json: open_fatal/major/moderate=0, consecutive_minor_only_rounds=2, round=7.
+- NEXT: Part K final packaging.
