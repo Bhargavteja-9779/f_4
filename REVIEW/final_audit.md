@@ -18,6 +18,8 @@ untraceable). Primary source: `results/statistics_v2.json`,
 | 9 | BLAST's apparent separation rests on one dominant cluster and collapses on the retrain leave-one-cluster-out jackknife | 0.845 → 0.609 | state key_results E3_blast_retrain_jackknife (e3_jackknife_retrain.py) | E3 | Fig 5, Table 4 |
 | 10 | On external PRGdb5 at <40% identity, PRGminer still calls most "R" | 18/23 = 78.3% | statistics_v2 external.prgminer.keep40.rate | External | Table 2 |
 | 11 | RQ5: implied precision for immune function among architecture calls, against generic proteins | 0.73 (π=0.01) – 0.97 (π=0.10) | secondary_metrics.json rq5_implied_precision | A1.8 | Table S5 |
+| 12 | Causal ablation: deleting/shuffling the kinase domain flips ~29–30% of RLK R calls vs 0% for length-matched control (McNemar p<0.001); n=41 | 0.293 / 0.295 / 0.000; p=2.44e-4 | e5_ablation.json groups.RLK | E5 (prereg A9) | Fig 7 |
+| 13 | Causal ablation: deleting/shuffling NB-ARC flips ~0% of NLR R calls (H4 NOT supported for NLRs); n=408 | 0.000 / 0.0022 / 0.0088 | e5_ablation.json groups.NLR | E5 (prereg A9) | Fig 7 |
 
 ## Consistency checks performed
 - Title ↔ abstract ↔ Results ↔ Discussion: headline quantities (rows 1–10)
@@ -38,5 +40,10 @@ untraceable). Primary source: `results/statistics_v2.json`,
 included). This session re-ran the render + gates: render 109/109,
 check_numbers PASS, style_lint PASS; DOCX 5,313 words; PDF 457 KB. No manual
 numbers anywhere in the manuscript.
+
+Pre-registration integrity for E5: `git log` confirms prereg amendment A9 (commit
+f583d42) was committed BEFORE the E5 script and results (commit abcd04a). The
+NLR non-result is not a deletion artifact (NB-ARC is ~13.5% of the protein;
+deletion leaves a ~966-aa LRR receptor, min 384 aa).
 
 **Audit verdict: CONSISTENT. No claim unsupported by a committed results file.**

@@ -71,6 +71,15 @@ RISK / EVIDENCE / SEVERITY / MITIGATION / FIXED?
   (optimistic). SEVERITY: Low (MINOR). MITIGATION: disclosed in the table's
   threshold column; probabilistic methods use fixed 0.5. FIXED? Yes (disclosed).
 
+### 10b. E5 causal-ablation sample size (RLKs)
+- RISK: The causal RLK result rests on n=41 receptor-like kinases; a reviewer may
+  call the effect-size estimate (~29–30% flips) noisy. SEVERITY: Low–Medium.
+  EVIDENCE: McNemar exact p<0.001 (12 vs 0 discordant); n stated in text/figure.
+  MITIGATION: n reported transparently; the NLR arm (n=408) is large and
+  unambiguous; conclusion is directional (domain necessary/not necessary), not a
+  precise effect size. FIXED? Disclosed; sample size is intrinsic to available
+  experimentally labelled receptors.
+
 ### 11. Integrity / compliance
 - RISK: AI-use non-disclosure; data-licence issues. SEVERITY: High if present.
   EVIDENCE: Generative AI statement present and accurate; public data only;
