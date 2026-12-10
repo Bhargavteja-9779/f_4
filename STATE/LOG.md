@@ -64,3 +64,16 @@
 - K.7 REVIEW/FINAL_DECISION.md = READY FOR SUBMISSION pending HUMAN BLOCKERs
   (author/affiliation/DOI/funding/PRGdb licence/reviewers).
 - state.json status = ready_for_submission_pending_human_blockers; tag submission-ready.
+
+## 2026-12-10 (NOVELTY: E5 causal domain-ablation + independent review R18)
+- Added E5 (prereg A9, committed before run): delete/shuffle class-defining domain
+  vs length-matched random deletion, re-scored with released PRGminer.
+  RLK (n=41, secondary): kinase domain necessary, del/shuffle flip 29/30% vs 0%
+  control, McNemar p<0.001. NLR (n=408, PRIMARY): NB-ARC NOT necessary (~0% flips)
+  -> primary H4 not supported; reported honestly. Figure 7 added.
+- Independent subagent review R18: 0 FATAL/0 MAJOR, 2 MODERATE, 2 MINOR. Fixed all:
+  primary/secondary hierarchy now explicit (Results/Discussion/abstract); RLK n=41
+  (12 discordant pairs) caveat added; LRR attribution hedged "not directly tested";
+  "about a third"->"about 30%". Gates PASS (render 125/125, check_numbers, style_lint);
+  abstract 350/350; main text 5,916; DOCX/PDF rebuilt.
+- R18 had MODERATE issues -> NOT a clean cycle. J.5 clock reset: need R19+R20 MINOR-only.
