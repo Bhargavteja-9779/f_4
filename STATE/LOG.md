@@ -77,3 +77,15 @@
   "about a third"->"about 30%". Gates PASS (render 125/125, check_numbers, style_lint);
   abstract 350/350; main text 5,916; DOCX/PDF rebuilt.
 - R18 had MODERATE issues -> NOT a clean cycle. J.5 clock reset: need R19+R20 MINOR-only.
+
+## 2026-12-10 (independent reviews R19, R20 on E5-enhanced manuscript)
+- R19 (full-manuscript independent): 0 FATAL/0 MAJOR; MINOR-only + repo/DOI HUMAN
+  BLOCKER (MODERATE but not autonomously fixable). Fixed MINORs: abstract
+  primary/secondary; "(NLR,RLK,RLP or TIR-only)". = clean cycle candidate #1.
+- R20 (final, fresh angles): 0 FATAL/0 MAJOR; 1 MODERATE (external retrained-predictor
+  thresholding behind Table 5 missing from Methods body) + MINORs. Fixed all:
+  added external calibration/threshold procedure + implied-precision to Methods;
+  RefPlantNLR 415->407 dedup note; E5 n=41 as eleventh limitation; "v2 external set".
+  R20 MODERATE -> NOT clean; clock reset. Need R21+R22 MINOR-only.
+- Gates PASS (render 127/127, check_numbers 44, style_lint); abstract 350/350;
+  main text 6,111; DOCX/PDF rebuilt.
