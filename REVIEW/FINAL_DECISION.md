@@ -4,13 +4,22 @@
 
 All autonomous exit gates are satisfied:
 
-- **J.5 exit condition** — two consecutive full review cycles with MINOR-only
-  issues: R16 (REVIEW/review_R16.md) and R17 (REVIEW/review_R17.md). 0 MAJOR,
-  0 MODERATE open across both. (Review provenance disclosed: conducted inline
-  after subagent reviewers repeatedly hit the 5-hour usage limit.)
+- **Novelty upgrade (E5)** — after the first exit, a new causal domain-ablation
+  experiment (E5, pre-registered as amendment A9 before running) was added, turning
+  the central claim from correlational to causal: the kinase domain is causally
+  necessary for the released model's receptor-kinase R calls (delete/shuffle flip
+  ~29–30% vs 0% length-matched control, McNemar p<0.001, n=41, secondary arm),
+  while the defining NB-ARC domain is NOT necessary for NLR calls (~0% flips, the
+  pre-registered primary arm — reported honestly as not supported). Figure 7 added.
+- **J.5 exit condition (re-earned on the E5 manuscript)** — two consecutive
+  MINOR-only cycles: R21 (independent subagent, REVIEW/review_R21.md) and R22
+  (inline after its subagent hit the usage limit, REVIEW/review_R22.md). The E5
+  integration was independently reviewed in R18 (2 MODERATE, fixed) and the full
+  manuscript in R19 and R20 (each one MODERATE + MINOR, fixed); R21/R22 are the two
+  clean cycles. 0 FATAL/MAJOR throughout. (The earlier pre-E5 exit rested on R16/R17.)
 - **E.6 benchmark gate** — passed (benchmark_score 41, gate passed).
 - **K.1 consistency audit** — REVIEW/final_audit.md: every manuscript number
-  traces to a committed results file; check_numbers PASS (40 numbers, 0
+  traces to a committed results file; check_numbers PASS (44 numbers, 0
   untraceable); no section-to-section numeric drift.
 - **K.2 reproducibility** — run_all.py regenerates all results/tables/figures
   from checksummed public inputs; render 109/109, style_lint PASS this session.

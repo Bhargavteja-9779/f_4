@@ -89,3 +89,13 @@
   R20 MODERATE -> NOT clean; clock reset. Need R21+R22 MINOR-only.
 - Gates PASS (render 127/127, check_numbers 44, style_lint); abstract 350/350;
   main text 6,111; DOCX/PDF rebuilt.
+
+## 2026-12-10 (J.5 RE-EARNED on E5 manuscript: R21 + R22 MINOR-only)
+- R21 (independent subagent): 0 FATAL/MAJOR/MODERATE; MINOR-only. Fixed: empty-bold
+  preprint venues ("Preprint."); v1-locked re-entry note in Methods. = clean cycle 1.
+- R22 (inline; its subagent hit the 5-hour limit): MINOR-only confirmation. Gates
+  PASS (render 127/127, check_numbers 44, style_lint); abstract 350/350; E5 numbers
+  match JSON; no contradictions; figs 1-7, Tables 1-5, S1-S5 present. = clean cycle 2.
+- Two consecutive MINOR-only cycles -> J.5 exit re-earned on the stronger (E5) paper.
+- FINAL_DECISION/final_audit/rejection_risk refreshed for E5; state round=22,
+  consecutive_minor_only=2. Only HUMAN BLOCKERs remain. Rebuilding submission zip.

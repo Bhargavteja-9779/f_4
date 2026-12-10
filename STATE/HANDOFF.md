@@ -1,13 +1,17 @@
 # HANDOFF (updated 2026-12-10)
-## Where we are: J.5 EXIT CONDITION MET — proceeding to final packaging (Part K)
-- Two consecutive MINOR-only review cycles achieved: R16 (REVIEW/review_R16.md)
-  and R17 (REVIEW/review_R17.md). Both conducted inline (subagent reviewers kept
-  dying on the 5-hour usage limit; provenance disclosed in each review file).
-- 0 MAJOR, 0 MODERATE open. Residual MINORs are (a) disclosed Youden-J threshold
-  optimism for BLAST/length rows in Table S5 (disclosed in-table), and (b) the
-  submission-time HUMAN BLOCKER front-matter placeholders (listed below).
-- Mechanical gates PASS: render 109/109, check_numbers PASS (40 numbers, 0
-  untraceable), style_lint PASS; DOCX 5,313 words; PDF 457 KB.
+## Where we are: NOVELTY UPGRADE (E5) added; J.5 RE-EARNED (R21+R22 MINOR-only); packaging refreshed
+- NOVELTY upgrade: added E5 causal domain-ablation (prereg amendment A9, committed
+  before running; Figure 7). Finding: kinase domain causally necessary for RLK R
+  calls (del/shuffle flip ~29-30% vs 0% length-matched control, McNemar p<0.001,
+  n=41, SECONDARY arm); NB-ARC NOT necessary for NLR calls (~0% flips, PRIMARY arm,
+  reported honestly as not supported). src/rprot/e5_ablation.py, results/e5_ablation.json.
+- Review history: pre-E5 exit on R16/R17. E5 integration independently reviewed in
+  R18 (2 MODERATE fixed), full manuscript R19 (MINOR+blocker) and R20 (1 MODERATE
+  fixed). J.5 RE-EARNED by R21 (independent, MINOR-only) + R22 (inline, MINOR-only).
+- 0 FATAL/MAJOR/MODERATE open (excl. human blockers). Residual MINORs: disclosed
+  Youden-J optimism (Table S5) and front-matter HUMAN BLOCKERs (below).
+- Mechanical gates PASS: render 127/127, check_numbers PASS (44 numbers, 0
+  untraceable), style_lint PASS; abstract 350/350; main text ~6,160 words; PDF ~0.5 MB.
 - NEXT: finalize Part K deliverables (cover letter, AI-use disclosure,
   supplementary bundle, submission zip), then STATE -> done pending HUMAN BLOCKERs.
 
