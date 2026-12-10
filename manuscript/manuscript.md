@@ -132,7 +132,7 @@ FUNDING_PLACEHOLDER (or: The authors declare that no financial support was recei
 
 ## Acknowledgments
 
-Generative AI statement: this study was carried out with the assistance of Claude (Anthropic), an AI system accessed through Claude Code (Opus-family models, identifiers claude-opus-5-5 and claude-opus-4-8 as served during November 2026; https://www.anthropic.com). It was used to help design the analysis, write and run the code, and draft and revise the text. The authors reviewed and verified all content and take full responsibility for it, including every number, citation and conclusion; every reported number is read by a script from a committed results file. The AI system is not and cannot be an author. The full prompts and session logs are available in the code repository.
+Generative AI statement: this study was carried out with the assistance of Claude (Anthropic), an AI system accessed through Claude Code (Opus-family models, identifiers claude-opus-5-5 and claude-opus-4-8 as served during November–December 2026; https://www.anthropic.com). It was used to help design the analysis, write and run the code, and draft and revise the text. The authors reviewed and verified all content and take full responsibility for it, including every number, citation and conclusion; every reported number is read by a script from a committed results file. The AI system is not and cannot be an author. The full prompts and session logs are available in the code repository.
 
 ## Conflict of Interest
 

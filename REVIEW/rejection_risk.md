@@ -1,0 +1,93 @@
+# K.6 Rejection-Risk Report
+
+Honest assessment. No claim of zero risk or guaranteed acceptance. Format:
+RISK / EVIDENCE / SEVERITY / MITIGATION / FIXED?
+
+### 1. Novelty
+- RISK: Reframing (predictors recognise architecture/homology, not immune
+  function) could be read as "negative/confirmatory" rather than novel.
+- EVIDENCE: Prior predictors (PRGminer, prPred) report ~100% accuracy and are
+  offered for discovery; none were tested against domain-matched developmental
+  receptors with experimental evidence. This controlled re-evaluation is new.
+- SEVERITY: Medium. MITIGATION: Abstract/Intro frame it as a diagnostic
+  mechanism result with a concrete, actionable consequence (architecture-rule +
+  length match learned methods); external PRGdb5 adds a forward test. FIXED? Yes,
+  framing in place; residual reviewer-taste risk remains (cannot be eliminated).
+
+### 2. Methodology
+- RISK: Retrained surrogates of competitor methods may not equal released tools.
+- EVIDENCE: Only PRGminer is run as released; others are feature-family
+  re-implementations. SEVERITY: Medium. MITIGATION: Limitation 10 discloses this
+  explicitly; the headline E1 result uses the *released* PRGminer. FIXED? Yes
+  (disclosed, not hidden).
+
+### 3. Dataset
+- RISK: Small immune-vs-developmental matched set limits power.
+- EVIDENCE: E3 locked subset n=26 positives / 59 negatives, 11 clusters.
+  SEVERITY: Medium. MITIGATION: Pre-registered minimum detectable effect and
+  label-permutation null; conclusions are explicitly "cannot separate", matched
+  to the power available. FIXED? Yes (framed within power).
+
+### 4. Statistics
+- RISK: Multiple methods × metrics inflate false positives.
+- EVIDENCE: Holm correction applied; Wilson CIs; permutation nulls (2,000 perms
+  for most methods, 200 for rf/svm, disclosed). SEVERITY: Low. MITIGATION:
+  ESM2-35M seed-0 nominal exceedance reported as not significant after Holm;
+  10-seed mean inside null. FIXED? Yes.
+
+### 5. Reproducibility
+- RISK: Stranger cannot rebuild numbers.
+- EVIDENCE: run_all.py + checksummed downloads (PRGdb5 now included, R10-2
+  closed); every manuscript number read by a script from results/. SEVERITY:
+  Low. MITIGATION: gates PASS this session. FIXED? Yes.
+
+### 6. Baselines
+- RISK: Weak/strawman baselines.
+- EVIDENCE: Length-only, Pfam architecture rule, BLAST nearest-neighbour, AAC+DPC
+  RF, CKSAAP SVM, ESM2 (8M/35M) — baselines were NOT weakened; architecture rule
+  and length match learned methods, which is the point. SEVERITY: Low.
+  MITIGATION: none needed. FIXED? N/A.
+
+### 7. Generalisation
+- RISK: Only Arabidopsis-centric / curated receptors.
+- EVIDENCE: External PRGdb5 <40% identity forward test included. SEVERITY:
+  Medium. MITIGATION: Discussion limits scope claims; external set shows the
+  pattern holds. FIXED? Partially (scope limited honestly).
+
+### 8. ESM2 model-capacity scope
+- RISK: Only small ESM2 (8M/35M) tested; a larger PLM might separate classes.
+- EVIDENCE: CPU-only constraint. SEVERITY: Medium. MITIGATION: Limitation 9
+  states the question is "undecided, not closed" for larger models. FIXED? Yes
+  (disclosed).
+
+### 9. Writing / formatting / citations
+- RISK: Formatting or citation errors at desk check.
+- EVIDENCE: style_lint PASS; citations verified (Altschul, Calle García 2022,
+  Cesari, Duhan & Kaundal); DREM flagged as preprint. SEVERITY: Low.
+  MITIGATION: Final_Manuscript.docx/pdf built and inspected. FIXED? Yes.
+
+### 10. Secondary-metric threshold optimism (Table S5)
+- RISK: BLAST/length sensitivity/specificity use Youden-J on eval data
+  (optimistic). SEVERITY: Low (MINOR). MITIGATION: disclosed in the table's
+  threshold column; probabilistic methods use fixed 0.5. FIXED? Yes (disclosed).
+
+### 11. Integrity / compliance
+- RISK: AI-use non-disclosure; data-licence issues. SEVERITY: High if present.
+  EVIDENCE: Generative AI statement present and accurate; public data only;
+  PRGdb reuse flagged (HUMAN BLOCKER). FIXED? Yes for AI disclosure; PRGdb
+  licence confirmation is a human blocker.
+
+### 12. Timeline (measured vs target)
+- RISK: Journal submission-to-acceptance exceeds target. EVIDENCE: journal
+  selected with measured median ≤70 days (journal_selection/). SEVERITY: Low.
+  MITIGATION: documented. FIXED? N/A (selection criterion met).
+
+## HUMAN BLOCKERS (cannot be resolved autonomously; do NOT block analysis)
+- Author names, affiliations, corresponding-author email.
+- Repository URL + Zenodo DOI (Data Availability Statement).
+- Funding statement.
+- PRGdb reuse-licence confirmation.
+
+**Overall: No FATAL or MAJOR risks open. Residual risks are Medium (reviewer
+taste on framing/scope) and Low, all disclosed. Remaining hard blockers are
+submission-time human inputs.**

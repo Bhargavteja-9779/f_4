@@ -51,3 +51,16 @@
   5-hour usage limit (disclosed in each review file). J.5 exit condition SATISFIED.
 - state.json: open_fatal/major/moderate=0, consecutive_minor_only_rounds=2, round=7.
 - NEXT: Part K final packaging.
+
+## 2026-12-10 (Part K final packaging -> READY FOR SUBMISSION)
+- GenAI statement period corrected to "November-December 2026"; re-rendered
+  (109/109), check_numbers PASS, style_lint PASS; rebuilt Final_Manuscript.docx
+  (5,313 words) + PDF (457 KB).
+- K.1 REVIEW/final_audit.md (claim->evidence->experiment->table/fig map; all 40
+  numbers trace). K.2 reproducibility green via run_all.py + checksummed inputs.
+- K.4 cover_letter.docx built from rendered md (pandoc). K.5
+  submission/Target_Journal_Submission.zip (1.2 MB) + MANIFEST.md. K.6
+  REVIEW/rejection_risk.md (no FATAL/MAJOR; residual Medium/Low all disclosed).
+- K.7 REVIEW/FINAL_DECISION.md = READY FOR SUBMISSION pending HUMAN BLOCKERs
+  (author/affiliation/DOI/funding/PRGdb licence/reviewers).
+- state.json status = ready_for_submission_pending_human_blockers; tag submission-ready.

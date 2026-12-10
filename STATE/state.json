@@ -1,7 +1,7 @@
 {
  "phase": "P_J_review",
- "step": "J.5-exit-met",
- "status": "in_progress",
+ "step": "K.7-ready-for-submission",
+ "status": "ready_for_submission_pending_human_blockers",
  "completed_steps": [
   "C.1",
   "D.1-D.5",
@@ -19,7 +19,7 @@
   "H",
   "K.3"
  ],
- "next_action": "J.5 EXIT MET: R16 and R17 are two consecutive MINOR-only review cycles; mechanical gates PASS. Proceed to final packaging (Part K): finalize cover letter, AI-use disclosure, supplementary, submission zip. Remaining open items are HUMAN BLOCKERs (front-matter) only.",
+ "next_action": "COMPLETE pending human blockers. J.5 exit met (R16/R17 MINOR-only); Part K done: final_audit.md (K.1), reproducibility green (K.2), Final_Manuscript.docx/pdf (K.3), cover_letter.docx (K.4), submission/Target_Journal_Submission.zip + MANIFEST (K.5), rejection_risk.md (K.6), FINAL_DECISION.md = READY FOR SUBMISSION (K.7). Only HUMAN BLOCKERs remain (author/affiliation/DOI/funding/PRGdb licence/reviewers). Tag: submission-ready.",
  "target_journal": "Frontiers in Plant Science (Sec. Plant Bioinformatics)",
  "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
  "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
