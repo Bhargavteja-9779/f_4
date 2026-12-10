@@ -16,13 +16,14 @@ def add_runs(p, text):
         elif tok.startswith("*"): r = p.add_run(tok[1:-1]); r.italic = True
         else: p.add_run(tok)
 body_words = len(re.sub(r"## (Abstract|References|Figure legends|Tables|Data Availability Statement).*?(?=\n## |\Z)", "", md.split("## Introduction", 1)[1].split("## Data Availability Statement")[0], flags=re.S).split())
+_abs_m = re.search(r"## Abstract\s*(.*?)(?=\n## )", md, flags=re.S); abstract_words = len(_abs_m.group(1).split()) if _abs_m else 0
 FIG = {f"Figure {i}": f for i, f in enumerate(sorted(glob.glob("figures/fig*_*.png")), 1)}
 TAB = {"Table 1": "tables/table1_benchmark.csv", "Table 2": "tables/table2_prgminer.csv", "Table 3": "tables/table3_e2.csv", "Table 4": "tables/table4_e3.csv", "Table 5": "tables/table5_release.csv"}
 lines = md.split("\n"); i = 0; section = ""
 for ln in lines:
     if ln.startswith("# "):
         h = doc.add_heading(ln[2:], level=0)
-        doc.add_paragraph(f"Word count (main text): {body_words:,}; Figures: {len(FIG)}; Tables: {len(TAB)}")
+        doc.add_paragraph(f"Frontiers in Plant Science, Plant Bioinformatics (Original Research). Word count (main text): {body_words:,}; Abstract: {abstract_words}; Figures: {len(FIG)}; Tables: {len(TAB)}")
         continue
     if ln.startswith("## "): section = ln[3:]; doc.add_heading(section, level=1); continue
     if ln.startswith("### "): doc.add_heading(ln[4:], level=2); continue

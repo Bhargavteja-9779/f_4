@@ -16,3 +16,7 @@
 - Recomputed statistics_v2 (48s), re-rendered manuscript (100 placeholders, 0 missing), CHECK_NUMBERS PASS (38 traceable), STYLE_LINT PASS (novel=0, robust=3).
 - Rebuilt tables (dropped empty boot_ci95 col from Table 4, fixed caption), figures, DOCX (4844 words), PDF (456 KB).
 - Committed + pushed (b11c16c). Launched cycle-2 batch-2 reviewers: R14 statistician, R07 competitor, R10 associate editor.
+
+## 2026-12-10 (R10 associate-editor review applied)
+- R10 (MAJOR REVISION): fixed 2 MAJOR + 4 MODERATE + 3 MINOR. R10-1: corrected false "learned methods stayed inside nulls" (ESM2-35M exceeds null at seed-0 p=0.042, not after Holm 0.21) across abstract/Results/Discussion. R10-2: added PRGdb5 ref set to download script (verified URL) + checksum (repro restored). R10-3: reconciled permutation counts (2000/200) Methods+Results+prereg A7/A7b. R10-5: regenerated DATASETS.md for v2. R10-6: DOCX title-page section+counts, guidelines scope fix. R10-7/8/9: citation/mojibake/preprint/numeric fixes.
+- All checks GREEN; DOCX 4,972 words; PDF 453 KB. Response in REVIEW/response_R10.md.

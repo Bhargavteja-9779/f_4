@@ -1,11 +1,16 @@
-# HANDOFF (updated 2026-12-09)
-## Where we are: review cycle 2 on v2 manuscript
-- Manuscript v2 fully reframed after cycle-1 + cycle-2 reviews. Robust finding: predictors (incl. released PRGminer, 68/69 developmental receptors called R) flag receptor/kinase ARCHITECTURE, not immune function; architecture-rule + length match learned methods vs generic. Within LRR receptors NO method robustly separates immune vs developmental: the one nominal signal (BLAST homology) rests on ONE dominant cluster (collapses on drop) and fails to generalise (external PRGdb5 <40%: BLAST 0%, ESM2 ~95%).
-- Reviews done: cycle1 R00-R04 (fixed->v2); cycle2 R11 (rejector), R12 (integrity, no FATAL), R05 (data; found dominant-cluster issue -> reframed), verifier (32 closed/36 partial/5 open/2 obsolete, REVIEW/issues.csv).
-## RUNNING NOW
-- E3 rerun (2000 perms + leave-one-cluster-out jackknife + cluster bootstrap): `PYTHONPATH=src python3 -m rprot.e3v2 esm35m_lr rf_aacdpc svm_cksaap blast_nn` (length,esm8m already have results.json). Log /tmp/claude-0/e3c.log.
-## NEXT after E3 finishes
-1. `python3 scripts/compute_statistics_v2.py` (~1 min); `python3 scripts/render_manuscript.py` (renders manuscript.md + cover_letter_rendered.md); `python3 scripts/check_numbers.py`; `python3 scripts/style_lint.py`; `python3 scripts/make_tables.py`; `python3 scripts/make_figures.py`; `python3 scripts/build_docx.py`; soffice pdf.
-2. Launch remaining cycle-2 reviewers (fresh subagents): R14 statistician, R07 competitor, R10 associate editor (brief REVIEW/reviewer_brief_v2.md). Then fix, re-verify, check J.5 exit.
-## ENV REBUILD (if wiped): bash scripts/setup_env.sh; python scripts/get_data_rprot.py; PYTHONPATH=src python -m rprot.build_sets && python -m rprot.splits; python scripts/compute_embeddings.py; PYTHONPATH=src python -c "from rprot import blast_prep; blast_prep.v2_allvsall()". Currently INTACT (tools, embeddings, blast table, raw data all present).
-## HUMAN BLOCKERS: none (author/affiliation/DOI placeholders are for humans; AUTHOR_VERIFICATION_CHECKLIST.md).
+# HANDOFF (updated 2026-12-10)
+## Where we are: review cycle 2 on v2 manuscript — R10 fixes applied
+- Manuscript v2. Robust finding: predictors (incl. released PRGminer, 68/69 developmental receptors called R) flag receptor/kinase ARCHITECTURE, not immune function; architecture-rule + length match learned methods vs generic. Within LRR receptors NO method robustly separates immune vs developmental after multiple-testing correction: BLAST homology (0.845) rests on ONE dominant 48/85 cluster and collapses to 0.609 on the retrained leave-one-cluster-out jackknife; ESM2-35M exceeds its null only nominally at seed-0 (p 0.042, Holm 0.21). External PRGdb5 <40%: BLAST 0%, ESM2-35M 96%.
+- E3 COMPLETE: all 6 methods have results.json (rf/svm 200 perms, rest 2,000) with the correct RETRAIN leave-one-cluster-out jackknife (scripts/e3_jackknife_retrain.py); score-level bootstrap removed.
+- Reviews done: cycle1 R00-R04; cycle2 R05, R11, R12, and R10 (associate editor: MAJOR REVISION, 2 MAJOR + 4 MODERATE + 3 MINOR — ALL actionable items fixed, see REVIEW/response_R10.md).
+- Pipeline regenerated and GREEN: render 107/107, CHECK_NUMBERS PASS (39 traceable), STYLE_LINT PASS, tables/figures/DOCX (4,972 words)/PDF (453 KB) rebuilt.
+## NEXT
+1. Complete cycle-2 reviews still outstanding: R14 statistician and R07 competitor (subagents died on the 5-hour limit; do inline or re-spawn). Fix any MAJOR/MODERATE; re-verify.
+2. J.5 exit check: need TWO consecutive full review cycles with MINOR-only issues. R10 cycle had MAJOR issues (now fixed) so it does NOT count as a clean cycle; need at least two more clean passes.
+3. Final package (K): cover letter, AI-use disclosure, supplementary, zip.
+## ENV REBUILD (if wiped): bash scripts/setup_env.sh; python scripts/get_data_rprot.py (now includes PRGdb5 ref set, checksummed); PYTHONPATH=src python -m rprot.build_sets && python -m rprot.splits; python scripts/compute_embeddings.py; PYTHONPATH=src python -c "from rprot import blast_prep; blast_prep.v2_allvsall()". Currently INTACT.
+## HUMAN BLOCKERS (for final submission only; do not block analysis):
+- Author names, affiliations, corresponding-author email (AUTHOR_* / AFFILIATION_PLACEHOLDER / CORRESPONDING_AUTHOR_PLACEHOLDER).
+- Repository URL + Zenodo DOI for the deposited code/data (REPOSITORY_URL_PLACEHOLDER / DOI_PLACEHOLDER).
+- Funding statement.
+- PRGdb reuse licence: not explicitly posted by prgdb.org; confirm terms (sequences are literature-curated from public NCBI/UniProt records). DATASETS.md flags this.

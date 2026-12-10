@@ -1,4 +1,4 @@
-Altschul S (1997). Gapped BLAST and PSI-BLAST: a new generation of protein database search programs. *Nucleic Acids Research* 25, 3389-3402. doi: 10.1093/nar/25.17.3389
+Altschul SF, Madden TL, Schäffer AA, Zhang J, Zhang Z, Miller W, et al. (1997). Gapped BLAST and PSI-BLAST: a new generation of protein database search programs. *Nucleic Acids Research* 25, 3389-3402. doi: 10.1093/nar/25.17.3389
 
 Andolfo G, Dohm JC, Himmelbauer H (2022). Prediction of NB‐LRR resistance genes based on full‐length sequence homology. *Plant Journal* 110, 1592-1602. doi: 10.1111/tpj.15756
 
@@ -8,9 +8,9 @@ Boutrot F, Zipfel C (2017). Function, Discovery, and Exploitation of Plant Patte
 
 Brabham HJ, Hernández-Pinzón I, Yanagihara C, Ishikawa N, Komori T, Matny ON, et al. (2025). Discovery of functional NLRs using expression level, high-throughput transformation and large-scale phenotyping. *Nature Plants* 11, 2100-2114. doi: 10.1038/s41477-025-02110-w
 
-Calle García J, Guadagno A, Paytuvi-Gallart A, Saera-Vila A, Amoroso CG, D’Esposito D, et al. (2021). PRGdb 4.0: an updated database dedicated to genes involved in plant disease resistance process. *Nucleic Acids Research* 50, D1483-D1490. doi: 10.1093/nar/gkab1087
+Calle García J, Guadagno A, Paytuvi-Gallart A, Saera-Vila A, Amoroso CG, D’Esposito D, et al. (2022). PRGdb 4.0: an updated database dedicated to genes involved in plant disease resistance process. *Nucleic Acids Research* 50, D1483-D1490. doi: 10.1093/nar/gkab1087
 
-Cesari S, Bernoux M, Moncuquet P, Kroj T, Dodds PN (2014). A novel conserved mechanism for plant NLR protein pairs: the â€œintegrated decoyâ€ hypothesis. *Frontiers in Plant Science* 5. doi: 10.3389/fpls.2014.00606
+Cesari S, Bernoux M, Moncuquet P, Kroj T, Dodds PN (2014). A novel conserved mechanism for plant NLR protein pairs: the "integrated decoy" hypothesis. *Frontiers in Plant Science* 5. doi: 10.3389/fpls.2014.00606
 
 Chen K, Kurgan LA, Ruan J (2007). Prediction of flexible/rigid regions from protein sequences using k-spaced amino acid pairs. *BMC Structural Biology* 7, 25. doi: 10.1186/1472-6807-7-25
 

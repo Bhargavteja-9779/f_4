@@ -27,7 +27,7 @@ Accessed 2026-11-29 (UTC). Sources:
 - Data availability statement (Frontiers standard; repository + accession/DOI).
 - Ethics statement: required for human/animal research; for public plant data, state that no ethics approval was required.
 - Author contributions (CRediT), Funding, Conflict of interest, Acknowledgements (directly involved persons/entities), Publisher's note added by publisher.
-- Journal-specific scope rules: plant-biology focus; quantitative analyses on >=3 biological replicates (applies to new experiments; we use published multi-environment trial data); not suitable: non-plant research.
+- Journal-specific scope rules: plant-biology focus; quantitative analyses on >=3 biological replicates (applies to new wet-lab experiments; this is a computational re-evaluation/benchmark using public sequence data, with cluster-disjoint cross-validation and ten random seeds as the replication unit); not suitable: non-plant research.
 
 ## Templates
 - Word: https://www.frontiersin.org/Design/zip/Frontiers_Word_Templates.zip
@@ -40,4 +40,4 @@ Accessed 2026-11-29 (UTC). Sources:
 - Single-anonymised; reviewers complete a standardised online questionnaire adapted to article type (items not public on fetched pages). Frontiers' review criteria emphasise validity and rigour of methods and conclusions rather than perceived impact (https://www.frontiersin.org/about/peer-review — not fetched; human to confirm).
 
 ## Specialty sections (24)
-Including: Plant Breeding; Plant Bioinformatics; Technical Advances in Plant Science; Functional and Applied Plant Genomics; Plant Biophysics and Modeling. Target: Plant Breeding (genomic selection papers are routinely published there).
+Including: Plant Breeding; Plant Bioinformatics; Technical Advances in Plant Science; Functional and Applied Plant Genomics; Plant Biophysics and Modeling. Target: Plant Bioinformatics (a sequence-based predictor benchmark/re-evaluation fits this section; Technical Advances in Plant Science is a secondary fit).
