@@ -67,4 +67,19 @@ if "E4" in S:
     ax1.set_yticks(range(len(cats))); ax1.set_yticklabels([lab6.get(c, c) for c in cats], fontsize=6.5); ax1.set_xlim(0, 1.35); ax1.set_xticks([0, 0.5, 1.0]); ax1.set_xlabel("Fraction called R"); ax1.set_title("(A) Calls within architecture", fontsize=8)
     v = [a["calls_by_arch"].get(c, 0) for c in cats]; ax2.barh(range(len(cats)), v, color=col); ax2.set_yticks(range(len(cats))); ax2.set_yticklabels([])
     ax2.set_xlabel("Number of R calls"); ax2.set_title(f"(B) Composition of {a['n_called']:,} calls", fontsize=8); fig.tight_layout(); save(fig, "fig6_arabidopsis")
+if os.path.exists("results/e5_ablation.json"):
+    e5 = json.load(open("results/e5_ablation.json"))["groups"]
+    fig, axes = plt.subplots(1, 2, figsize=(7.1, 2.9), sharey=True)
+    panels = [("NLR", "NLR\n(defining domain: NB-ARC)"), ("RLK", "Receptor-like kinase\n(defining domain: kinase)")]
+    labels = ["Delete\ndomain", "Shuffle\ndomain", "Delete random\n(length-matched)"]
+    cols = [OI[3], OI[1], OI[7]]
+    for ax, (g, title) in zip(axes, panels):
+        v = e5[g]
+        vals = [v["flip_delete_domain"], v["flip_shuffle_domain_mean"], v["flip_control_delete_random_mean"]]
+        errs = [0, v["flip_shuffle_domain_sd"], v["flip_control_delete_random_sd"]]
+        ax.bar(range(3), vals, yerr=errs, color=cols, capsize=3)
+        for i_, val in enumerate(vals): ax.text(i_, val + 0.02, f"{val*100:.0f}%" if val >= 0.1 or val == 0 else f"{val*100:.1f}%", ha="center", fontsize=6.5)
+        ax.set_xticks(range(3)); ax.set_xticklabels(labels, fontsize=6.5); ax.set_ylim(0, 0.42)
+        ax.set_title(f"{title}  (n={v['n_eligible']})", fontsize=7.5)
+    axes[0].set_ylabel("Fraction of R calls flipped to non-R"); fig.tight_layout(); save(fig, "fig7_ablation")
 print(sorted(os.listdir("figures")))

@@ -22,6 +22,7 @@ def main():
     e1e4v2.e1(); e1e4v2.e4()
     for m in (x.methods or E2): e2v2.run(m)
     e3v2.run([m for m in (x.methods or E3) if m in E3])
+    from rprot import e5_ablation; e5_ablation.run("E5 prereg A9 (run_all)")
     if x.release:
         from rprot import release_v2; release_v2.run(x.reason)
     sh("scripts/compute_statistics_v2.py"); sh("scripts/make_tables.py"); sh("scripts/make_figures.py")

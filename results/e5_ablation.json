@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "n_P": 471,
+  "nseed": 10,
+  "defining": {
+   "NLR": "PF00931",
+   "RLK": "PF00069/PF07714"
+  }
+ },
+ "groups": {
+  "NLR": {
+   "domain": "NB-ARC",
+   "n_eligible": 408,
+   "n_control_eligible": 408,
+   "flip_delete_domain": 0.0,
+   "flip_delete_domain_control_eligible": 0.0,
+   "flip_shuffle_domain_mean": 0.0022058823529411764,
+   "flip_shuffle_domain_sd": 0.0020359372213034498,
+   "flip_shuffle_domain_per_seed": [
+    0.0024509803921568627,
+    0.0,
+    0.0,
+    0.0,
+    0.0024509803921568627,
+    0.004901960784313725,
+    0.004901960784313725,
+    0.004901960784313725,
+    0.0,
+    0.0024509803921568627
+   ],
+   "flip_control_delete_random_mean": 0.008823529411764706,
+   "flip_control_delete_random_sd": 0.00162579646586049,
+   "flip_control_delete_random_per_seed": [
+    0.007352941176470588,
+    0.00980392156862745,
+    0.007352941176470588,
+    0.012254901960784314,
+    0.007352941176470588,
+    0.00980392156862745,
+    0.007352941176470588,
+    0.007352941176470588,
+    0.00980392156862745,
+    0.00980392156862745
+   ],
+   "mcnemar_seed0_domain_gt_control": {
+    "b_domain_only": 0,
+    "c_control_only": 6,
+    "p_one_sided": 1.0
+   },
+   "mean_domain_len": 144.8186274509804,
+   "mean_protein_len": 1110.2671568627452
+  },
+  "RLK": {
+   "domain": "protein-kinase",
+   "n_eligible": 41,
+   "n_control_eligible": 41,
+   "flip_delete_domain": 0.2926829268292683,
+   "flip_delete_domain_control_eligible": 0.2926829268292683,
+   "flip_shuffle_domain_mean": 0.2951219512195122,
+   "flip_shuffle_domain_sd": 0.035260566572685274,
+   "flip_shuffle_domain_per_seed": [
+    0.2682926829268293,
+    0.3170731707317073,
+    0.2682926829268293,
+    0.24390243902439024,
+    0.3170731707317073,
+    0.24390243902439024,
+    0.34146341463414637,
+    0.2926829268292683,
+    0.3170731707317073,
+    0.34146341463414637
+   ],
+   "flip_control_delete_random_mean": 0.0,
+   "flip_control_delete_random_sd": 0.0,
+   "flip_control_delete_random_per_seed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mcnemar_seed0_domain_gt_control": {
+    "b_domain_only": 12,
+    "c_control_only": 0,
+    "p_one_sided": 0.000244140625
+   },
+   "mean_domain_len": 259.8780487804878,
+   "mean_protein_len": 744.6585365853658
+  }
+ }
+}
