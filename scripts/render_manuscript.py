@@ -3,6 +3,8 @@
 fmt: f2,f3 (decimals), pct0/pct1 (percent), int, ci3 (for [lo,hi] or [pt,lo,hi] lists -> 'lo–hi'), pt3 (first element of list)."""
 import json, re, sys
 S = json.load(open("results/statistics_v2.json")); S["v1"] = json.load(open("results/statistics_v1.json"))
+import os as _os
+if _os.path.exists("results/secondary_metrics.json"): S["sec"] = json.load(open("results/secondary_metrics.json"))
 def get(path):
     cur = S
     for part in re.split(r"\.(?![^\[]*\])", path):

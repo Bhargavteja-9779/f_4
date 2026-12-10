@@ -26,6 +26,9 @@ for rp in sorted(glob.glob("results/runs_v2/E3/*/results.json")):
     R["cluster30"]["jackknife_min"] = float(min(vals)); R["cluster30"]["jackknife_max"] = float(max(vals))
     R["cluster30"]["drop_dominant"] = loo[dom]; R["cluster30"]["dominant_cluster_size"] = sizes[dom]; R["cluster30"]["n_subset"] = len(s)
     for p in ("cluster30", "random"): R[p].pop("boot_ci", None)
+    # the retrain jackknife is defined only for the cluster-disjoint protocol; drop the stale
+    # in-run (rescore) jackknife keys from the random block so one definition is not mistaken for the other
+    for k in ("jackknife_min", "jackknife_max", "drop_dominant", "dominant_cluster_size"): R["random"].pop(k, None)
     json.dump(R, open(rp, "w"), indent=1)
     print(method, "obs", round(R["cluster30"].get("obs_seed0", float("nan")), 3), "drop_dom", round(R["cluster30"]["drop_dominant"], 3),
           "range", round(R["cluster30"]["jackknife_min"], 2), "-", round(R["cluster30"]["jackknife_max"], 2), flush=True)

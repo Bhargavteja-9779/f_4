@@ -1,0 +1,124 @@
+{
+ "pfam_rule": {
+  "mcc": 0.8863100703688118,
+  "sensitivity": 1.0,
+  "specificity": 0.9873523570607295,
+  "auprc": 0.7956081081081081,
+  "brier": 0.012054194062562263,
+  "ece": 0.012054194062562262,
+  "threshold": "0.5",
+  "n_pos": 471,
+  "n_neg": 9567
+ },
+ "length_lr": {
+  "mcc": 0.46108347515668296,
+  "sensitivity": 0.9723991507430998,
+  "specificity": 0.8612940315668444,
+  "auprc": 0.35920013926957106,
+  "brier": null,
+  "ece": null,
+  "threshold": "Youden-J (score not a probability)",
+  "n_pos": 471,
+  "n_neg": 9567
+ },
+ "rf_aacdpc": {
+  "mcc": 0.8604122693487063,
+  "sensitivity": 0.7664543524416136,
+  "specificity": 0.9991637922023623,
+  "auprc": 0.9254872984442751,
+  "brier": 0.012254354304752491,
+  "ece": 0.035784939401373284,
+  "threshold": "0.5",
+  "n_pos": 471,
+  "n_neg": 9567
+ },
+ "svm_cksaap": {
+  "mcc": 0.8741873551501568,
+  "sensitivity": 0.7770700636942676,
+  "specificity": 0.9997909480505905,
+  "auprc": 0.9697528823531805,
+  "brier": 0.008433072296406897,
+  "ece": 0.012317966846944101,
+  "threshold": "0.5",
+  "n_pos": 471,
+  "n_neg": 9567
+ },
+ "esm8m_lr": {
+  "mcc": 0.9659212051275108,
+  "sensitivity": 0.9787685774946921,
+  "specificity": 0.997804954531201,
+  "auprc": 0.9948402201095068,
+  "brier": 0.002496910089416827,
+  "ece": 0.003429978120876919,
+  "threshold": "0.5",
+  "n_pos": 471,
+  "n_neg": 9567
+ },
+ "esm35m_lr": {
+  "mcc": 0.9585673329684375,
+  "sensitivity": 0.9936305732484076,
+  "specificity": 0.9962370649106302,
+  "auprc": 0.9979658302235168,
+  "brier": 0.002986746477494123,
+  "ece": 0.007997411600778296,
+  "threshold": "0.5",
+  "n_pos": 471,
+  "n_neg": 9567
+ },
+ "blast_nn": {
+  "mcc": 0.8972536891953876,
+  "sensitivity": 0.9830148619957537,
+  "specificity": 0.9899655064283475,
+  "auprc": 0.9819867976318892,
+  "brier": null,
+  "ece": null,
+  "threshold": "Youden-J (score not a probability)",
+  "n_pos": 471,
+  "n_neg": 9567
+ },
+ "external_identity_bins": {
+  "n_keep40": 23,
+  "n_keep90": 85,
+  "sensitivity": {
+   "length_lr": {
+    "keep40": 0.30434782608695654,
+    "keep90": 0.2823529411764706
+   },
+   "rf_aacdpc": {
+    "keep40": 0.6086956521739131,
+    "keep90": 0.8
+   },
+   "svm_cksaap": {
+    "keep40": 0.6521739130434783,
+    "keep90": 0.8823529411764706
+   },
+   "esm8m_lr": {
+    "keep40": 0.9130434782608695,
+    "keep90": 0.9647058823529412
+   },
+   "esm35m_lr": {
+    "keep40": 0.9565217391304348,
+    "keep90": 0.9764705882352941
+   },
+   "blast_nn": {
+    "keep40": 0.0,
+    "keep90": 0.0
+   },
+   "prgminer": {
+    "keep40": 0.782608695652174,
+    "keep90": 0.9176470588235294
+   }
+  },
+  "note": "60% identity bin not reported: only one logged access to the external set was taken (pre-registration item 11)."
+ },
+ "rq5_implied_precision": {
+  "method": "esm35m_lr",
+  "sensitivity": 0.9936305732484076,
+  "specificity": 0.9962370649106302,
+  "ppv_at_prevalence": {
+   "0.01": 0.7273157894736816,
+   "0.05": 0.9328757875787571,
+   "0.1": 0.9670398880335895
+  }
+ }
+}

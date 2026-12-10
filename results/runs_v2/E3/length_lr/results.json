@@ -60,10 +60,6 @@
   "null_q05": 0.34922727272727266,
   "p_perm_seed0": 0.8650674662668666,
   "n_perm": 2000,
-  "jackknife_min": 0.24414414414414415,
-  "jackknife_max": 0.4090712317985045,
-  "drop_dominant": 0.24414414414414415,
-  "dominant_cluster_size": 48,
   "n_subset": 85
  }
 }

@@ -26,3 +26,13 @@
 - R14 (statistician): statistics sound after R10-1 fix; MINOR only (single-seed perm p, small-sample jackknife width, both disclosed). Rec: Minor.
 - R07 (competitor): labels/baselines/PRGminer-run fair; one MODERATE = only smallest ESM2 (8M/35M) tested -> added limitation 9 (model-capacity scope, ties to 'undecided not closed'). Rec: Minor.
 - Re-rendered/checked GREEN; DOCX 5,037 words; PDF rebuilt.
+
+## 2026-12-10 (R15 independent review: Minor, 0 MAJOR / 4 MODERATE / 4 MINOR — all fixed)
+- R15-1 deleted orphan tableS1_hyperparameters.csv (v1, out-of-grid, named dropped DPC-CNN).
+- R15-2 disclosed untuned-null vs tuned-observed (conservative for thesis) in Methods.
+- R15-3 added scripts/secondary_metrics.py -> results/secondary_metrics.json + Supplementary Table S5 (MCC/sens/spec/AUPRC/Brier/ECE for R-vs-generic + RQ5 implied precision); prereg A8 reconciles A1.8.
+- R15-4 added limitation 10 (only PRGminer run as released; others are retrained feature-family surrogates).
+- R15-5/6 wording precision (>=0.989 / 0.957-or-above; null q95 range 0.71-0.79).
+- R15-7 stripped stale rescore jackknife from E3 random block (retrain jackknife only on cluster30).
+- R15-8 placeholders = HUMAN BLOCKER.
+- Pipeline GREEN: render 109/109, check_numbers PASS, style_lint PASS; DOCX 5,313 words; PDF 457 KB. Response in REVIEW/response_R15.md.
