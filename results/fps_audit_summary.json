@@ -1,9 +1,11 @@
 {
  "n_articles": 16,
+ "year_min": 2024,
+ "year_max": 2026,
  "n_with_split": 9,
  "n_split_identity_clustered": 0,
  "n_with_negatives": 6,
  "n_negatives_domain_sharing": 0,
  "source": "supplementary/tableS4_fps_predictor_audit.csv",
- "note": "Citation-ranked recent Frontiers in Plant Science Original Research articles applying machine learning to plant molecular sequences; heterogeneous (classifiers, ranking and link-prediction models, annotation atlases), so not all pose a positive/negative task."
+ "note": "Convenience sample of recent Frontiers in Plant Science Original Research articles applying machine learning to plant molecular sequences; heterogeneous (classifiers, ranking and link-prediction models, annotation atlases), so not all pose a positive/negative task."
 }

@@ -129,3 +129,11 @@
   (sec.within_arch_taxonomy, 70/85). secondary_metrics.py + audit_summary.py added
   to run_all.py. Gates PASS; main text 6,752; DOCX/PDF rebuilt. Need R26+R27
   MINOR-only for J.5.
+- R26 (independent subagent, task a5f5c9225) confirmed R25 fixes landed; found one
+  MODERATE: the R25 audit re-scope's "most-cited such articles" claim is undocumented
+  (search_log covers an abandoned topic; citation counts 0-11 span 2024-2026). Fixed:
+  reworded to "convenience sample of 16 recent (2024-2026) ... articles"; year span now
+  from results/fps_audit_summary.json (year_min/year_max), not typed. MINOR: renamed
+  "implied genome-scan precision" -> "implied proteome-scan precision against generic
+  proteins" (Methods + Table S5). Gates PASS; main text 6,757; DOCX/PDF rebuilt.
+  Streak still 0; need R27+R28 MINOR-only.

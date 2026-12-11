@@ -78,7 +78,7 @@ os.makedirs("supplementary", exist_ok=True)
 # Table S5 = the seven-method secondary metrics, with the implied genome-scan precision rows the
 # text cites (ESM2-35M operating point) appended as labelled rows in a dedicated column.
 _ppv = out["rq5_implied_precision"]["ppv_at_prevalence"]
-prec_rows = [dict(method=f"Implied genome-scan precision at {int(round(float(pi) * 100))}% R-gene prevalence (ESM2-35M operating point)",
+prec_rows = [dict(method=f"Implied proteome-scan precision against generic proteins at {int(round(float(pi) * 100))}% R-gene prevalence (ESM2-35M operating point)",
                   implied_scan_precision=round(float(v), 3)) for pi, v in _ppv.items()]
 dfS5 = pd.concat([pd.DataFrame(rows), pd.DataFrame(prec_rows)], ignore_index=True)
 dfS5.to_csv("supplementary/tableS5_secondary_metrics.csv", index=False)
