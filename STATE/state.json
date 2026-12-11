@@ -19,7 +19,7 @@
     "H",
     "K.3"
   ],
-  "next_action": "COMPLETE pending human blockers. NOVELTY upgrade added (E5 causal domain-ablation, prereg A9, Figure 7). J.5 re-earned on E5 manuscript: R21+R22 MINOR-only (R18-R20 fixed the E5 integration/Methods gaps). Part K refreshed: final_audit (E5 rows), rejection_risk (E5 n=41), FINAL_DECISION, submission zip rebuilt. Only HUMAN BLOCKERs remain (author/affiliation/DOI/funding/PRGdb licence/reviewers).",
+  "next_action": "HUMAN BLOCKERS only: author front-matter, repo URL + Zenodo DOI, funding, PRGdb reuse licence, cover-letter date + 3 suggested reviewers",
   "target_journal": "Frontiers in Plant Science (Sec. Plant Bioinformatics)",
   "topic": "Homology- and domain-controlled re-evaluation of plant disease-resistance (R) protein predictors: do sequence classifiers recognise immune function or shared domain architecture/homology? (incl. immune vs developmental receptor discrimination)",
   "method": "Identity-stratified and clade-held-out splits, domain-matched hard negatives, re-implemented published predictors (dipeptide-composition DNN/PRGminer-like, k-spaced AA pairs SVM/prPred-like, composition RF), BLAST/Pfam rule baselines, small protein-language-model (ESM2) embeddings + logistic/MLP; external RefPlantNLR and temporal hold-out",
@@ -29,7 +29,7 @@
     "PRGdb reference R genes",
     "published training sets of PRGminer/prPred (raw GitHub)"
   ],
-  "review_round": 30,
+  "review_round": 31,
   "open_fatal": 0,
   "open_major": 0,
   "open_moderate": 0,
@@ -51,5 +51,5 @@
       "jk_max": 0.891
     }
   },
-  "clean_cycles": 1
+  "clean_cycles": 2
 }

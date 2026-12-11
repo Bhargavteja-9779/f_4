@@ -53,3 +53,31 @@ controlled measure and the manuscript reports it as such, not the underpowered
 McNemar.
 
 **Audit verdict: CONSISTENT. No claim unsupported by a committed results file.**
+
+---
+
+## Update — 2026-12-11 (A10 + A11; review rounds R23–R31; retitle)
+
+Since the last audit the manuscript gained the A10 LRR/region ablation and the
+A11 pre-registered locked-test sensitivity analysis, and was retitled to
+"Resistance-protein predictors flag receptor architecture, not immune function".
+
+- **Gates (this session):** render 163/163 placeholders, check_numbers PASS (43
+  numbers, 0 untraceable), style_lint PASS, verify_state OK. DOCX main text 6,956
+  words; abstract 347/350; PDF rebuilt. 8 figures, Tables 1–5, Supplementary S1–S6.
+- **Pre-registration integrity (git-verified):** A9 (f583d42) < E5 results; A10
+  (1d0cfff) < its results; **A11 (b34bb38) committed BEFORE the sensitivity script
+  (65e6bd5) and results (10aeea9)**. Every manuscript number still reads from a
+  committed results file.
+- **A11 sensitivity:** excluding all 2,008 first-version locked proteins (12 of 85
+  within-architecture) leaves the E2 tier AUROCs unchanged (architecture rule
+  0.994→0.995) and the within-architecture AUROCs within ~0.03 (ESM2-35M
+  0.779→0.785, still below its null; SVM 0.725→0.758 below its null 0.773; BLAST,
+  the nominal separator, 0.845→0.866). Decision rule H6 met — conclusions robust.
+- **Review loop:** R25 (MAJOR audit over-claim) → R26/R27 (MODERATE audit wording /
+  coding) → R28 (MODERATE v1-locked re-use → A11; MODERATE homology framing) → R29
+  (MODERATE title scope → retitle) → **R30 and R31 both MINOR-only** (independent
+  subagents), the two consecutive clean cycles required.
+
+**Audit verdict: CONSISTENT. No claim unsupported by a committed results file; the
+J.5 exit condition is met.**

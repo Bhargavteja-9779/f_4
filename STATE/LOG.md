@@ -179,3 +179,14 @@
   models ... several domains >1 accession" clarifies the enumeration; Conclusion now
   attributes BRI1/CLV1 calls to PRGminer explicitly. Gates PASS; main text 6,956;
   DOCX/PDF rebuilt. Need R31 MINOR-only (clean cycle #2) for J.5 exit.
+- R31 (independent subagent, task a7797985d) VERDICT MINOR-ONLY = CLEAN CYCLE #2.
+  R30+R31 = two consecutive MINOR-only cycles -> J.5 EXIT RE-EARNED on the A10+A11
+  manuscript. One MINOR fixed (cover letter "developmental receptor kinases" ->
+  "developmental receptors (receptor kinases and receptor-like proteins)", since
+  N_dev includes 7 LRR-RLPs); title-scope MINOR disclosed, no change. Rebuilt
+  cover_letter.docx (pandoc) with new title+wording. Part K refreshed: final_audit,
+  rejection_risk, FINAL_DECISION updated for A10/A11/retitle/R23-R31; MANIFEST
+  rewritten; new scripts/build_submission.py assembles the zip (214 files incl.
+  fig8, tableS6, PREREGISTRATION A11, sensitivity_locked.json, reviews through R31).
+  verify_state OK; gates PASS. STATE status=ready_for_submission_pending_human_blockers,
+  clean_cycles=2. Remaining: HUMAN BLOCKERS only.

@@ -47,3 +47,32 @@ remains and cannot be eliminated autonomously.
 
 The manuscript and package are complete and internally consistent; only these
 human-supplied inputs stand between the package and submission.
+
+---
+
+## Update — 2026-12-11: J.5 exit RE-EARNED on the A10 + A11 manuscript
+
+After the E5 exit the manuscript was strengthened twice more and re-reviewed to a
+fresh pair of clean cycles:
+
+- **A10 (LRR / region ablation)** — pre-registered before running (git-verified);
+  places the released model's NLR R call in a distributed C-terminal region
+  (post-NB-ARC shuffle flips ~28%, joint NB-ARC+post ~37%, so ~63% survive), with
+  the Pfam-LRR fragments and the LRR-RLK/RLP ectodomain not necessary (0%). Figure 8.
+- **A11 (locked-test sensitivity)** — pre-registered before computing (A11 commit
+  b34bb38 precedes script 65e6bd5 and results 10aeea9). Excluding all 2,008
+  first-version locked proteins leaves both primary results essentially unchanged
+  (decision rule H6 met). Supplementary Table S6.
+- **Retitle** — to the mechanism-level claim supported by every method tested:
+  "Resistance-protein predictors flag receptor architecture, not immune function".
+- **Review loop R23–R31** — R25 found a MAJOR (audit over-claim) and R26–R29 each a
+  MODERATE (audit wording/coding; v1-locked re-use → A11; homology framing; title
+  scope), all fixed and routed through machine-generated files. **R30 and R31
+  (independent subagents) are both MINOR-only** — the two consecutive clean cycles
+  required by J.5. Gates PASS (check_numbers, style_lint, verify_state); every
+  number traces to a committed results file.
+
+The submission package (submission/Target_Journal_Submission.zip, rebuilt via
+scripts/build_submission.py) now includes Figure 8, Supplementary Table S6, the
+A11 analysis and prereg, the retitled manuscript/cover letter, and reviews through
+R31. The HUMAN BLOCKERS below are unchanged and remain the only items outstanding.

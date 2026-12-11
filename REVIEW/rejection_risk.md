@@ -111,3 +111,25 @@ RISK / EVIDENCE / SEVERITY / MITIGATION / FIXED?
 **Overall: No FATAL or MAJOR risks open. Residual risks are Medium (reviewer
 taste on framing/scope) and Low, all disclosed. Remaining hard blockers are
 submission-time human inputs.**
+
+---
+
+## Update — 2026-12-11 (post A10 + A11, R23–R31)
+
+- **§ Leakage / robustness (was Medium):** materially reduced. The pre-registered
+  A11 sensitivity analysis (Supplementary Table S6) shows both primary results are
+  robust to excluding the 2,008 first-version locked-test proteins, and the
+  imperfect-homology-control limitation is framed as a random/cluster-disjoint
+  bracket with BLAST as the explicit upper bound. Residual risk Low–Medium
+  (a reviewer may still ask for a full retrain excluding them; the evaluation-level
+  + E3-retrain check plus amendment A2 addresses the reported results).
+- **§ Over-claim / scope (was Medium):** reduced by the retitle to a mechanism-level
+  claim ("flag receptor architecture, not immune function"), the single-released-tool
+  caveat in limitation 10, explicit PRGminer attribution of the BRI1/CLAVATA1 calls,
+  and the honest NLR-primary-arm null in the causal ablation. Residual reviewer-taste
+  risk Low–Medium, all disclosed.
+- **§ Audit representativeness (new, from R25–R27):** the 16-article Frontiers audit
+  is now described as a heterogeneous convenience sample; claims are the robust
+  universal zeros (0/16 identity-clustered splits; 0/6 with-negative-set used
+  domain-sharing negatives). Residual risk Low.
+- No FATAL/MAJOR open. The J.5 exit (two consecutive MINOR-only cycles, R30+R31) is met.
