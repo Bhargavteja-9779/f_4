@@ -2,7 +2,7 @@
  "n_articles": 16,
  "year_min": 2024,
  "year_max": 2026,
- "n_with_split": 9,
+ "n_with_split": 10,
  "n_split_identity_clustered": 0,
  "n_with_negatives": 6,
  "n_negatives_domain_sharing": 0,

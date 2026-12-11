@@ -137,3 +137,13 @@
   "implied genome-scan precision" -> "implied proteome-scan precision against generic
   proteins" (Methods + Table S5). Gates PASS; main text 6,757; DOCX/PDF rebuilt.
   Streak still 0; need R27+R28 MINOR-only.
+- R27 (independent subagent, task a05acdac2) confirmed R25/R26 fixes; found one
+  MODERATE (M1): audit-table maize row coded split=NA but independent_test=y (the
+  one internal contradiction). Fixed: recoded maize split->n (truthful: random 20%
+  split, not identity-controlled); reworded audit sentence to robust universal zeros
+  ("none of the 16 used an identity-clustered split ... among the 6 ... none used
+  domain-sharing negatives"), no fragile subset integer. m2 MINOR: refreshed stale
+  results/release/E4_arabidopsis.csv.gz (v1, lumped cytokinases into none) to the v2
+  file that reproduces 476/674/1855. m3 (weak gate) + m4 (Pfam/UniProt citation-year
+  nuance) no change. Gates PASS; main text 6,752; DOCX/PDF rebuilt. Streak still 0;
+  need R28+R29 MINOR-only.
