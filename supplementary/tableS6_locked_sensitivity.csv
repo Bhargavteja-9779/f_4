@@ -1,0 +1,13 @@
+analysis,method,full,excl_v1locked
+E3 within-architecture (cluster-disjoint mean AUROC),length_lr,0.318,0.348
+E3 within-architecture (cluster-disjoint mean AUROC),rf_aacdpc,0.666,0.683
+E3 within-architecture (cluster-disjoint mean AUROC),svm_cksaap,0.725,0.758
+E3 within-architecture (cluster-disjoint mean AUROC),esm8m_lr,0.716,0.711
+E3 within-architecture (cluster-disjoint mean AUROC),esm35m_lr,0.779,0.785
+E3 within-architecture (cluster-disjoint mean AUROC),blast_nn,0.845,0.866
+E2 tier AUROC vs N_gen (seed-0 cluster-disjoint),pfam_rule,0.994,0.995
+E2 tier AUROC vs N_dev (seed-0 cluster-disjoint),pfam_rule,0.5,0.5
+E2 tier AUROC vs N_gen (seed-0 cluster-disjoint),length_lr,0.952,0.955
+E2 tier AUROC vs N_dev (seed-0 cluster-disjoint),length_lr,0.695,0.65
+E2 tier AUROC vs N_gen (seed-0 cluster-disjoint),esm35m_lr,1.0,1.0
+E2 tier AUROC vs N_dev (seed-0 cluster-disjoint),esm35m_lr,0.917,0.921

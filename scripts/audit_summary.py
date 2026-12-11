@@ -24,7 +24,7 @@ neg = [cat(r["hard_negatives"]) for r in rows]
 
 # Published-year span, read from the reference-set table (robust to date format: take the last 4-digit year).
 import re as _re
-ref = list(csv.DictReader(open("supplementary/tableS4_fps_reference_set.csv")))
+ref = list(csv.DictReader(open("supplementary/fps_audit_reference_set.csv")))
 years = [int(_re.findall(r"(\d{4})", r.get("published", ""))[-1]) for r in ref if _re.findall(r"(\d{4})", r.get("published", ""))]
 
 out = {

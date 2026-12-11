@@ -147,3 +147,16 @@
   file that reproduces 476/674/1855. m3 (weak gate) + m4 (Pfam/UniProt citation-year
   nuance) no change. Gates PASS; main text 6,752; DOCX/PDF rebuilt. Streak still 0;
   need R28+R29 MINOR-only.
+- R28 (independent subagent, task ae89247ff) confirmed R25-R27 fixes; found two
+  MODERATE (both disclosed-limitation, not errors) + 3 MINOR. MODERATE1 (v1 locked
+  re-use): pre-registered A11 (committed b34bb38 BEFORE computing), ran
+  scripts/locked_sensitivity.py excluding all 2,008 v1-locked proteins (12 of 85 in
+  E3 subset). H6 satisfied: E2 tiers unchanged (arch 0.994->0.995), E3 moved <=~0.03
+  (ESM2-35M 0.779->0.785 still no separation; BLAST 0.845->0.866). Reported in Methods
+  + new Supplementary Table S6; added to run_all.py. MODERATE2 (imperfect homology
+  control): tightened framing (conclusions hold at both ends of the random/cluster-
+  disjoint bracket). MINORs: BLAST perm p "0.000"->"<0.001" (|p format); renamed
+  duplicate tableS4_fps_reference_set.csv -> fps_audit_reference_set.csv; Table 5
+  caption notes PRGminer call rate (0.5 thr) not directly comparable to calibrated
+  sensitivities. Gates PASS; main text 6,855; DOCX/PDF rebuilt. Streak still 0; need
+  R29+R30 MINOR-only.

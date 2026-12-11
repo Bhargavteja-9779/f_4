@@ -85,7 +85,19 @@ out["E3"] = {"full_resaved": e3_auroc_mean(sub.reset_index(drop=True)),
              "excl_locked": e3_auroc_mean(sub_excl)}
 
 json.dump(out, open("results/sensitivity_locked.json", "w"), indent=1)
-print("wrote results/sensitivity_locked.json")
+
+# Supplementary Table S6 (the sensitivity side-by-side)
+os.makedirs("supplementary", exist_ok=True)
+s6 = []
+for m in e3v2.METHODS:
+    s6.append(dict(analysis="E3 within-architecture (cluster-disjoint mean AUROC)", method=m,
+                   full=round(out["E3"]["full_resaved"][m]["mean"], 3), excl_v1locked=round(out["E3"]["excl_locked"][m]["mean"], 3)))
+for m in ["pfam_rule", "length_lr", "esm35m_lr"]:
+    for t in ("N_gen", "N_dev"):
+        r = out["E2"][m][t]; s6.append(dict(analysis=f"E2 tier AUROC vs {t} (seed-0 cluster-disjoint)", method=m,
+                                             full=round(r["full"], 3), excl_v1locked=round(r["excl_locked"], 3)))
+pd.DataFrame(s6).to_csv("supplementary/tableS6_locked_sensitivity.csv", index=False)
+print("wrote results/sensitivity_locked.json and supplementary/tableS6_locked_sensitivity.csv")
 print("locked in benchmark:", out["n_locked_in_benchmark"], "| in E3 subset:", out["E3_n_locked_in_subset"])
 print("E2 (full -> excl_locked):")
 for m in ["pfam_rule", "length_lr", "esm35m_lr"]:
