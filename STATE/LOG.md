@@ -112,3 +112,9 @@
   vs dipeptide composition clarification. Gates PASS (render 145/145, check_numbers,
   style_lint); abstract 350/350; main text 6,681; 8 figures; DOCX/PDF rebuilt.
 - R23 had MODERATE -> fix cycle. Need R24+R25 MINOR-only for J.5 on A10 manuscript.
+- R24 (independent subagent, task a8a638c01) MINOR-only on A10 manuscript:
+  only one MINOR (two coincidental n=26 sets, E3 immune-LRR vs A10 ectodomain) ->
+  fixed by half-clause "not the immune LRR subset of the within-architecture test
+  above". Gates PASS (render 145, check_numbers, style_lint); abstract 350/350;
+  main text 6,691; 8 figures; DOCX/PDF rebuilt. Clean cycle #1 of 2 for J.5.
+  Next: R25 as second consecutive MINOR-only cycle.
