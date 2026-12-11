@@ -160,3 +160,14 @@
   caption notes PRGminer call rate (0.5 thr) not directly comparable to calibrated
   sensitivities. Gates PASS; main text 6,855; DOCX/PDF rebuilt. Streak still 0; need
   R29+R30 MINOR-only.
+- R29 (independent subagent, task a2545bc5b) confirmed A11 clean (git order
+  prereg->script->results verified; H6 honestly met) and all R25-R28 fixes. Found one
+  MODERATE (title "predictors" plural but only PRGminer run as released) + MINORs.
+  Fixed: retitled to thesis-level "Resistance-protein predictors flag receptor
+  architecture, not immune function" (supported by PRGminer + retrained families +
+  arch rule + ablation; matches running title; cover letter updated). MINORs: A11
+  sentence now reports SVM as largest mover (0.725->0.758, null 0.773) not just the
+  smallest; scoped the "both ends of bracket" clause to the architecture result (the
+  within-arch non-result is strictly cluster-disjoint); added conservative-null
+  parenthetical. FPS-audit softness + Pfam-23 enumeration = no change (counts correct).
+  Gates PASS; main text 6,938; DOCX/PDF+cover rebuilt. Streak still 0; need R30+R31.
