@@ -118,3 +118,14 @@
   above". Gates PASS (render 145, check_numbers, style_lint); abstract 350/350;
   main text 6,691; 8 figures; DOCX/PDF rebuilt. Clean cycle #1 of 2 for J.5.
   Next: R25 as second consecutive MINOR-only cycle.
+- R25 (independent subagent, task a30c094ae) found MAJOR+2 MODERATE -> streak RESET
+  (R24 no longer counts). Fixes, all tracing to machine-generated files:
+  MAJOR audit re-scoped (16 heterogeneous ML articles; 9 with splits none
+  identity-clustered; 6 with negatives none domain-sharing; counts from new
+  results/fps_audit_summary.json via scripts/audit_summary.py). MODERATE abstract
+  now leads with null NB-ARC primary arm, drops "agreed" (347/350). MODERATE
+  cited-table gaps: tableS5 gains implied-precision rows (0.727/0.933/0.967);
+  table5_release gains PRGminer call-rate row (0.783). MINOR 86%->82% Arabidopsis
+  (sec.within_arch_taxonomy, 70/85). secondary_metrics.py + audit_summary.py added
+  to run_all.py. Gates PASS; main text 6,752; DOCX/PDF rebuilt. Need R26+R27
+  MINOR-only for J.5.

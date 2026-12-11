@@ -6,6 +6,7 @@ S = json.load(open("results/statistics_v2.json")); S["v1"] = json.load(open("res
 import os as _os
 if _os.path.exists("results/secondary_metrics.json"): S["sec"] = json.load(open("results/secondary_metrics.json"))
 if _os.path.exists("results/e5_ablation.json"): S["e5"] = json.load(open("results/e5_ablation.json"))
+if _os.path.exists("results/fps_audit_summary.json"): S["audit"] = json.load(open("results/fps_audit_summary.json"))
 def get(path):
     cur = S
     for part in re.split(r"\.(?![^\[]*\])", path):

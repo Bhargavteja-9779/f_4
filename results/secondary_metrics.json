@@ -120,5 +120,11 @@
    "0.05": 0.9328757875787571,
    "0.1": 0.9670398880335895
   }
+ },
+ "within_arch_taxonomy": {
+  "n": 85,
+  "n_arabidopsis": 70,
+  "frac_arabidopsis": 0.8235294117647058,
+  "frac_arabidopsis_dev_only": 0.864406779661017
  }
 }

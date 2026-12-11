@@ -26,5 +26,6 @@ def main():
     if x.release:
         from rprot import release_v2; release_v2.run(x.reason)
     sh("scripts/compute_statistics_v2.py"); sh("scripts/make_tables.py"); sh("scripts/make_figures.py")
+    sh("scripts/secondary_metrics.py"); sh("scripts/audit_summary.py")
     sh("scripts/render_manuscript.py"); sh("scripts/check_numbers.py"); sh("scripts/style_lint.py")
 if __name__ == "__main__": main()

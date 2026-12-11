@@ -36,6 +36,8 @@ if "E3" in S:
 # Table 5 (external)
 if "external" in S:
     rows = []
+    if "prgminer" in S["external"]:
+        v = S["external"]["prgminer"]["keep40"]; rows.append(dict(method="PRGminer (released, call rate)", sensitivity=round(v["rate"], 3), n=v["n"], ci95=f"{v['ci'][0]:.3f}-{v['ci'][1]:.3f}"))
     for m in ["length_lr", "rf_aacdpc", "svm_cksaap", "esm8m_lr", "esm35m_lr", "blast_nn"]:
         if m in S["external"]: v = S["external"][m]["keep40"]; rows.append(dict(method=NAMES.get(m, m), sensitivity=round(v["sens"], 3), n=v["n"], ci95=f"{v['ci'][0]:.3f}-{v['ci'][1]:.3f}"))
     pd.DataFrame(rows).to_csv("tables/table5_release.csv", index=False); open("tables/table5_release.md", "w").write(pd.DataFrame(rows).to_markdown(index=False))

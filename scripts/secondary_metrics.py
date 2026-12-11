@@ -64,9 +64,24 @@ rep = out["esm35m_lr"]; sens_b, spec_b = rep["sensitivity"], rep["specificity"]
 out["rq5_implied_precision"] = {"method": "esm35m_lr", "sensitivity": sens_b, "specificity": spec_b,
     "ppv_at_prevalence": {str(pi): float(sens_b * pi / (sens_b * pi + (1 - spec_b) * (1 - pi))) for pi in (0.01, 0.05, 0.10)}}
 
+# Within-architecture subset taxonomy (matched LRR-RLK/RLP immune vs developmental receptors):
+# the Arabidopsis share, reported in the Discussion limitations.
+_sub = d[d.matched_sub]
+_ath = _sub.organism.astype(str).str.lower().str.contains("arabidopsis thaliana")
+_dev = _sub[_sub.grp == "N_dev"]
+out["within_arch_taxonomy"] = {"n": int(len(_sub)), "n_arabidopsis": int(_ath.sum()),
+    "frac_arabidopsis": float(_ath.mean()),
+    "frac_arabidopsis_dev_only": float(_dev.organism.astype(str).str.lower().str.contains("arabidopsis thaliana").mean())}
+
 json.dump(out, open("results/secondary_metrics.json", "w"), indent=1)
 os.makedirs("supplementary", exist_ok=True)
-pd.DataFrame(rows).to_csv("supplementary/tableS5_secondary_metrics.csv", index=False)
+# Table S5 = the seven-method secondary metrics, with the implied genome-scan precision rows the
+# text cites (ESM2-35M operating point) appended as labelled rows in a dedicated column.
+_ppv = out["rq5_implied_precision"]["ppv_at_prevalence"]
+prec_rows = [dict(method=f"Implied genome-scan precision at {int(round(float(pi) * 100))}% R-gene prevalence (ESM2-35M operating point)",
+                  implied_scan_precision=round(float(v), 3)) for pi, v in _ppv.items()]
+dfS5 = pd.concat([pd.DataFrame(rows), pd.DataFrame(prec_rows)], ignore_index=True)
+dfS5.to_csv("supplementary/tableS5_secondary_metrics.csv", index=False)
 print("wrote results/secondary_metrics.json and supplementary/tableS5_secondary_metrics.csv")
 print(pd.DataFrame(rows).to_string(index=False))
 print("RQ5 implied PPV (ESM2-35M op. point):", {k: round(v, 3) for k, v in out["rq5_implied_precision"]["ppv_at_prevalence"].items()})
