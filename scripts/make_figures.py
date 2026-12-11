@@ -87,7 +87,7 @@ if os.path.exists("results/e5_ablation.json"):
     if lg:
         bars = [("NLR: NB-ARC", g["NLR"]["flip_shuffle_domain_mean"], g["NLR"]["flip_shuffle_domain_sd"], OI[0]),
                 ("NLR: Pfam LRR", lg["NLR_pfam_lrr"]["flip_shuffle_mean"], lg["NLR_pfam_lrr"].get("flip_shuffle_sd", 0), OI[0]),
-                ("NLR: post-NB-ARC\n(LRR region)", lg["NLR_post_nbarc"]["flip_shuffle_mean"], lg["NLR_post_nbarc"]["flip_shuffle_sd"], OI[2]),
+                ("NLR: post-NB-ARC\n(C-term, incl. LRR)", lg["NLR_post_nbarc"]["flip_shuffle_mean"], lg["NLR_post_nbarc"]["flip_shuffle_sd"], OI[2]),
                 ("NLR: NB-ARC +\npost-NB-ARC", lg["NLR_nbarc_plus_post"]["flip_shuffle_mean"], lg["NLR_nbarc_plus_post"]["flip_shuffle_sd"], OI[2]),
                 ("RLK: kinase", g["RLK"]["flip_shuffle_domain_mean"], g["RLK"]["flip_shuffle_domain_sd"], OI[1]),
                 ("RLK: LRR\nectodomain", lg["RLK_lrr_ecto"]["flip_shuffle_mean"], lg["RLK_lrr_ecto"].get("flip_shuffle_sd", 0), OI[1])]

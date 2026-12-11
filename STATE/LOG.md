@@ -99,3 +99,16 @@
 - Two consecutive MINOR-only cycles -> J.5 exit re-earned on the stronger (E5) paper.
 - FINAL_DECISION/final_audit/rejection_risk refreshed for E5; state round=22,
   consecutive_minor_only=2. Only HUMAN BLOCKERs remain. Rebuilding submission zip.
+
+## 2026-12-11 (NOVELTY: E5 LRR/ectodomain ablation A10 + independent review R23)
+- Added A10 (prereg committed before run, git-verified 1d0cfff<7df2bb9): region-resolved
+  shuffle ablation. NLR NB-ARC 0.2%, Pfam-LRR 0%, post-NB-ARC (C-term, ~2/3 of protein,
+  incl. LRR) 28%, joint 37%; RLK kinase 30%, RLK LRR ectodomain 0%. Figure 8.
+  Finding: NLR call not in NB-ARC, partly in C-terminal LRR-bearing region, remainder
+  distributed; RLK depends on kinase not ectodomain.
+- Independent review R23: 0 FATAL/MAJOR; 1 MODERATE + 3 MINOR, ALL fixed:
+  MODERATE = reframed "localise to LRR" -> "C-terminus containing LRR" + report region
+  size 751/1110 (~2/3); MINORs = RLK/RLP wording, non-paired subsets note, single-residue
+  vs dipeptide composition clarification. Gates PASS (render 145/145, check_numbers,
+  style_lint); abstract 350/350; main text 6,681; 8 figures; DOCX/PDF rebuilt.
+- R23 had MODERATE -> fix cycle. Need R24+R25 MINOR-only for J.5 on A10 manuscript.
