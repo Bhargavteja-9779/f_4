@@ -80,6 +80,17 @@ RISK / EVIDENCE / SEVERITY / MITIGATION / FIXED?
   precise effect size. FIXED? Disclosed; sample size is intrinsic to available
   experimentally labelled receptors.
 
+### 10c. E5 LRR-ablation definitions and control (A10)
+- RISK: The NLR "LRR region" is defined positionally (C-terminal to NB-ARC), a
+  heuristic, because Pfam detects LRRs in only 56/413 NLRs at ~4% coverage; and
+  the length-matched random-delete control is infeasible for these large regions.
+  SEVERITY: Low–Medium. EVIDENCE/MITIGATION: both the Pfam under-detection and the
+  positional-proxy nature are disclosed in Methods/Results; the composition- and
+  length-preserving in-place shuffle is used as the controlled comparison (NB-ARC
+  0.2% vs LRR region 28%), so the effect is not a length/size artifact; the joint
+  shuffle flips only 37%, i.e. ~63% survive, honestly reported as a distributed
+  remainder. FIXED? Disclosed; interpretation proportionate.
+
 ### 11. Integrity / compliance
 - RISK: AI-use non-disclosure; data-licence issues. SEVERITY: High if present.
   EVIDENCE: Generative AI statement present and accurate; public data only;

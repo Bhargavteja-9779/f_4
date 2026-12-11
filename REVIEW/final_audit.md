@@ -20,6 +20,7 @@ untraceable). Primary source: `results/statistics_v2.json`,
 | 11 | RQ5: implied precision for immune function among architecture calls, against generic proteins | 0.73 (π=0.01) – 0.97 (π=0.10) | secondary_metrics.json rq5_implied_precision | A1.8 | Table S5 |
 | 12 | Causal ablation: deleting/shuffling the kinase domain flips ~29–30% of RLK R calls vs 0% for length-matched control (McNemar p<0.001); n=41 | 0.293 / 0.295 / 0.000; p=2.44e-4 | e5_ablation.json groups.RLK | E5 (prereg A9) | Fig 7 |
 | 13 | Causal ablation: deleting/shuffling NB-ARC flips ~0% of NLR R calls (H4 NOT supported for NLRs); n=408 | 0.000 / 0.0022 / 0.0088 | e5_ablation.json groups.NLR | E5 (prereg A9) | Fig 7 |
+| 14 | Region-resolved (shuffle): NLR LRR-bearing region (post-NB-ARC) flips 28% vs NB-ARC 0.2%; joint 37%; Pfam-LRR 0% (n=56); RLK LRR ectodomain 0% (n=26) | 0.282 / 0.367 / 0.000 / 0.000 | e5_ablation.json lrr_groups | E5 ext (prereg A10) | Fig 8 |
 
 ## Consistency checks performed
 - Title ↔ abstract ↔ Results ↔ Discussion: headline quantities (rows 1–10)
@@ -42,8 +43,13 @@ check_numbers PASS, style_lint PASS; DOCX 5,313 words; PDF 457 KB. No manual
 numbers anywhere in the manuscript.
 
 Pre-registration integrity for E5: `git log` confirms prereg amendment A9 (commit
-f583d42) was committed BEFORE the E5 script and results (commit abcd04a). The
-NLR non-result is not a deletion artifact (NB-ARC is ~13.5% of the protein;
-deletion leaves a ~966-aa LRR receptor, min 384 aa).
+f583d42) was committed BEFORE the E5 script and results (commit abcd04a), and the
+LRR extension prereg A10 (commit 1d0cfff) BEFORE its results (commit 7df2bb9). The
+NLR NB-ARC non-result is not a deletion artifact (NB-ARC is ~13.5% of the protein;
+deletion leaves a ~966-aa LRR receptor, min 384 aa). For the large post-NB-ARC and
+joint regions the length-matched random-delete control is rarely feasible
+(n_control_eligible 17 and 3), so the composition-preserving shuffle is the
+controlled measure and the manuscript reports it as such, not the underpowered
+McNemar.
 
 **Audit verdict: CONSISTENT. No claim unsupported by a committed results file.**
