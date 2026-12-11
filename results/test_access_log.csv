@@ -3,3 +3,4 @@ timestamp_utc,commit,what,reason
 2026-11-30T03:58:00+00:00,30f680a,E1 PRGminer on locked-test rows + PRGdb external + Arabidopsis proteome,"pre-registered single release run after all development runs (E1-E4), commit 30f680a"
 2026-11-30T11:32:20+00:00,74b7f3a,RELEASE v2: external PRGdb5 new reference proteins (<40% and <90% identity),pre-registered single external evaluation (amendment A4) after all v2 development runs
 2026-12-10T06:12:59+00:00,f583d42,E5 ABLATION: perturbed copies of benchmark positives re-scored with released PRGminer (no external/held-out access),E5 prereg A9 run
+2026-12-11T02:42:50+00:00,1d0cfff,E5 A10: LRR / ectodomain ablation on benchmark positives (no held-out/external access),E5 LRR/ectodomain ablation (prereg A10)

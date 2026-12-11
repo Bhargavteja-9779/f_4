@@ -190,6 +190,100 @@ def run(reason="E5 domain-ablation audit on benchmark positives (prereg A9)"):
     print("wrote results/e5_ablation.json", flush=True)
 
 
+LRR = {"PF00560", "PF12799", "PF13855", "PF08263", "PF13516"}
+LRR_RLK = {"LRR-RLK", "LRR-RLP"}
+
+
+def _eval_target(rows, nseed=NSEED):
+    """rows: list of (id, seq, [(a,b),...] regions). Returns flip-rate metrics + seed-0 McNemar vs length-matched control."""
+    from scipy.stats import binomtest
+    del_seqs = [_delete(seq, regs) for _, seq, regs in rows]
+    p_del, _, _ = prgminer_eval.score(del_seqs)
+    flip_del = (p_del < 0.5)
+    reglen = [sum(b - a for a, b in regs) for _, _, regs in rows]
+    shuf_flip, ctrl_flip = [], []
+    for sd in range(nseed):
+        rng = np.random.default_rng(sd)
+        ps, _, _ = prgminer_eval.score([_shuffle_within(seq, regs, rng) for _, seq, regs in rows])
+        shuf_flip.append(float((ps < 0.5).mean()))
+        cs, ok = [], []
+        for (cid, seq, regs), L in zip(rows, reglen):
+            c = _random_block_delete(seq, regs, L, rng); ok.append(c is not None); cs.append(c if c is not None else seq)
+        pc, _, _ = prgminer_eval.score(cs); ok = np.array(ok)
+        ctrl_flip.append(float(((pc < 0.5) & ok).sum() / ok.sum()) if ok.sum() else float("nan"))
+    rng0 = np.random.default_rng(0); cs0, ok0 = [], []
+    for (cid, seq, regs), L in zip(rows, reglen):
+        c = _random_block_delete(seq, regs, L, rng0); ok0.append(c is not None); cs0.append(c if c is not None else seq)
+    pc0, _, _ = prgminer_eval.score(cs0); ok0 = np.array(ok0)
+    fd = flip_del & ok0; fc = (pc0 < 0.5) & ok0
+    b = int((fd & ~fc).sum()); c = int((~fd & fc).sum())
+    p = binomtest(b, b + c, 0.5, alternative="greater").pvalue if (b + c) > 0 else float("nan")
+    return {"n_eligible": len(rows), "n_control_eligible": int(ok0.sum()),
+            "flip_delete": float(flip_del.mean()),
+            "flip_shuffle_mean": float(np.mean(shuf_flip)), "flip_shuffle_sd": float(np.std(shuf_flip)),
+            "flip_shuffle_per_seed": shuf_flip,
+            "flip_control_mean": float(np.nanmean(ctrl_flip)), "flip_control_sd": float(np.nanstd(ctrl_flip)),
+            "flip_control_per_seed": ctrl_flip,
+            "mcnemar_seed0": {"b_region_only": b, "c_control_only": c, "p_one_sided": float(p)},
+            "mean_region_len": float(np.mean(reglen)), "mean_protein_len": float(np.mean([len(s) for _, s, _ in rows]))}
+
+
+def run_lrr(reason="E5 LRR/ectodomain ablation (prereg A10)"):
+    log_access("E5 A10: LRR / ectodomain ablation on benchmark positives (no held-out/external access)", reason)
+    d = sets.load_benchmark(); P = d[d.grp == "P"].reset_index(drop=True)
+    fa = os.path.join(INT, "e5_P.fasta")
+    with open(fa, "w") as f:
+        for _, r in P.iterrows():
+            f.write(f">{r.id}\n{r.seq}\n")
+    nb = _domtbl_spans(fa, "e5_P", NBARC); lrr = _domtbl_spans(fa, "e5_P", LRR)
+    p_int, _, _ = prgminer_eval.score(P.seq.tolist()); P["intact_R"] = p_int >= 0.5
+    nlr = P[(P.arch == "NLR") & P.intact_R]
+    rlk = P[P.arch.isin(LRR_RLK) & P.intact_R]
+
+    def nlr_pfam_lrr():
+        return [(r.id, r.seq, _merge(lrr.get(r.id, []))) for _, r in nlr.iterrows() if _merge(lrr.get(r.id, []))]
+
+    def nlr_post_nbarc(minlen=30):
+        rows = []
+        for _, r in nlr.iterrows():
+            nbs = _merge(nb.get(r.id, []))
+            if nbs and len(r.seq) - max(b for a, b in nbs) >= minlen:
+                rows.append((r.id, r.seq, [(max(b for a, b in nbs), len(r.seq))]))
+        return rows
+
+    def nlr_nbarc_plus_post():
+        rows = []
+        for _, r in nlr.iterrows():
+            nbs = _merge(nb.get(r.id, []))
+            if nbs:
+                rows.append((r.id, r.seq, [(min(a for a, b in nbs), len(r.seq))]))
+        return rows
+
+    def rlk_lrr():
+        return [(r.id, r.seq, _merge(lrr.get(r.id, []))) for _, r in rlk.iterrows() if _merge(lrr.get(r.id, []))]
+
+    targets = [("NLR_pfam_lrr", nlr_pfam_lrr, "LRR (Pfam-detected)"),
+               ("NLR_post_nbarc", nlr_post_nbarc, "post-NB-ARC region (LRR-bearing)"),
+               ("NLR_nbarc_plus_post", nlr_nbarc_plus_post, "NB-ARC + post-NB-ARC (joint)"),
+               ("RLK_lrr_ecto", rlk_lrr, "LRR ectodomain (Pfam-detected)")]
+    out = {}
+    for key, builder, dom in targets:
+        rows = builder()
+        if not rows:
+            out[key] = {"domain": dom, "n_eligible": 0}; continue
+        m = _eval_target(rows); m["domain"] = dom; out[key] = m
+        mc = m["mcnemar_seed0"]
+        print(f"E5-A10 {key}: n={m['n_eligible']} del={m['flip_delete']:.3f} shuf={m['flip_shuffle_mean']:.3f} "
+              f"ctrl={m['flip_control_mean']:.3f} McNemar b={mc['b_region_only']} c={mc['c_control_only']} p={mc['p_one_sided']:.2e}", flush=True)
+    path = os.path.join(OUT, "e5_ablation.json")
+    j = json.load(open(path)); j["lrr_groups"] = out; json.dump(j, open(path, "w"), indent=1)
+    print("merged lrr_groups into results/e5_ablation.json", flush=True)
+
+
 if __name__ == "__main__":
     import sys
-    run(" ".join(sys.argv[1:]) or "E5 prereg A9")
+    arg = " ".join(sys.argv[1:])
+    if arg.startswith("lrr"):
+        run_lrr()
+    else:
+        run(arg or "E5 prereg A9")

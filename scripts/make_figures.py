@@ -82,4 +82,21 @@ if os.path.exists("results/e5_ablation.json"):
         ax.set_xticks(range(3)); ax.set_xticklabels(labels, fontsize=6.5); ax.set_ylim(0, 0.42)
         ax.set_title(f"{title}  (n={v['n_eligible']})", fontsize=7.5)
     axes[0].set_ylabel("Fraction of R calls flipped to non-R"); fig.tight_layout(); save(fig, "fig7_ablation")
+if os.path.exists("results/e5_ablation.json"):
+    J = json.load(open("results/e5_ablation.json")); g = J["groups"]; lg = J.get("lrr_groups", {})
+    if lg:
+        bars = [("NLR: NB-ARC", g["NLR"]["flip_shuffle_domain_mean"], g["NLR"]["flip_shuffle_domain_sd"], OI[0]),
+                ("NLR: Pfam LRR", lg["NLR_pfam_lrr"]["flip_shuffle_mean"], lg["NLR_pfam_lrr"].get("flip_shuffle_sd", 0), OI[0]),
+                ("NLR: post-NB-ARC\n(LRR region)", lg["NLR_post_nbarc"]["flip_shuffle_mean"], lg["NLR_post_nbarc"]["flip_shuffle_sd"], OI[2]),
+                ("NLR: NB-ARC +\npost-NB-ARC", lg["NLR_nbarc_plus_post"]["flip_shuffle_mean"], lg["NLR_nbarc_plus_post"]["flip_shuffle_sd"], OI[2]),
+                ("RLK: kinase", g["RLK"]["flip_shuffle_domain_mean"], g["RLK"]["flip_shuffle_domain_sd"], OI[1]),
+                ("RLK: LRR\nectodomain", lg["RLK_lrr_ecto"]["flip_shuffle_mean"], lg["RLK_lrr_ecto"].get("flip_shuffle_sd", 0), OI[1])]
+        fig, ax = plt.subplots(figsize=(7.1, 3.0))
+        labs = [b[0] for b in bars]; vals = [b[1] for b in bars]; errs = [b[2] for b in bars]; cols = [b[3] for b in bars]
+        ax.bar(range(len(bars)), vals, yerr=errs, color=cols, capsize=3)
+        for i_, v in enumerate(vals): ax.text(i_, v + 0.015, f"{v*100:.0f}%" if v >= 0.1 else f"{v*100:.1f}%", ha="center", fontsize=6.5)
+        ax.set_xticks(range(len(bars))); ax.set_xticklabels(labs, fontsize=6.3); ax.set_ylim(0, 0.45)
+        ax.set_ylabel("Fraction of R calls flipped\n(region shuffled in place)")
+        ax.set_title("Region-resolved ablation: where the R call lives", fontsize=8)
+        fig.tight_layout(); save(fig, "fig8_region_ablation")
 print(sorted(os.listdir("figures")))

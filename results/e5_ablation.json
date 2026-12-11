@@ -92,5 +92,171 @@
    "mean_domain_len": 259.8780487804878,
    "mean_protein_len": 744.6585365853658
   }
+ },
+ "lrr_groups": {
+  "NLR_pfam_lrr": {
+   "n_eligible": 56,
+   "n_control_eligible": 56,
+   "flip_delete": 0.0,
+   "flip_shuffle_mean": 0.0,
+   "flip_shuffle_sd": 0.0,
+   "flip_shuffle_per_seed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flip_control_mean": 0.0,
+   "flip_control_sd": 0.0,
+   "flip_control_per_seed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mcnemar_seed0": {
+    "b_region_only": 0,
+    "c_control_only": 0,
+    "p_one_sided": NaN
+   },
+   "mean_region_len": 44.607142857142854,
+   "mean_protein_len": 1117.75,
+   "domain": "LRR (Pfam-detected)"
+  },
+  "NLR_post_nbarc": {
+   "n_eligible": 408,
+   "n_control_eligible": 17,
+   "flip_delete": 0.6053921568627451,
+   "flip_shuffle_mean": 0.2818627450980392,
+   "flip_shuffle_sd": 0.019911858834892056,
+   "flip_shuffle_per_seed": [
+    0.28921568627450983,
+    0.31862745098039214,
+    0.30392156862745096,
+    0.23774509803921567,
+    0.2769607843137255,
+    0.27450980392156865,
+    0.2818627450980392,
+    0.2769607843137255,
+    0.2818627450980392,
+    0.2769607843137255
+   ],
+   "flip_control_mean": 0.01764705882352941,
+   "flip_control_sd": 0.026956327617387293,
+   "flip_control_per_seed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.058823529411764705,
+    0.0,
+    0.0,
+    0.058823529411764705,
+    0.058823529411764705
+   ],
+   "mcnemar_seed0": {
+    "b_region_only": 4,
+    "c_control_only": 0,
+    "p_one_sided": 0.0625
+   },
+   "mean_region_len": 751.2745098039215,
+   "mean_protein_len": 1110.2671568627452,
+   "domain": "post-NB-ARC region (LRR-bearing)"
+  },
+  "NLR_nbarc_plus_post": {
+   "n_eligible": 408,
+   "n_control_eligible": 3,
+   "flip_delete": 0.7205882352941176,
+   "flip_shuffle_mean": 0.36740196078431375,
+   "flip_shuffle_sd": 0.023263664734641722,
+   "flip_shuffle_per_seed": [
+    0.4019607843137255,
+    0.3553921568627451,
+    0.3382352941176471,
+    0.3897058823529412,
+    0.3799019607843137,
+    0.32598039215686275,
+    0.38235294117647056,
+    0.3872549019607843,
+    0.35784313725490197,
+    0.3553921568627451
+   ],
+   "flip_control_mean": 0.0,
+   "flip_control_sd": 0.0,
+   "flip_control_per_seed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mcnemar_seed0": {
+    "b_region_only": 2,
+    "c_control_only": 0,
+    "p_one_sided": 0.25
+   },
+   "mean_region_len": 901.4215686274509,
+   "mean_protein_len": 1110.2671568627452,
+   "domain": "NB-ARC + post-NB-ARC (joint)"
+  },
+  "RLK_lrr_ecto": {
+   "n_eligible": 26,
+   "n_control_eligible": 14,
+   "flip_delete": 0.0,
+   "flip_shuffle_mean": 0.0,
+   "flip_shuffle_sd": 0.0,
+   "flip_shuffle_per_seed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flip_control_mean": 0.0,
+   "flip_control_sd": 0.0,
+   "flip_control_per_seed": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mcnemar_seed0": {
+    "b_region_only": 0,
+    "c_control_only": 0,
+    "p_one_sided": NaN
+   },
+   "mean_region_len": 253.84615384615384,
+   "mean_protein_len": 869.5769230769231,
+   "domain": "LRR ectodomain (Pfam-detected)"
+  }
  }
 }
