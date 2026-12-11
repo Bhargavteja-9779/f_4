@@ -171,3 +171,11 @@
   within-arch non-result is strictly cluster-disjoint); added conservative-null
   parenthetical. FPS-audit softness + Pfam-23 enumeration = no change (counts correct).
   Gates PASS; main text 6,938; DOCX/PDF+cover rebuilt. Streak still 0; need R30+R31.
+- R30 (independent subagent, task aa821c06c) VERDICT MINOR-ONLY = CLEAN CYCLE #1 on
+  the A11 manuscript. Reviewer confirmed all four recurring MODERATE classes (audit,
+  abstract, title, leakage) genuinely resolved; A11 git order + H6 verified. Three
+  MINORs fixed: A11 sentence reworded so BLAST carve-out isn't self-contradictory
+  ("each method that had failed to clear its null still below it"); Pfam "23 family
+  models ... several domains >1 accession" clarifies the enumeration; Conclusion now
+  attributes BRI1/CLV1 calls to PRGminer explicitly. Gates PASS; main text 6,956;
+  DOCX/PDF rebuilt. Need R31 MINOR-only (clean cycle #2) for J.5 exit.
