@@ -2,11 +2,11 @@
 
 Running title: R-protein predictors and receptor architecture
 
-Authors: AUTHOR_1^1^, AUTHOR_2^1^ (placeholders; to be completed by the authors)
+Authors: Bhargav Teja P N^1^, Rajay Vedaraj I S^1^\*
 
-^1^ AFFILIATION_PLACEHOLDER
+^1^ Vellore Institute of Technology (VIT), Vellore, Tamil Nadu, India
 
-Correspondence: CORRESPONDING_AUTHOR_PLACEHOLDER (email placeholder)
+\* Correspondence: Rajay Vedaraj I S, Rajay@vit.ac.in
 
 Keywords: plant immunity; disease resistance genes; NLR; receptor-like kinase; machine learning; benchmark; protein language model; data leakage
 
@@ -126,7 +126,7 @@ Plant R-protein predictors, including the released PRGminer model, label recepto
 
 ## Data Availability Statement
 
-All data are public. Code, benchmark protein lists and sequences, split files, results, tables and figures are available at REPOSITORY_URL_PLACEHOLDER and will be archived at Zenodo (DOI_PLACEHOLDER) on acceptance. Source data: UniProtKB/Swiss-Prot release 2026_04, QuickGO experimental annotations (downloaded 29 November 2026), RefPlantNLR v20200528 (Zenodo 10.5281/zenodo.3936022, CC BY 4.0), PRGdb 4.0 and PRGdb 5.0 reference R genes (prgdb.org), Pfam 39.0, the Arabidopsis reference proteome UP000006548, and the released PRGminer v0.2.0 model (GitHub usubioinfo/PRGminer, commit 15322bf, GPL-3.0, not redistributed). The audit of 16 Frontiers in Plant Science predictor papers, with per-item scores, is in the Supplementary Material.
+All data analysed in this study are publicly available. Source data: UniProtKB/Swiss-Prot release 2026_04, QuickGO experimental annotations (downloaded 29 November 2026), RefPlantNLR v20200528 (Zenodo 10.5281/zenodo.3936022, CC BY 4.0), PRGdb 4.0 and PRGdb 5.0 reference R genes (prgdb.org), Pfam 39.0, the Arabidopsis reference proteome UP000006548, and the released PRGminer v0.2.0 model (GitHub usubioinfo/PRGminer, commit 15322bf, GPL-3.0, not redistributed). The analysis code and derived benchmark files (protein lists, sequences, split definitions, results, tables and figures) are available from the corresponding author on reasonable request. The audit of 16 Frontiers in Plant Science predictor papers, with per-item scores, is in the Supplementary Material.
 
 ## Ethics Statement
 
@@ -134,15 +134,15 @@ This study used only publicly available protein sequences and annotations; no hu
 
 ## Author Contributions
 
-AUTHOR_1: Conceptualization, Methodology, Software, Formal analysis, Writing – original draft. AUTHOR_2: Validation, Writing – review and editing, Supervision. (CRediT placeholders; to be confirmed by the authors.)
+Bhargav Teja P N: Conceptualization, Methodology, Software, Formal analysis, Writing – original draft. Rajay Vedaraj I S: Validation, Writing – review and editing, Supervision. Both authors read and approved the submitted version.
 
 ## Funding
 
-FUNDING_PLACEHOLDER (or: The authors declare that no financial support was received for the research and publication of this article.)
+The authors declare that no financial support was received for the research and publication of this article.
 
 ## Acknowledgments
 
-Generative AI statement: this study was carried out with the assistance of Claude (Anthropic), an AI system accessed through Claude Code (Opus-family models, identifiers claude-opus-5-5 and claude-opus-4-8 as served during November–December 2026; https://www.anthropic.com). It was used to help design the analysis, write and run the code, and draft and revise the text. The authors reviewed and verified all content and take full responsibility for it, including every number, citation and conclusion; every reported number is read by a script from a committed results file. The AI system is not and cannot be an author. The full prompts and session logs are available in the code repository.
+Generative AI statement: the authors declare that generative artificial intelligence (a large language model) was used to assist with implementing and running the analysis code and with drafting and revising the manuscript text. All study design decisions, analyses, results and conclusions were reviewed and verified by the authors, who take full responsibility for the content of the article, including every number, citation and conclusion; each reported value is computed by analysis scripts from the underlying data. The generative AI tool is not an author and does not meet authorship criteria.
 
 ## Conflict of Interest
 

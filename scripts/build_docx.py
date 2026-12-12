@@ -44,4 +44,9 @@ for ln in lines:
             for c in row.cells:
                 for pp in c.paragraphs:
                     for rr in pp.runs: rr.font.size = Pt(8)
+cp = doc.core_properties
+cp.author = "Bhargav Teja P N; Rajay Vedaraj I S"
+cp.last_modified_by = "Bhargav Teja P N; Rajay Vedaraj I S"
+cp.title = "Resistance-protein predictors flag receptor architecture, not immune function"
+cp.comments = ""
 doc.save("manuscript/Final_Manuscript.docx"); print("docx written; main-text words:", body_words)

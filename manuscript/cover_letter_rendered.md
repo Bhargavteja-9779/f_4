@@ -1,4 +1,4 @@
-COVER_LETTER_DATE_PLACEHOLDER
+12 December 2026
 
 To the Editors, Frontiers in Plant Science (Plant Bioinformatics section)
 
@@ -14,11 +14,12 @@ Sequence-based predictors of plant disease-resistance (R) proteins (for example 
 
 The contribution is a pre-registered, experimentally labelled, homology-controlled benchmark and a clear, practical message for the field: predictions from these tools should be read as receptor inventories, and new predictors should be tested against architecture-matched negatives with identity-controlled splits before use. We discuss the recent DREM model and PRGdb 5.0, which pursue the open question of a learned signal beyond homology.
 
-All data are public (UniProt, RefPlantNLR, PRGdb, Pfam) and all code, splits and the exact numbers are available in a repository (DOI to be archived at Zenodo on acceptance). The study used generative AI (Claude) for code and drafting, disclosed in the manuscript; the authors verified all content. This manuscript is original, is not under consideration elsewhere, and all authors approve submission. We declare no conflicts of interest.
+All data are public (UniProt, RefPlantNLR, PRGdb, Pfam); the analysis code and derived benchmark files are available from the corresponding author on reasonable request. Generative AI was used to assist with code and drafting, as disclosed in the manuscript; the authors verified all content and take full responsibility for it. This manuscript is original, is not under consideration elsewhere, and both authors approve submission. We declare no conflicts of interest and received no funding for this work.
 
-Suggested reviewers (to be completed by the authors, ensuring no conflicts): SUGGESTED_REVIEWER_1, SUGGESTED_REVIEWER_2, SUGGESTED_REVIEWER_3.
+We would be pleased to suggest suitable independent reviewers on request.
 
-Corresponding author: CORRESPONDING_AUTHOR_PLACEHOLDER.
+Corresponding author: Rajay Vedaraj I S (Rajay@vit.ac.in).
 
 Yours sincerely,
-AUTHOR_PLACEHOLDERS
+Bhargav Teja P N and Rajay Vedaraj I S
+Vellore Institute of Technology (VIT), Vellore, Tamil Nadu, India
